@@ -28,7 +28,7 @@ The browser stores your preferences, test results, session totals and listening 
 
 The browser downloads static files, including the exercise guides and requested audio, from the site’s host. It caches the guide for offline use. Saving the recordings for offline use downloads all three to the browser’s local cache. The test timer uses spoken cues only when a local English voice is available. The browser edition has no AI requests, HealthKit access or network submission of logs.
 
-The public site is hosted on GitHub Pages. GitHub [logs visitors’ IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection). Normal requests can reveal which files were loaded. GitHub also hosts the source, public feed and downloads. External links and the destinations you open have their own policies.
+The browser version can run on a local web server. A host may see your IP address and which files were loaded. GitHub hosts the source files. External links and the destinations you open have their own policies.
 
 A browser JSON download contains the local journal. A CSV contains check-ins. Calendar events contain dates and a generic reminder, without scores or test names. Importing them into a calendar can share them with your calendar provider.
 

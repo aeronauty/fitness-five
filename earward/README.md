@@ -1,6 +1,6 @@
 # Earward recordings
 
-[Follow the feed](https://raw.githubusercontent.com/aeronauty/fitness-five/main/ios/Fitness/Earward/feed.json) in Earward or download individual `.earward` files from the [release](https://github.com/aeronauty/fitness-five/releases/latest).
+The [bundled feed](../ios/Fitness/Earward/feed.json) and transcripts are included in the test source. There are no public release downloads.
 
 The scripts in [scripts/](scripts) were written for Fitness Five. The included audio was rendered with the Earward narration workflow using its designed synthetic voices, Elspeth, Hawthorn and Ruth. The files include intentional quiet intervals. There are no voice templates, private recordings, music, model weights or personal stories in this package.
 

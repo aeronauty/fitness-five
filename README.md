@@ -2,7 +2,9 @@
 
 A home training app for **cardio, strength, power, mobility and stretching**. Open it for a workout, a short check of an everyday ability or a few quiet minutes. The planner, timers, exercise guides, check-ins and meditations are free. No Fitness Five account is required.
 
-**[Open Fitness Five in your browser](https://aeronauty.github.io/fitness-five/)** · [Download a release](https://github.com/aeronauty/fitness-five/releases/latest) · [Privacy](PRIVACY.md) · [How to contribute](CONTRIBUTING.md)
+**Internal testing only.** There is no hosted app or public build.
+
+[Run locally](#run-locally) · [Privacy](PRIVACY.md) · [How to contribute](CONTRIBUTING.md)
 
 <p>
   <img src="docs/screens/today.png" width="23%" alt="Today with the 16-minute home workout and a chair stand check">
@@ -57,13 +59,13 @@ For more flexible phrasing you can provide a personal DeepSeek API key in Settin
 
 ## Earward
 
-The [public Earward feed](https://raw.githubusercontent.com/aeronauty/fitness-five/main/ios/Fitness/Earward/feed.json) includes the following sessions. Open a file in Earward, follow the feed, or listen directly in Fitness Five. The recordings use designed synthetic voices and intentional pauses. They contain no music.
+The [bundled Earward feed](ios/Fitness/Earward/feed.json) includes the following sessions. Open a file in Earward, follow the feed, or listen directly in Fitness Five. The recordings use designed synthetic voices and intentional pauses. They contain no music.
 
 | Session | Time | AI voice |
 | --- | --- | --- |
-| [The space between sounds](https://github.com/aeronauty/fitness-five/releases/latest/download/sounds.earward) | 2 min | Elspeth |
-| [After the last rep](https://github.com/aeronauty/fitness-five/releases/latest/download/after.earward) | 5 min | Hawthorn |
-| [The weight of a hand](https://github.com/aeronauty/fitness-five/releases/latest/download/weight.earward) | 8 min | Ruth |
+| [The space between sounds](earward/scripts/sounds.txt) | 2 min | Elspeth |
+| [After the last rep](earward/scripts/after.txt) | 5 min | Hawthorn |
+| [The weight of a hand](earward/scripts/weight.txt) | 8 min | Ruth |
 
 [Read the transcripts](earward/scripts) or [verify and package the episodes](earward/README.md).
 

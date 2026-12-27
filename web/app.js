@@ -8,7 +8,6 @@ const main = $('#main'), modal = $('#sheet'), nav = $('nav')
 const key = 'fitness-five.v1'
 const root = 'ios/Fitness/Earward/'
 const repo = 'https://github.com/aeronauty/fitness-five'
-const feedURL = 'https://raw.githubusercontent.com/aeronauty/fitness-five/main/' + root + 'feed.json'
 const safe = str => String(str).replace(/[&<>"']/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[x])
 const json = async url => {
   const r = await fetch(url)
@@ -211,8 +210,7 @@ function pagePause() {
     ${ctl('episode',icon('play',18)+(Number(j.positions[e.id])>0?'Resume':'Listen')+' & read','primary',i)}
     </article>`).join('')}</div>
     <section class="card quiet about-bar"><div><h2>Take Earward with you</h2>
-      <p>These sessions use designed, synthetic voices. Keep your eyes open if you like. Stop if you feel uneasy. Never use them while driving.</p>
-      <p>${link(feedURL,'Earward feed')} · ${link(repo+'/releases/latest','Episode downloads')}</p></div>
+      <p>These sessions use designed, synthetic voices. Keep your eyes open if you like. Stop if you feel uneasy. Never use them while driving.</p></div>
       ${ctl('cache',icon('download',19)+'Keep audio offline','secondary')}</section>`
 }
 function render() {
@@ -534,8 +532,7 @@ function episode(index,play=true) {
     <p id="spoken" aria-live="off"></p>
     <small id="playback-issue" role="status"></small>
     <details><summary>Full transcript</summary>${lines.map((l,i)=>ctl('cue',safe(l),'transcript',i)).join('')}</details>
-    <small>Choose a paragraph to listen from there. Stay still somewhere safe. Please stop if you feel uncomfortable.</small>
-    ${link(repo+'/releases/latest/download/'+e.audio.replace('.m4a','.earward'),'Download Earward episode')}`,'close','listening')
+    <small>Choose a paragraph to listen from there. Stay still somewhere safe. Please stop if you feel uncomfortable.</small>`,'close','listening')
   $('#seek').oninput=e=>seek(Number(e.target.value))
   updateAudio()
   if (play && audio.paused) playAudio()
