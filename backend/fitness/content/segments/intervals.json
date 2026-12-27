@@ -1,0 +1,80 @@
+{
+  "segment": "intervals",
+  "title": "Intervals",
+  "intent": "The week's one hard cardio session: five 3 min reps near maximal aerobic effort, each followed by 2 min easy. Rower or bike by default; run only if the running cap has room. Hard means RPE 8 to 9, a word or two at most, and about 90 to 95% of maximum heart rate by the end of each rep. Use the highest heart rate you have actually seen in a hard effort as your maximum; age formulas are often 10 bpm out. Pace the five evenly: the fifth should match the first. Stop for chest pain, dizziness or breathlessness out of proportion to the effort.",
+  "shrink": "drop",
+  "items": [
+    {
+      "exercise": "cardio_interval",
+      "minutes": 3,
+      "load": "RPE 8 to 9; about 90 to 95% of max heart rate by the end of the rep; bike 105 to 120% FTP",
+      "notes": "Hard 1. Start at the low end: the first minute should feel too easy. First time out, row, ride or run by feel and note your average watts or pace; that number is your target next time."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 2,
+      "load": "RPE 2 to 3, easy",
+      "notes": "Keep moving. Note rep 1's average."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 3,
+      "load": "RPE 8 to 9; about 90 to 95% of max heart rate by the end of the rep; bike 105 to 120% FTP",
+      "notes": "Hard 2. Settle on rep 1's number. Heart rate should reach about 90% of your maximum in the last minute."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 2,
+      "load": "RPE 2 to 3, easy",
+      "notes": "Easy. Breathe it back; heart rate won't fully recover and needn't."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 3,
+      "load": "RPE 8 to 9; about 90 to 95% of max heart rate by the end of the rep; bike 105 to 120% FTP",
+      "notes": "Hard 3. Check form: legs first, sit tall, relaxed grip.",
+      "notes_by_activity": {
+        "ride": "Hard 3. Check form: sit still, smooth pedal stroke, relaxed shoulders.",
+        "run": "Hard 3. Check form: tall, quick light steps, relaxed shoulders."
+      }
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 2,
+      "load": "RPE 2 to 3, easy",
+      "notes": "Easy. Drink if you need to."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 3,
+      "load": "RPE 8 to 9; about 90 to 95% of max heart rate by the end of the rep; bike 105 to 120% FTP",
+      "notes": "Hard 4. The hard one. Hold the number; don't let it slip."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 2,
+      "load": "RPE 2 to 3, easy",
+      "notes": "Easy. Next one hard, same number."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 3,
+      "load": "RPE 8 to 9; about 90 to 95% of max heart rate by the end of the rep; bike 105 to 120% FTP",
+      "notes": "Hard 5. Match rep 1, or lift it a little in the last minute if you have it."
+    },
+    {
+      "exercise": "cardio_interval",
+      "minutes": 2,
+      "load": "RPE 2 to 3, easy",
+      "notes": "Easy spin down; you should feel you had one more rep in you."
+    }
+  ],
+  "sources": [
+    "Helgerud J et al., Medicine and Science in Sports and Exercise, 2007: 4 x 4 min at 90 to 95% of maximum heart rate raised VO2max more than steady or threshold running of the same total work",
+    "Seiler S, Hetlelid KJ, Medicine and Science in Sports and Exercise, 2005: in 6 x 4 min self-paced intervals, 2 min recovery let trained runners hold the same speed as 4 min; 1 min did not",
+    "Buchheit M, Laursen PB, Sports Medicine, 2013: review of interval design; reps of 2 to 5 min near VO2max pace with short recoveries maximise time spent near VO2max",
+    "Mandsager K et al., JAMA Network Open, 2018: higher measured cardiorespiratory fitness was associated with lower all-cause mortality, with no upper limit to the benefit",
+    "Tanaka H, Monahan KD, Seals DR, Journal of the American College of Cardiology, 2001: maximum heart rate is about 208 - 0.7 x age, with a spread of about 10 bpm between people of the same age",
+    "Seiler S, International Journal of Sports Physiology and Performance, 2010: endurance athletes train about 80% easy and 20% hard; the hard work is a small, deliberate dose"
+  ]
+}

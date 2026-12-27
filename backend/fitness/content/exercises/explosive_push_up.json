@@ -1,0 +1,167 @@
+{
+  "id": "explosive_push_up",
+  "name": "Explosive push-up",
+  "library_id": "Plyo_Push-up",
+  "equipment": [],
+  "cues": [
+    "Body straight from head to heels, glutes tight",
+    "Lower under control to a fist from the floor",
+    "Push as hard and fast as you can, so the hands leave the floor",
+    "Catch on soft elbows and reset before the next rep"
+  ],
+  "faults": [
+    "Hips sagging as you push",
+    "Landing on locked elbows",
+    "Rushing reps: each one is a single maximal effort"
+  ],
+  "easier": "Hands on a bed or bench, or a fast push-up without leaving the floor",
+  "harder": "Clap between pushes",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 71.8,
+          "shoulder_l": 69.9,
+          "shoulder_r": 69.9,
+          "ankle_l": 1.8,
+          "ankle_r": 1.8,
+          "x": -0.2402
+        },
+        "label": "top"
+      },
+      {
+        "t": 0.3,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 72.8,
+          "ankle_l": 2.2,
+          "ankle_r": 2.2,
+          "shoulder_l": 54.8,
+          "shoulder_r": 54.8,
+          "elbow_l": 30.1,
+          "elbow_r": 30.1,
+          "x": -0.2402
+        },
+        "via": true
+      },
+      {
+        "t": 0.6,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 75.7,
+          "ankle_l": 3.7,
+          "ankle_r": 3.7,
+          "shoulder_l": 39.7,
+          "shoulder_r": 39.7,
+          "elbow_l": 60.0,
+          "elbow_r": 60.0,
+          "x": -0.2402
+        },
+        "via": true
+      },
+      {
+        "t": 1.1,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 86.2,
+          "shoulder_l": 9.5,
+          "shoulder_r": 9.5,
+          "elbow_l": 120,
+          "elbow_r": 120,
+          "ankle_l": 16.2,
+          "ankle_r": 16.2,
+          "x": -0.2402
+        },
+        "label": "bottom"
+      },
+      {
+        "t": 1.19,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 75.7,
+          "ankle_l": 3.9,
+          "ankle_r": 3.9,
+          "shoulder_l": 39.7,
+          "shoulder_r": 39.7,
+          "elbow_l": 60.0,
+          "elbow_r": 60.0,
+          "x": -0.2402
+        },
+        "via": true
+      },
+      {
+        "t": 1.27,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 72.8,
+          "ankle_l": 2.4,
+          "ankle_r": 2.4,
+          "shoulder_l": 54.8,
+          "shoulder_r": 54.8,
+          "elbow_l": 30.1,
+          "elbow_r": 30.1,
+          "x": -0.2402
+        },
+        "via": true
+      },
+      {
+        "t": 1.35,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 71.8,
+          "shoulder_l": 69.9,
+          "shoulder_r": 69.9,
+          "ankle_l": 1.8,
+          "ankle_r": 1.8,
+          "x": -0.2402
+        },
+        "label": "drive",
+        "via": true
+      },
+      {
+        "t": 1.5,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 62.8,
+          "shoulder_l": 57.900000000000006,
+          "shoulder_r": 57.900000000000006,
+          "ankle_l": 1.8,
+          "ankle_r": 1.8,
+          "x": -0.2402,
+          "air": 0
+        },
+        "label": "hands leave the floor"
+      },
+      {
+        "t": 1.65,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 71.8,
+          "shoulder_l": 69.9,
+          "shoulder_r": 69.9,
+          "ankle_l": 1.8,
+          "ankle_r": 1.8,
+          "x": -0.2402
+        },
+        "label": "catch"
+      },
+      {
+        "t": 2.3,
+        "pose": {
+          "pin": "toe_r",
+          "trunk": 71.8,
+          "shoulder_l": 69.9,
+          "shoulder_r": 69.9,
+          "ankle_l": 1.8,
+          "ankle_r": 1.8,
+          "x": -0.2402
+        },
+        "label": "reset"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "childs_pose",
+  "name": "Child's pose with a long reach",
+  "library_id": "Childs_Pose",
+  "equipment": [
+    "mat"
+  ],
+  "cues": [
+    "Kneel, big toes together, knees as wide as is comfortable",
+    "Sit the hips back towards the heels",
+    "Walk the hands forward and let the chest sink between the knees",
+    "Forehead down; breathe into the back of the ribs"
+  ],
+  "faults": [
+    "Holding the hips up and the arms short",
+    "Shrugging the shoulders to the ears",
+    "Forcing the hips to the heels with sore knees"
+  ],
+  "easier": "Cushion between the hips and heels, or under the knees",
+  "harder": "Walk both hands to one side to add the side of the trunk and the lats; then the other side",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "mat",
+        "x": -0.55,
+        "y": 0,
+        "w": 1.05,
+        "h": 0.015
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "breathe in",
+        "pose": {
+          "pin": "hip",
+          "x": -0.25,
+          "trunk": 88,
+          "hip_l": 143,
+          "hip_r": 143,
+          "knee_l": 150,
+          "knee_r": 150,
+          "ankle_l": -50,
+          "ankle_r": -50,
+          "head": 22,
+          "shoulder_l": 153,
+          "shoulder_r": 153
+        }
+      },
+      {
+        "t": 2.5,
+        "label": "breathe out, reach long",
+        "pose": {
+          "pin": "hip",
+          "x": -0.25,
+          "trunk": 95,
+          "hip_l": 150,
+          "hip_r": 150,
+          "knee_l": 150,
+          "knee_r": 150,
+          "ankle_l": -50,
+          "ankle_r": -50,
+          "head": 28,
+          "shoulder_l": 166,
+          "shoulder_r": 166
+        }
+      },
+      {
+        "t": 5.5,
+        "label": "breathe out, reach long",
+        "pose": {
+          "pin": "hip",
+          "x": -0.25,
+          "trunk": 95,
+          "hip_l": 150,
+          "hip_r": 150,
+          "knee_l": 150,
+          "knee_r": 150,
+          "ankle_l": -50,
+          "ankle_r": -50,
+          "head": 28,
+          "shoulder_l": 166,
+          "shoulder_r": 166
+        }
+      },
+      {
+        "t": 7,
+        "label": "breathe in",
+        "pose": {
+          "pin": "hip",
+          "x": -0.25,
+          "trunk": 88,
+          "hip_l": 143,
+          "hip_r": 143,
+          "knee_l": 150,
+          "knee_r": 150,
+          "ankle_l": -50,
+          "ankle_r": -50,
+          "head": 22,
+          "shoulder_l": 153,
+          "shoulder_r": 153
+        }
+      }
+    ]
+  }
+}

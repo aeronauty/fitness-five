@@ -1,0 +1,19 @@
+{
+  "segment": "core",
+  "title": "Core circuit",
+  "intent": "Ten minutes of trunk endurance before the intervals: resisting arching, side bending and twisting rather than crunching. Two rounds of the five, about a minute at each, moving straight on. Work at RPE 6 to 7 with good form to spare; this primes the trunk for the rower, it should not tire you for it.",
+  "items": [
+    {"exercise": "dead_bug", "sets": 2, "reps": "6 each side", "minutes": 2, "rest_s": 10, "tempo": "3 s out, 1 s pause, 2 s back", "load": "bodyweight", "notes": "Low back stays on the floor throughout; shorten the reach before you let it arch."},
+    {"exercise": "bird_dog", "sets": 2, "reps": "3 each side", "minutes": 2, "rest_s": 10, "load": "bodyweight; 8 to 10 s holds", "notes": "Several short holds beat one long one: the back muscles stay fresh enough to hold position (McGill)."},
+    {"exercise": "side_plank", "sets": 2, "reps": "2 holds of 10 s each side", "minutes": 2, "rest_s": 10, "load": "bodyweight", "notes": "From the knees if the hips sag before 10 s. Lower briefly between holds."},
+    {"exercise": "pallof_press", "sets": 2, "reps": "5 each side", "minutes": 2, "rest_s": 10, "tempo": "1 s out, 3 s hold, 1 s back", "load": "a band you can just hold still at full reach: RPE 7", "notes": "Anchor the band to the rack at chest height. Square to the front, not to the band."},
+    {"exercise": "suitcase_carry", "sets": 2, "reps": "25 s each hand", "minutes": 2, "rest_s": 10, "load": "kettlebell or dumbbell you could carry for about a minute each hand: RPE 7", "notes": "Walk up and down the garage. Stay level; if you lean, the bell is too heavy. Ends standing, ready for the machine."}
+  ],
+  "sources": [
+    "McGill SM, Strength and Conditioning Journal, 2010: core training for health and performance should build trunk stiffness and endurance with spine-sparing holds (curl-up, side bridge, bird dog) rather than repeated flexion",
+    "McGill SM, Childs A, Liebenson C, Archives of Physical Medicine and Rehabilitation, 1999: normal endurance times for the side bridge, trunk flexors and extensors; balance between them, not one alone, is the target",
+    "Callaghan JP, Gunning JL, McGill SM, Physical Therapy, 1998: opposite arm and leg raise from all fours works the back extensors with low lumbar compression",
+    "Ekstrom RA, Donatelli RA, Carp KC, Journal of Orthopaedic and Sports Physical Therapy, 2007: the side bridge gave among the highest oblique and gluteus medius activation of nine common exercises",
+    "McGill SM, Marshall L, Andersen J, Ergonomics, 2013: carrying a load in one hand makes the opposite side of the trunk (obliques, quadratus lumborum) work hard to keep the spine upright"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "chair_knee",
+  "name": "Seated knee extension",
+  "library_id": null,
+  "equipment": [
+    "chair"
+  ],
+  "cues": [
+    "Straighten your leg without locking the knee.",
+    "Lower with control and alternate legs."
+  ],
+  "animation": {
+    "view": "side",
+    "camera": {
+      "az": 22,
+      "el": 6
+    },
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.14,
+        "y": 0.225,
+        "w": 0.24,
+        "h": 0.028,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.14,
+        "y": 0.23,
+        "w": 0.02,
+        "h": 0.275,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.12,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": -0.12,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      },
+      {
+        "kind": "bench",
+        "x": 0.06,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": 0.06,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "Sit tall",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "hip_l": 90,
+          "knee_l": 90,
+          "shoulder_l": 9,
+          "elbow_l": 72,
+          "hip_r": 90,
+          "knee_r": 90,
+          "shoulder_r": 9,
+          "elbow_r": 72
+        }
+      },
+      {
+        "t": 1.6,
+        "label": "Extend",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "hip_l": 90,
+          "knee_l": 90,
+          "shoulder_l": 9,
+          "elbow_l": 72,
+          "hip_r": 90,
+          "knee_r": 5,
+          "shoulder_r": 9,
+          "elbow_r": 72,
+          "ankle_r": -9
+        }
+      },
+      {
+        "t": 2.4,
+        "label": "Pause",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "hip_l": 90,
+          "knee_l": 90,
+          "shoulder_l": 9,
+          "elbow_l": 72,
+          "hip_r": 90,
+          "knee_r": 5,
+          "shoulder_r": 9,
+          "elbow_r": 72,
+          "ankle_r": -9
+        }
+      },
+      {
+        "t": 4.2,
+        "label": "Lower",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "hip_l": 90,
+          "knee_l": 90,
+          "shoulder_l": 9,
+          "elbow_l": 72,
+          "hip_r": 90,
+          "knee_r": 90,
+          "shoulder_r": 9,
+          "elbow_r": 72
+        }
+      }
+    ]
+  }
+}

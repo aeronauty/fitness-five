@@ -1,0 +1,39 @@
+{
+  "segment": "strength_c_dumbbells",
+  "title": "Dumbbell hinge, incline press, split squat",
+  "intent": "The C day with dumbbells. The Romanian deadlift is the heavy hinge now: dumbbells rarely go heavy enough for a deadlift from the floor. Away from the home kit: the same block, same sets, so the week's quota still counts. Progression is tracked for these lifts on their own.",
+  "items": [
+    {
+      "exercise": "dumbbell_romanian_deadlift",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 120,
+      "load": "RPE 7 to 8",
+      "tempo": "3 s down, 1 s up",
+      "notes": "The heaviest pair you can hold. If 10 reps is easy, hold the bottom for 2 s."
+    },
+    {
+      "exercise": "incline_dumbbell_press",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 60,
+      "load": "RPE 8",
+      "tempo": "2 s down, press",
+      "notes": "Alternate with the split squat: incline, 60 s, split squat, 60 s."
+    },
+    {
+      "exercise": "split_squat",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 60,
+      "load": "RPE 7: three reps left on the weaker leg",
+      "tempo": "2 s down, 1 s up",
+      "notes": "Same lift as at home with whatever dumbbells the gym has; its progression carries on."
+    }
+  ],
+  "sources": [
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: muscle growth is similar across loads taken close to failure, so lighter dumbbells done for more reps still build muscle while you are away.",
+    "Saeterbakken AH, van den Tillaar R, Fimland MS. Journal of Sports Sciences, 2011: dumbbell and barbell bench press gave similar chest activation at matched effort; the dumbbell press loads less but asks more of the stabilisers.",
+    "Helms ER, Cronin J, Storey A, Zourdos MC. Strength and Conditioning Journal, 2016: reps in reserve as a practical way to set and adjust load."
+  ]
+}

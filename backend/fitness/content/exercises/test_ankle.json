@@ -1,0 +1,335 @@
+{
+  "id": "test_ankle",
+  "name": "Knee to wall",
+  "library_id": null,
+  "equipment": [
+    "wall"
+  ],
+  "cues": [
+    "Keep the front heel down.",
+    "Hold on, moving the front knee gently in line with the toes."
+  ],
+  "animation": {
+    "view": "side",
+    "camera": {
+      "az": -23,
+      "el": 6
+    },
+    "props": [
+      {
+        "kind": "wall",
+        "x": 0.159,
+        "y": 0,
+        "w": 0.03,
+        "h": 1.0,
+        "d": 0.43
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0.0,
+        "via": false,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 11.0,
+          "head": -11.0,
+          "hip_r": 43.0,
+          "knee_r": 38.0,
+          "ankle_r": 6.0,
+          "hip_l": 18.255,
+          "knee_l": 46.97,
+          "ankle_l": 29.715,
+          "shoulder_l": 24.364,
+          "elbow_l": 112.032,
+          "shoulder_r": 24.364,
+          "elbow_r": 112.032
+        }
+      },
+      {
+        "t": 0.3,
+        "via": true,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 11.667,
+          "head": -11.667,
+          "hip_r": 47.333,
+          "knee_r": 47.333,
+          "ankle_r": 11.667,
+          "hip_l": 22.659,
+          "knee_l": 57.301,
+          "ankle_l": 31.308,
+          "shoulder_l": 23.922,
+          "elbow_l": 118.484,
+          "shoulder_r": 23.922,
+          "elbow_r": 118.484
+        }
+      },
+      {
+        "t": 0.6,
+        "via": true,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 12.333,
+          "head": -12.333,
+          "hip_r": 51.667,
+          "knee_r": 56.667,
+          "ankle_r": 17.333,
+          "hip_l": 26.666,
+          "knee_l": 67.164,
+          "ankle_l": 32.831,
+          "shoulder_l": 24.938,
+          "elbow_l": 124.909,
+          "shoulder_r": 24.938,
+          "elbow_r": 124.909
+        }
+      },
+      {
+        "t": 0.9,
+        "via": true,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 13.0,
+          "head": -13.0,
+          "hip_r": 56.0,
+          "knee_r": 66.0,
+          "ankle_r": 23.0,
+          "hip_l": 30.326,
+          "knee_l": 76.72,
+          "ankle_l": 34.395,
+          "shoulder_l": 28.093,
+          "elbow_l": 130.978,
+          "shoulder_r": 28.093,
+          "elbow_r": 130.978
+        }
+      },
+      {
+        "t": 1.2,
+        "via": true,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 13.667,
+          "head": -13.667,
+          "hip_r": 60.333,
+          "knee_r": 75.333,
+          "ankle_r": 28.667,
+          "hip_l": 33.631,
+          "knee_l": 86.048,
+          "ankle_l": 36.084,
+          "shoulder_l": 34.267,
+          "elbow_l": 136.192,
+          "shoulder_r": 34.267,
+          "elbow_r": 136.192
+        }
+      },
+      {
+        "t": 1.5,
+        "via": true,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 14.333,
+          "head": -14.333,
+          "hip_r": 64.667,
+          "knee_r": 84.667,
+          "ankle_r": 34.333,
+          "hip_l": 36.537,
+          "knee_l": 95.184,
+          "ankle_l": 37.98,
+          "shoulder_l": 44.278,
+          "elbow_l": 139.828,
+          "shoulder_r": 44.278,
+          "elbow_r": 139.828
+        }
+      },
+      {
+        "t": 1.8,
+        "via": false,
+        "label": "Keep your heel down",
+        "pose": {
+          "trunk": 15.0,
+          "head": -15.0,
+          "hip_r": 69.0,
+          "knee_r": 94.0,
+          "ankle_r": 40.0,
+          "hip_l": 38.956,
+          "knee_l": 104.137,
+          "ankle_l": 40.181,
+          "shoulder_l": 58.134,
+          "elbow_l": 141.011,
+          "shoulder_r": 58.134,
+          "elbow_r": 141.011
+        }
+      },
+      {
+        "t": 2.1,
+        "via": true,
+        "label": "Pause",
+        "pose": {
+          "trunk": 15.0,
+          "head": -15.0,
+          "hip_r": 69.0,
+          "knee_r": 94.0,
+          "ankle_r": 40.0,
+          "hip_l": 38.956,
+          "knee_l": 104.137,
+          "ankle_l": 40.181,
+          "shoulder_l": 58.134,
+          "elbow_l": 141.011,
+          "shoulder_r": 58.134,
+          "elbow_r": 141.011
+        }
+      },
+      {
+        "t": 2.4,
+        "via": true,
+        "label": "Pause",
+        "pose": {
+          "trunk": 15.0,
+          "head": -15.0,
+          "hip_r": 69.0,
+          "knee_r": 94.0,
+          "ankle_r": 40.0,
+          "hip_l": 38.956,
+          "knee_l": 104.137,
+          "ankle_l": 40.181,
+          "shoulder_l": 58.134,
+          "elbow_l": 141.011,
+          "shoulder_r": 58.134,
+          "elbow_r": 141.011
+        }
+      },
+      {
+        "t": 2.7,
+        "via": false,
+        "label": "Pause",
+        "pose": {
+          "trunk": 15.0,
+          "head": -15.0,
+          "hip_r": 69.0,
+          "knee_r": 94.0,
+          "ankle_r": 40.0,
+          "hip_l": 38.956,
+          "knee_l": 104.137,
+          "ankle_l": 40.181,
+          "shoulder_l": 58.134,
+          "elbow_l": 141.011,
+          "shoulder_r": 58.134,
+          "elbow_r": 141.011
+        }
+      },
+      {
+        "t": 3.0,
+        "via": true,
+        "label": "Return",
+        "pose": {
+          "trunk": 14.333,
+          "head": -14.333,
+          "hip_r": 64.667,
+          "knee_r": 84.667,
+          "ankle_r": 34.333,
+          "hip_l": 36.537,
+          "knee_l": 95.184,
+          "ankle_l": 37.98,
+          "shoulder_l": 44.278,
+          "elbow_l": 139.828,
+          "shoulder_r": 44.278,
+          "elbow_r": 139.828
+        }
+      },
+      {
+        "t": 3.3,
+        "via": true,
+        "label": "Return",
+        "pose": {
+          "trunk": 13.667,
+          "head": -13.667,
+          "hip_r": 60.333,
+          "knee_r": 75.333,
+          "ankle_r": 28.667,
+          "hip_l": 33.631,
+          "knee_l": 86.048,
+          "ankle_l": 36.084,
+          "shoulder_l": 34.267,
+          "elbow_l": 136.192,
+          "shoulder_r": 34.267,
+          "elbow_r": 136.192
+        }
+      },
+      {
+        "t": 3.6,
+        "via": true,
+        "label": "Return",
+        "pose": {
+          "trunk": 13.0,
+          "head": -13.0,
+          "hip_r": 56.0,
+          "knee_r": 66.0,
+          "ankle_r": 23.0,
+          "hip_l": 30.326,
+          "knee_l": 76.72,
+          "ankle_l": 34.395,
+          "shoulder_l": 28.093,
+          "elbow_l": 130.978,
+          "shoulder_r": 28.093,
+          "elbow_r": 130.978
+        }
+      },
+      {
+        "t": 3.9,
+        "via": true,
+        "label": "Return",
+        "pose": {
+          "trunk": 12.333,
+          "head": -12.333,
+          "hip_r": 51.667,
+          "knee_r": 56.667,
+          "ankle_r": 17.333,
+          "hip_l": 26.666,
+          "knee_l": 67.164,
+          "ankle_l": 32.831,
+          "shoulder_l": 24.938,
+          "elbow_l": 124.909,
+          "shoulder_r": 24.938,
+          "elbow_r": 124.909
+        }
+      },
+      {
+        "t": 4.2,
+        "via": true,
+        "label": "Return",
+        "pose": {
+          "trunk": 11.667,
+          "head": -11.667,
+          "hip_r": 47.333,
+          "knee_r": 47.333,
+          "ankle_r": 11.667,
+          "hip_l": 22.659,
+          "knee_l": 57.301,
+          "ankle_l": 31.308,
+          "shoulder_l": 23.922,
+          "elbow_l": 118.484,
+          "shoulder_r": 23.922,
+          "elbow_r": 118.484
+        }
+      },
+      {
+        "t": 4.5,
+        "via": false,
+        "label": "Return",
+        "pose": {
+          "trunk": 11.0,
+          "head": -11.0,
+          "hip_r": 43.0,
+          "knee_r": 38.0,
+          "ankle_r": 6.0,
+          "hip_l": 18.255,
+          "knee_l": 46.97,
+          "ankle_l": 29.715,
+          "shoulder_l": 24.364,
+          "elbow_l": 112.032,
+          "shoulder_r": 24.364,
+          "elbow_r": 112.032
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "suitcase_carry",
+  "name": "Suitcase carry",
+  "library_id": null,
+  "equipment": ["kettlebell"],
+  "cues": [
+    "Pick up one heavy kettlebell or dumbbell like a deadlift, not by leaning",
+    "Stand tall, shoulders level, as if a second bell were in the other hand",
+    "Walk slowly and normally; short, quiet steps",
+    "Grip hard, arm long, the bell just off your thigh",
+    "Swap hands halfway; put it down the way you picked it up"
+  ],
+  "faults": ["Leaning away from the bell or towards it", "Hitching the hip or shrugging the loaded shoulder", "Bell banging into the leg", "Walking fast to get it over with"],
+  "easier": "A lighter bell, or a farmer's carry with one in each hand",
+  "harder": "A heavier bell, or hold it in the rack position at the shoulder",
+  "animation": {
+    "camera": {"az": 65, "el": 12},
+    "breaks": {"planted": "walking on the spot: the ground moves under the feet, as on a treadmill"},
+    "props": [{"kind": "kettlebell", "at": "hand_r"}],
+    "keyframes": [
+      {"t": 0, "label": "near heel down", "pose": {"pin": "hip", "trunk": 2, "hip_l": -12, "hip_r": 22, "knee_l": 18, "knee_r": 3, "ankle_l": -14, "ankle_r": 2, "shoulder_l": -14, "shoulder_abd_l": 10, "shoulder_abd_r": 7, "elbow_l": 15}},
+      {"t": 0.5, "via": true, "pose": {"pin": "hip", "trunk": 2, "hip_l": 18, "hip_r": 3, "knee_l": 55, "knee_r": 10, "ankle_l": 8, "ankle_r": 6, "shoulder_abd_l": 10, "shoulder_abd_r": 7, "elbow_l": 15}},
+      {"t": 1.0, "label": "far heel down", "pose": {"pin": "hip", "trunk": 2, "hip_l": 22, "hip_r": -12, "knee_l": 3, "knee_r": 18, "ankle_l": 2, "ankle_r": -14, "shoulder_l": 14, "shoulder_abd_l": 10, "shoulder_abd_r": 7, "elbow_l": 15}},
+      {"t": 1.5, "via": true, "pose": {"pin": "hip", "trunk": 2, "hip_l": 3, "hip_r": 18, "knee_l": 10, "knee_r": 55, "ankle_l": 6, "ankle_r": 8, "shoulder_abd_l": 10, "shoulder_abd_r": 7, "elbow_l": 15}},
+      {"t": 2.0, "label": "near heel down", "pose": {"pin": "hip", "trunk": 2, "hip_l": -12, "hip_r": 22, "knee_l": 18, "knee_r": 3, "ankle_l": -14, "ankle_r": 2, "shoulder_l": -14, "shoulder_abd_l": 10, "shoulder_abd_r": 7, "elbow_l": 15}}
+    ]
+  }
+}

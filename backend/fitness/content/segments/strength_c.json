@@ -1,0 +1,44 @@
+{
+  "segment": "strength_c",
+  "title": "Deadlift, incline press, split squat",
+  "intent": "The week's heavy hinge, an upper-body press and single-leg work. Tomorrow is the long easy session, so every set stops two or three reps short of failure: leave worked, not wrecked. Deadlift first and on its own; then alternate incline press and split squat sets, which fits 15 sets in about 40 minutes.",
+  "items": [
+    {
+      "exercise": "deadlift",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 150,
+      "load": "RPE 7 to 8: two or three reps left",
+      "tempo": "Up in about 1 s, down in about 2 s, a full stop on the floor each rep",
+      "notes": "Warm-up sets, not logged, 60 s apart: empty bar x 8 (from blocks or a stack of plates at mid-shin if your light plates are small), then about 40% of today's load x 5, 60% x 3, 80% x 2. Choosing the load the first time: keep ramping in 10 kg jumps for sets of 3 until one moves noticeably slower than the last; that is about right for set 1. Aim for 8 reps with two left. If set 1 passes 10, add 5 kg; if it stops before 6, take 5 kg off. Keep the load for all five sets and let the reps fall. End a set when your back starts to round or the bar drifts off your legs, not when your legs give out. Double overhand grip for as long as you can hold it; straps for the last sets are fine. Log the load and the reps of your worst set: the app adds 2.5 kg once every set reaches 10."
+    },
+    {
+      "exercise": "incline_bench_press",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 60,
+      "load": "RPE 8: two reps left; never grind a rep alone",
+      "tempo": "2 s down, touch, press",
+      "notes": "Set the rack's safety arms 2 to 3 cm below your chest at the bottom before the first set: you train alone. Warm-up sets, not logged: empty bar x 10, about 50% x 5, 75% x 3. Choosing the load the first time: from the 75% set, add 5 kg at a time for sets of 3 until one slows; start set 1 there and aim for 8. Rest 60 s, do a set of split squats, rest 60 s, then the next incline set: about 3 minutes between incline sets. If the split squat has been dropped today, rest 2 minutes between incline sets instead. Log the load and the reps of your worst set."
+    },
+    {
+      "exercise": "split_squat",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 60,
+      "load": "RPE 7: three reps left on the weaker leg",
+      "tempo": "2 s down, no bounce, stand up in 1 s",
+      "notes": "Warm-up set, not logged: 6 each leg with no weight, to find the stance. Weaker leg first, then match its reps on the other. Choosing the load the first time: a pair of dumbbells you could do about 10 with on the weaker leg; if the first set passes 10, go up a pair. Hold them by your sides; if grip runs out before your legs, that is fine for now and grip will catch up. Stay three reps short: split squats make you sore, and tomorrow is a long session. Log the total of both dumbbells and the reps of your worse leg on your worst set. The app adds 2.5 kg; if your dumbbells jump in bigger steps, use the next pair up and stay there until every set reaches 10 again."
+    }
+  ],
+  "sources": [
+    "Grgic J, Schoenfeld BJ, Skrepnik M, Davies TB, Mikulic P, Sports Medicine, 2018: systematic review; rests longer than 2 min gave larger strength gains in trained lifters, hence 150 s on the deadlift and about 3 min between sets of each paired lift",
+    "Weakley JJS et al., European Journal of Applied Physiology, 2017: supersets and tri-sets did the same work in less time than traditional sets, at a higher perceived effort; the reason for alternating incline press and split squat",
+    "Zourdos MC et al., Journal of Strength and Conditioning Research, 2016: the reps-in-reserve RPE scale; how loads are set here instead of percentages of a tested maximum",
+    "Refalo MC, Helms ER, Trexler ET, Hamilton DL, Fyfe JJ, Sports Medicine, 2023: meta-analysis; stopping a few reps short of failure gave similar muscle growth to training to failure",
+    "Morán-Navarro R et al., European Journal of Applied Physiology, 2017: sets taken to failure needed 24 to 48 h longer to recover than the same work stopped short; why nothing goes to failure the day before the long session",
+    "Wilson JM et al., Journal of Strength and Conditioning Research, 2012: meta-analysis of concurrent training; running interfered with strength and power more than cycling did",
+    "Rodríguez-Ridao D, Antequera-Vique JA, Martín-Fuentes I, Muyor JM, International Journal of Environmental Research and Public Health, 2020: upper pectoral activity was highest around a 30° bench; steeper benches shifted work to the front deltoid",
+    "Speirs DE, Bennett MA, Finn CV, Turner AP, Journal of Strength and Conditioning Research, 2016: rear-foot-elevated split squats built lower-body strength as well as back squats over five weeks"
+  ]
+}

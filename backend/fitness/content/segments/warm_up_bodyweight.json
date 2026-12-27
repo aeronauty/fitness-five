@@ -1,0 +1,58 @@
+{
+  "segment": "warm_up_bodyweight",
+  "title": "Warm-up",
+  "intent": "Ten minutes from cold to ready, the same for lifting and cardio days: raise the heart rate, take the hips, hamstrings, upper back and shoulders through their range, wake the glutes, then rehearse the squat. It should feel easy; you finish warm and slightly breathless, not tired. With no machine, the first minutes are an easy jog.",
+  "items": [
+    {
+      "exercise": "easy_run",
+      "minutes": 3,
+      "load": "RPE 3, building to 5 in the last minute",
+      "notes": "Jog round the block, or march and jog on the spot."
+    },
+    {
+      "exercise": "inchworm",
+      "minutes": 1,
+      "reps": 4,
+      "notes": "Slow. Pause one breath in the plank."
+    },
+    {
+      "exercise": "worlds_greatest_stretch",
+      "minutes": 2,
+      "reps": "3 each side",
+      "notes": "One breath in each position."
+    },
+    {
+      "exercise": "leg_swing",
+      "minutes": 1,
+      "reps": "10 each side",
+      "notes": "Range grows swing by swing."
+    },
+    {
+      "exercise": "glute_bridge",
+      "minutes": 1,
+      "reps": 10,
+      "tempo": "2 s hold at the top"
+    },
+    {
+      "exercise": "band_pass_through",
+      "minutes": 1,
+      "reps": 10,
+      "load": "lightest band",
+      "notes": "Before overhead pressing or pull-ups, add 10 band pull-aparts if there is time."
+    },
+    {
+      "exercise": "air_squat",
+      "minutes": 1,
+      "reps": 8,
+      "tempo": "3 s down, 2 s pause at the bottom",
+      "notes": "On lifting days the first barbell warm-up sets follow straight on; on cardio days, go."
+    }
+  ],
+  "sources": [
+    "Fradkin AJ, Zazryn TR, Smoliga JM, J Strength Cond Res, 2010: meta-analysis; warming up improved performance in 79% of criteria examined, with little evidence of harm",
+    "Bishop D, Sports Med, 2003: active warm-up raises muscle temperature and performance; it should be easy enough not to cause fatigue",
+    "Behm DG, Chaouachi A, Eur J Appl Physiol, 2011: dynamic stretching before exercise does not impair, and may help, performance; long static holds can reduce it",
+    "Behm DG et al., Appl Physiol Nutr Metab, 2016: static holds under 60 s per muscle have trivial effects; a dynamic warm-up is the safer default before power and strength",
+    "McCrary JM, Ackermann BJ, Halaki M, Br J Sports Med, 2015: upper-body warm-ups with dynamic movement improve upper-body performance"
+  ]
+}

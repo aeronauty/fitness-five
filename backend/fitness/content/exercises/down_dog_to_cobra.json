@@ -1,0 +1,27 @@
+{
+  "id": "down_dog_to_cobra",
+  "name": "Down dog to cobra",
+  "library_id": null,
+  "equipment": ["mat"],
+  "cues": ["Down dog: push the floor away, hips up and back, heels reaching down", "Bend the knees if the back rounds; a long spine matters more than straight legs", "Roll forward through plank, then lower the hips and lift the chest into cobra", "Cobra: shoulders down, elbows soft, push the chest forward rather than up", "Breathe out into down dog, in into cobra"],
+  "faults": ["Shrugging the shoulders to the ears in cobra", "Cranking the lower back: stop where the stretch is in the front of the hips and belly", "Rounding the back in down dog to get the heels down"],
+  "easier": "Hands on a bench or box; cobra on the forearms (sphinx)",
+  "harder": "Upward dog in place of cobra, hips and knees off the floor; pedal the heels in down dog",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.6, "y": 0, "w": 1.15, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "down dog: hips high, heels reaching down", "pose": {"trunk": 128.0, "head": 0, "hip_l": 80.3, "knee_l": 3.3, "ankle_l": 23.0, "shoulder_l": 177.7, "elbow_l": 4.6, "hip_r": 80.3, "knee_r": 3.3, "ankle_r": 23.0, "shoulder_r": 177.7, "elbow_r": 4.6, "pin": "hip", "x": -0.113, "hip_y": 0.416}},
+      {"t": 2.5, "label": "down dog", "pose": {"trunk": 128.0, "head": 0, "hip_l": 80.3, "knee_l": 3.3, "ankle_l": 23.0, "shoulder_l": 177.7, "elbow_l": 4.6, "hip_r": 80.3, "knee_r": 3.3, "ankle_r": 23.0, "shoulder_r": 177.7, "elbow_r": 4.6, "pin": "hip", "x": -0.113, "hip_y": 0.416}},
+      {"t": 3.25, "via": true, "pose": {"pin": "hip", "x": -0.027, "hip_y": 0.374, "trunk": 100.2, "head": -5.0, "hip_l": 40.1, "hip_r": 40.1, "knee_l": 1.6, "knee_r": 1.6, "ankle_l": 15.2, "ankle_r": 15.2, "shoulder_l": 129.9, "shoulder_r": 129.9, "elbow_l": 4.2, "elbow_r": 4.2}},
+      {"t": 4.0, "label": "plank", "pose": {"trunk": 72.3, "head": -10, "hip_l": 0.0, "knee_l": 0.0, "ankle_l": 7.3, "shoulder_l": 82.1, "elbow_l": 3.7, "hip_r": 0.0, "knee_r": 0.0, "ankle_r": 7.3, "shoulder_r": 82.1, "elbow_r": 3.7, "pin": "hip", "x": 0.058, "hip_y": 0.277}},
+      {"t": 4.75, "via": true, "pose": {"pin": "hip", "x": 0.096, "hip_y": 0.211, "trunk": 67.2, "head": -20.0, "hip_l": -15.7, "hip_r": -15.7, "knee_l": 2.6, "knee_r": 2.6, "ankle_l": 7.8, "ankle_r": 7.8, "shoulder_l": 46.8, "shoulder_r": 46.8, "elbow_l": 57.6, "elbow_r": 57.6}},
+      {"t": 5.5, "label": "cobra: hips down, chest up", "pose": {"trunk": 62, "head": -30, "hip_l": -31.3, "knee_l": 5.2, "ankle_l": 8.4, "shoulder_l": 11.4, "elbow_l": 111.4, "hip_r": -31.3, "knee_r": 5.2, "ankle_r": 8.4, "shoulder_r": 11.4, "elbow_r": 111.4, "pin": "hip", "x": 0.133, "hip_y": 0.07}},
+      {"t": 7.5, "label": "cobra", "pose": {"trunk": 62, "head": -30, "hip_l": -31.3, "knee_l": 5.2, "ankle_l": 8.4, "shoulder_l": 11.4, "elbow_l": 111.4, "hip_r": -31.3, "knee_r": 5.2, "ankle_r": 8.4, "shoulder_r": 11.4, "elbow_r": 111.4, "pin": "hip", "x": 0.133, "hip_y": 0.07}},
+      {"t": 8.25, "via": true, "pose": {"pin": "hip", "x": 0.096, "hip_y": 0.211, "trunk": 67.2, "head": -20.0, "hip_l": -15.7, "hip_r": -15.7, "knee_l": 2.6, "knee_r": 2.6, "ankle_l": 7.8, "ankle_r": 7.8, "shoulder_l": 46.7, "shoulder_r": 46.7, "elbow_l": 57.6, "elbow_r": 57.6}},
+      {"t": 9.0, "label": "plank", "pose": {"trunk": 72.3, "head": -10, "hip_l": 0.0, "knee_l": 0.0, "ankle_l": 7.3, "shoulder_l": 82.1, "elbow_l": 3.7, "hip_r": 0.0, "knee_r": 0.0, "ankle_r": 7.3, "shoulder_r": 82.1, "elbow_r": 3.7, "pin": "hip", "x": 0.058, "hip_y": 0.277}},
+      {"t": 9.75, "via": true, "pose": {"pin": "hip", "x": -0.028, "hip_y": 0.374, "trunk": 100.2, "head": -5.0, "hip_l": 40.1, "hip_r": 40.1, "knee_l": 1.6, "knee_r": 1.6, "ankle_l": 15.1, "ankle_r": 15.1, "shoulder_l": 129.9, "shoulder_r": 129.9, "elbow_l": 4.2, "elbow_r": 4.2}},
+      {"t": 10.5, "pose": {"trunk": 128.0, "head": 0, "hip_l": 80.3, "knee_l": 3.3, "ankle_l": 23.0, "shoulder_l": 177.7, "elbow_l": 4.6, "hip_r": 80.3, "knee_r": 3.3, "ankle_r": 23.0, "shoulder_r": 177.7, "elbow_r": 4.6, "pin": "hip", "x": -0.113, "hip_y": 0.416}}
+    ]
+  }
+}

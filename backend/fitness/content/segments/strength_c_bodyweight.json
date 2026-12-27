@@ -1,0 +1,39 @@
+{
+  "segment": "strength_c_bodyweight",
+  "title": "Single-leg hinge, decline push-up, lunge",
+  "intent": "The C day with no kit: the single-leg Romanian deadlift is the hinge, feet up on the chair for the press, lunges for the legs. Away from the home kit: the same block, same sets, so the week's quota still counts. Progression is tracked for these lifts on their own.",
+  "items": [
+    {
+      "exercise": "single_leg_rdl",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 90,
+      "load": "RPE 7 to 8",
+      "tempo": "3 s down, 1 s up",
+      "notes": "A backpack in the opposite hand. Each leg in turn is one set."
+    },
+    {
+      "exercise": "decline_push_up",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 60,
+      "load": "RPE 8",
+      "tempo": "2 s down, push",
+      "notes": "Alternate with the lunge."
+    },
+    {
+      "exercise": "walking_lunge",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 60,
+      "load": "RPE 7",
+      "tempo": "2 s down, 1 s up",
+      "notes": "Down a corridor if there is one; otherwise step back and swap legs."
+    }
+  ],
+  "sources": [
+    "Kikuchi N, Nakazato K. Journal of Exercise Science and Fitness, 2017: push-ups taken to a similar effort gave bench-press-like gains in strength and muscle over eight weeks.",
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: muscle grows across load ranges when sets end near failure, which is how bodyweight work earns its place.",
+    "McCurdy KW, Langford GA, Doscher MW, Wiley LP, Mallard KG. Journal of Strength and Conditioning Research, 2005: eight weeks of unilateral leg training improved bilateral strength and jumping about as much as bilateral training did."
+  ]
+}

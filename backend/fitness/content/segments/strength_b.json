@@ -1,0 +1,18 @@
+{
+  "segment": "strength_b",
+  "title": "Press, pull, hinge",
+  "intent": "A vertical push and pull worked hard, then a light hinge. Finish the press and pull-up sets with one to three reps left; keep the Romanian deadlift easy, because the legs have cardio either side.",
+  "items": [
+    {"exercise": "overhead_press", "sets": 5, "reps": "6 to 10", "rest_s": 120, "load": "RPE 7 to 8: two or three reps in reserve", "tempo": "press in 1 s, lower in 2 s", "notes": "Warm-up: empty bar x 10, then about half the working load x 5 and three-quarters x 3. Choose a load you can lift 6 to 10 times on every set. When all five sets reach 10, add 2.5 kg and start back at 6. To save time, alternate with pull-ups: press, rest 60 s, pull, rest 60 s."},
+    {"exercise": "pull_up", "sets": 5, "reps": "6 to 10", "rest_s": 120, "load": "bodyweight; RPE 8, stop one or two reps short", "tempo": "pull in 1 s, lower in 2 to 3 s", "notes": "Warm-up: 5 scapular pulls (straight arms, shoulders down) and 3 easy pull-ups. Fewer than 6 strict reps: use a band or jump up and lower for 3 to 5 s, and log the band. When all five sets reach 10, add 2.5 kg on a belt or a dumbbell between the feet."},
+    {"exercise": "romanian_deadlift", "sets": 5, "reps": "6 to 10", "rest_s": 90, "load": "RPE 6: four reps in reserve", "tempo": "lower in 3 s, pause 1 s, stand in 1 s", "notes": "Warm-up: empty bar x 10, then one set of 5 halfway to the working load. Light means light: every rep should look like the first, and the hamstrings should feel stretched, not tired. Add 2.5 kg only when all five sets of 10 still feel like RPE 6."}
+  ],
+  "sources": [
+    "Momma et al., British Journal of Sports Medicine, 2022: 30 to 60 min a week of muscle-strengthening activity is linked to 10 to 20% lower all-cause mortality",
+    "Schoenfeld et al., Journal of Strength and Conditioning Research, 2017: heavier loads give more strength; muscle growth is similar across load ranges taken near failure",
+    "Helms et al., Strength and Conditioning Journal, 2016: reps in reserve as a way to set and adjust load",
+    "Grgic et al., Sports Medicine, 2018: rests of 2 min or more suit strength gains in trained lifters",
+    "Robbins et al., Journal of Strength and Conditioning Research, 2010: alternating opposing muscle groups keeps the work done in less time",
+    "McAllister et al., Journal of Strength and Conditioning Research, 2014: the Romanian deadlift is among the highest hamstring activators of common exercises"
+  ]
+}

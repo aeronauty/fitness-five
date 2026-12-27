@@ -1,0 +1,4441 @@
+{
+  "air_squat.json": [
+    {
+      "pose": {
+        "shoulder_l": 70,
+        "shoulder_r": 70
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 45,
+        "ankle_r": 45,
+        "head": -20,
+        "hip_l": 115,
+        "hip_r": 115,
+        "knee_l": 120,
+        "knee_r": 120,
+        "shoulder_l": 100,
+        "shoulder_r": 100,
+        "trunk": 40
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "shoulder_l": 70,
+        "shoulder_r": 70
+      },
+      "t": 2.2
+    }
+  ],
+  "ankle_rock.json": [
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": 1.0,
+        "elbow_l": 88.6,
+        "elbow_r": 88.6,
+        "head": 10,
+        "hip_l": 12.0,
+        "hip_r": 119.1,
+        "hip_y": 0.244,
+        "knee_l": 91.0,
+        "knee_r": 102.1,
+        "pin": "hip",
+        "shoulder_l": 9.0,
+        "shoulder_r": 9.0,
+        "trunk": 18,
+        "x": 0.026
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": 34.1,
+        "elbow_l": 96.3,
+        "elbow_r": 96.3,
+        "head": 10,
+        "hip_l": -24.0,
+        "hip_r": 123.8,
+        "hip_y": 0.182,
+        "knee_l": 55.0,
+        "knee_r": 139.9,
+        "pin": "hip",
+        "shoulder_l": 6.8,
+        "shoulder_r": 6.8,
+        "trunk": 18,
+        "x": 0.164
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": 1.0,
+        "elbow_l": 88.6,
+        "elbow_r": 88.6,
+        "head": 10,
+        "hip_l": 12.0,
+        "hip_r": 119.1,
+        "hip_y": 0.244,
+        "knee_l": 91.0,
+        "knee_r": 102.1,
+        "pin": "hip",
+        "shoulder_l": 9.0,
+        "shoulder_r": 9.0,
+        "trunk": 18,
+        "x": 0.026
+      },
+      "t": 2.4
+    }
+  ],
+  "back_squat.json": [
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "elbow_l": 160,
+        "elbow_r": 160,
+        "head": -5,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 0,
+        "knee_r": 0,
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": 5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 30.0,
+        "ankle_r": 30.0,
+        "elbow_l": 160,
+        "elbow_r": 160,
+        "head": -25,
+        "hip_l": 135.8,
+        "hip_r": 135.8,
+        "knee_l": 125,
+        "knee_r": 125,
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": 40.8
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "elbow_l": 160,
+        "elbow_r": 160,
+        "head": -5,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 0,
+        "knee_r": 0,
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": 5
+      },
+      "t": 3.0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "elbow_l": 160,
+        "elbow_r": 160,
+        "head": -5,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 0,
+        "knee_r": 0,
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": 5
+      },
+      "t": 3.6
+    }
+  ],
+  "band_pass_through.json": [
+    {
+      "pose": {
+        "shoulder_l": 15,
+        "shoulder_r": 15
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "shoulder_l": 175,
+        "shoulder_r": 175
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "head": 5,
+        "shoulder_l": 190,
+        "shoulder_r": 190
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "shoulder_l": 175,
+        "shoulder_r": 175
+      },
+      "t": 2.8
+    },
+    {
+      "pose": {
+        "shoulder_l": 15,
+        "shoulder_r": 15
+      },
+      "t": 4.0
+    }
+  ],
+  "barbell_row.json": [
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": 4,
+        "head": -15,
+        "hip_l": 96,
+        "hip_r": 96,
+        "knee_l": 45,
+        "knee_r": 45,
+        "shoulder_l": 55,
+        "shoulder_r": 55,
+        "trunk": 55
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": 4,
+        "elbow_l": 86,
+        "elbow_r": 86,
+        "head": -15,
+        "hip_l": 96,
+        "hip_r": 96,
+        "knee_l": 45,
+        "knee_r": 45,
+        "shoulder_l": -31,
+        "shoulder_r": -31,
+        "trunk": 55
+      },
+      "t": 0.8
+    },
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": 4,
+        "elbow_l": 86,
+        "elbow_r": 86,
+        "head": -15,
+        "hip_l": 96,
+        "hip_r": 96,
+        "knee_l": 45,
+        "knee_r": 45,
+        "shoulder_l": -31,
+        "shoulder_r": -31,
+        "trunk": 55
+      },
+      "t": 1.6
+    },
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": 4,
+        "head": -15,
+        "hip_l": 96,
+        "hip_r": 96,
+        "knee_l": 45,
+        "knee_r": 45,
+        "shoulder_l": 55,
+        "shoulder_r": 55,
+        "trunk": 55
+      },
+      "t": 3.4
+    },
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": 4,
+        "head": -15,
+        "hip_l": 96,
+        "hip_r": 96,
+        "knee_l": 45,
+        "knee_r": 45,
+        "shoulder_l": 55,
+        "shoulder_r": 55,
+        "trunk": 55
+      },
+      "t": 3.8
+    }
+  ],
+  "bench_press.json": [
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": -10,
+        "hip_r": -10,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90,
+        "x": -0.05
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "elbow_l": 133.8,
+        "elbow_r": 133.8,
+        "hip_l": -10,
+        "hip_r": -10,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": -40.0,
+        "shoulder_r": -40.0,
+        "trunk": -90,
+        "x": -0.05
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "elbow_l": 133.8,
+        "elbow_r": 133.8,
+        "hip_l": -10,
+        "hip_r": -10,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": -40.0,
+        "shoulder_r": -40.0,
+        "trunk": -90,
+        "x": -0.05
+      },
+      "t": 2.3
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": -10,
+        "hip_r": -10,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90,
+        "x": -0.05
+      },
+      "t": 3.2
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": -10,
+        "hip_r": -10,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90,
+        "x": -0.05
+      },
+      "t": 3.8
+    }
+  ],
+  "bird_dog.json": [
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": 72,
+        "knee_l": 100,
+        "knee_r": 100,
+        "pin": "hip",
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 72
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": -50,
+        "head": 10,
+        "hip_l": -15,
+        "hip_r": 72,
+        "knee_l": 0,
+        "knee_r": 100,
+        "pin": "hip",
+        "shoulder_l": 72,
+        "shoulder_r": 160,
+        "trunk": 72
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": -50,
+        "head": 10,
+        "hip_l": -15,
+        "hip_r": 72,
+        "knee_l": 0,
+        "knee_r": 100,
+        "pin": "hip",
+        "shoulder_l": 72,
+        "shoulder_r": 160,
+        "trunk": 72
+      },
+      "t": 3.2
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": 72,
+        "knee_l": 100,
+        "knee_r": 100,
+        "pin": "hip",
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 72
+      },
+      "t": 4.4
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": 0,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": -15,
+        "knee_l": 100,
+        "knee_r": 0,
+        "pin": "hip",
+        "shoulder_l": 160,
+        "shoulder_r": 72,
+        "trunk": 72
+      },
+      "t": 5.6
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": 0,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": -15,
+        "knee_l": 100,
+        "knee_r": 0,
+        "pin": "hip",
+        "shoulder_l": 160,
+        "shoulder_r": 72,
+        "trunk": 72
+      },
+      "t": 7.6
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": 72,
+        "knee_l": 100,
+        "knee_r": 100,
+        "pin": "hip",
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 72
+      },
+      "t": 8.8
+    }
+  ],
+  "box_jump.json": [
+    {
+      "pose": {
+        "air": 0,
+        "x": 0
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 30,
+        "ankle_r": 30,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -20,
+        "hip_l": 85,
+        "hip_r": 85,
+        "knee_l": 75,
+        "knee_r": 75,
+        "shoulder_l": -55,
+        "shoulder_r": -55,
+        "trunk": 40,
+        "x": 0
+      },
+      "t": 0.7
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": -40,
+        "ankle_r": -40,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -5,
+        "hip_l": 10,
+        "hip_r": 10,
+        "knee_l": 0,
+        "knee_r": 0,
+        "shoulder_l": 165,
+        "shoulder_r": 165,
+        "trunk": 15,
+        "x": 0.067
+      },
+      "t": 0.95
+    },
+    {
+      "pose": {
+        "air": 0.42,
+        "ankle_l": 25,
+        "ankle_r": 25,
+        "elbow_l": 20,
+        "elbow_r": 20,
+        "head": -10,
+        "hip_l": 110,
+        "hip_r": 110,
+        "knee_l": 115,
+        "knee_r": 115,
+        "shoulder_l": 80,
+        "shoulder_r": 80,
+        "trunk": 30,
+        "x": 0.2
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "air": 0.28,
+        "ankle_l": 30,
+        "ankle_r": 30,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -20,
+        "hip_l": 80,
+        "hip_r": 80,
+        "knee_l": 75,
+        "knee_r": 75,
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": 35,
+        "x": 0.37
+      },
+      "t": 1.45
+    },
+    {
+      "pose": {
+        "air": 0.28,
+        "x": 0.37
+      },
+      "t": 2.1
+    },
+    {
+      "pose": {
+        "air": 0.271,
+        "ankle_l": 10,
+        "ankle_r": -8.8,
+        "hip_l": -30,
+        "hip_r": 34.3,
+        "knee_l": 0,
+        "knee_r": 23.8,
+        "shoulder_l": 5.2,
+        "shoulder_r": -3.5,
+        "trunk": 1.8,
+        "x": 0.37
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 5,
+        "ankle_r": -25,
+        "hip_l": 5,
+        "hip_r": 98,
+        "knee_l": 5,
+        "knee_r": 68,
+        "shoulder_l": 15,
+        "shoulder_r": -10,
+        "trunk": 5,
+        "x": 0.37
+      },
+      "t": 2.9
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 5,
+        "ankle_r": 15,
+        "hip_l": 5,
+        "hip_r": 126,
+        "knee_l": 5,
+        "knee_r": 116,
+        "shoulder_l": 15,
+        "shoulder_r": -10,
+        "trunk": 5,
+        "x": 0.253
+      },
+      "t": 3.2
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 0,
+        "ankle_r": 40,
+        "hip_l": 5,
+        "hip_r": 85,
+        "knee_l": 0,
+        "knee_r": 150,
+        "shoulder_l": 0,
+        "shoulder_r": 5,
+        "trunk": 5,
+        "x": 0.01
+      },
+      "t": 3.5
+    },
+    {
+      "pose": {
+        "air": 0,
+        "x": 0
+      },
+      "t": 3.9
+    }
+  ],
+  "broad_jump.json": [
+    {
+      "pose": {
+        "air": 0,
+        "x": -0.42
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 30,
+        "ankle_r": 30,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -20,
+        "hip_l": 85,
+        "hip_r": 85,
+        "knee_l": 75,
+        "knee_r": 75,
+        "shoulder_l": -55,
+        "shoulder_r": -55,
+        "trunk": 40,
+        "x": -0.42
+      },
+      "t": 0.7
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 0,
+        "ankle_r": 0,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 0,
+        "knee_r": 0,
+        "shoulder_l": 150,
+        "shoulder_r": 150,
+        "trunk": 40,
+        "x": -0.363
+      },
+      "t": 0.95
+    },
+    {
+      "pose": {
+        "air": 0.2,
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 75,
+        "hip_r": 75,
+        "knee_l": 65,
+        "knee_r": 65,
+        "shoulder_l": 120,
+        "shoulder_r": 120,
+        "trunk": 20,
+        "x": 0.02
+      },
+      "t": 1.25
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 35,
+        "ankle_r": 35,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -25,
+        "hip_l": 115,
+        "hip_r": 115,
+        "knee_l": 105,
+        "knee_r": 105,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 45,
+        "x": 0.42
+      },
+      "t": 1.55
+    },
+    {
+      "pose": {
+        "air": 0,
+        "ankle_l": 35,
+        "ankle_r": 35,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -25,
+        "hip_l": 115,
+        "hip_r": 115,
+        "knee_l": 105,
+        "knee_r": 105,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 45,
+        "x": 0.42
+      },
+      "t": 2.1
+    },
+    {
+      "pose": {
+        "air": 0,
+        "x": 0.42
+      },
+      "t": 2.6
+    },
+    {
+      "pose": {
+        "hip_y": 0.536,
+        "pin": "hip",
+        "x": 0.42
+      },
+      "t": 2.7
+    },
+    {
+      "pose": {
+        "ankle_l": 23.9,
+        "ankle_r": 9.5,
+        "hip_l": 37.4,
+        "hip_r": 14.3,
+        "hip_y": 0.525,
+        "knee_l": 66.3,
+        "knee_r": 23.8,
+        "pin": "hip",
+        "trunk": 0,
+        "x": 0.4
+      },
+      "t": 2.92
+    },
+    {
+      "pose": {
+        "ankle_l": 24.9,
+        "ankle_r": -2.5,
+        "hip_l": -32.6,
+        "hip_r": 26.5,
+        "hip_y": 0.51,
+        "knee_l": 0.2,
+        "knee_r": 24.0,
+        "pin": "hip",
+        "trunk": 0,
+        "x": 0.3
+      },
+      "t": 3.14
+    },
+    {
+      "pose": {
+        "ankle_l": 25.4,
+        "ankle_r": -25.1,
+        "hip_l": -25.1,
+        "hip_r": 25.4,
+        "hip_y": 0.49,
+        "knee_l": 0.2,
+        "knee_r": 0.2,
+        "pin": "hip",
+        "trunk": 0,
+        "x": 0.21
+      },
+      "t": 3.36
+    },
+    {
+      "pose": {
+        "ankle_l": 26.2,
+        "ankle_r": -48.4,
+        "hip_l": 4.4,
+        "hip_r": 38.6,
+        "hip_y": 0.51,
+        "knee_l": 30.6,
+        "knee_r": 0.2,
+        "pin": "hip",
+        "trunk": 0,
+        "x": 0.09
+      },
+      "t": 3.58
+    },
+    {
+      "pose": {
+        "ankle_l": 8.0,
+        "ankle_r": 19.6,
+        "hip_l": 15.2,
+        "hip_r": 42.0,
+        "hip_y": 0.525,
+        "knee_l": 23.2,
+        "knee_r": 69.6,
+        "pin": "hip",
+        "trunk": 0,
+        "x": -0.03
+      },
+      "t": 3.8
+    },
+    {
+      "pose": {
+        "ankle_l": -2.5,
+        "ankle_r": 24.9,
+        "hip_l": 26.5,
+        "hip_r": -32.6,
+        "hip_y": 0.51,
+        "knee_l": 24.0,
+        "knee_r": 0.2,
+        "pin": "hip",
+        "trunk": 0,
+        "x": -0.12
+      },
+      "t": 4.02
+    },
+    {
+      "pose": {
+        "ankle_l": -25.1,
+        "ankle_r": 25.4,
+        "hip_l": 25.4,
+        "hip_r": -25.1,
+        "hip_y": 0.49,
+        "knee_l": 0.2,
+        "knee_r": 0.2,
+        "pin": "hip",
+        "trunk": 0,
+        "x": -0.21
+      },
+      "t": 4.24
+    },
+    {
+      "pose": {
+        "ankle_l": -48.4,
+        "ankle_r": 26.2,
+        "hip_l": 38.6,
+        "hip_r": 4.4,
+        "hip_y": 0.51,
+        "knee_l": 0.2,
+        "knee_r": 30.6,
+        "pin": "hip",
+        "trunk": 0,
+        "x": -0.33
+      },
+      "t": 4.46
+    },
+    {
+      "pose": {
+        "ankle_l": 24.1,
+        "ankle_r": 14.3,
+        "hip_l": 27.6,
+        "hip_r": 9.6,
+        "hip_y": 0.525,
+        "knee_l": 57.7,
+        "knee_r": 23.8,
+        "pin": "hip",
+        "trunk": 0,
+        "x": -0.4
+      },
+      "t": 4.68
+    },
+    {
+      "pose": {
+        "hip_y": 0.536,
+        "pin": "hip",
+        "x": -0.42
+      },
+      "t": 4.9
+    },
+    {
+      "pose": {
+        "air": 0,
+        "x": -0.42
+      },
+      "t": 5.0
+    }
+  ],
+  "calf_stretch_wall.json": [
+    {
+      "pose": {
+        "ankle_l": 2.6,
+        "ankle_r": 22,
+        "elbow_l": 81,
+        "elbow_r": 81,
+        "head": -5,
+        "hip_l": 53.3,
+        "hip_r": 0,
+        "hip_y": 0.5002,
+        "knee_l": 33.8,
+        "knee_r": 0,
+        "pin": "foot_r",
+        "shoulder_l": 66,
+        "shoulder_r": 66,
+        "trunk": 22,
+        "x": -0.3
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 2.6,
+        "ankle_r": 22,
+        "elbow_l": 81,
+        "elbow_r": 81,
+        "head": -5,
+        "hip_l": 53.3,
+        "hip_r": 0,
+        "hip_y": 0.5002,
+        "knee_l": 33.8,
+        "knee_r": 0,
+        "pin": "foot_r",
+        "shoulder_l": 66,
+        "shoulder_r": 66,
+        "trunk": 22,
+        "x": -0.3
+      },
+      "t": 3
+    },
+    {
+      "pose": {
+        "ankle_l": 1.0,
+        "ankle_r": 35,
+        "elbow_l": 45,
+        "elbow_r": 45,
+        "head": -5,
+        "hip_l": 49.4,
+        "hip_r": 9,
+        "hip_y": 0.4906,
+        "knee_l": 36.5,
+        "knee_r": 30,
+        "pin": "foot_r",
+        "shoulder_l": 78,
+        "shoulder_r": 78,
+        "trunk": 14,
+        "x": -0.3
+      },
+      "t": 4.5
+    },
+    {
+      "pose": {
+        "ankle_l": 1.0,
+        "ankle_r": 35,
+        "elbow_l": 45,
+        "elbow_r": 45,
+        "head": -5,
+        "hip_l": 49.4,
+        "hip_r": 9,
+        "hip_y": 0.4906,
+        "knee_l": 36.5,
+        "knee_r": 30,
+        "pin": "foot_r",
+        "shoulder_l": 78,
+        "shoulder_r": 78,
+        "trunk": 14,
+        "x": -0.3
+      },
+      "t": 7.5
+    },
+    {
+      "pose": {
+        "ankle_l": 2.6,
+        "ankle_r": 22,
+        "elbow_l": 81,
+        "elbow_r": 81,
+        "head": -5,
+        "hip_l": 53.3,
+        "hip_r": 0,
+        "hip_y": 0.5002,
+        "knee_l": 33.8,
+        "knee_r": 0,
+        "pin": "foot_r",
+        "shoulder_l": 66,
+        "shoulder_r": 66,
+        "trunk": 22,
+        "x": -0.3
+      },
+      "t": 9
+    }
+  ],
+  "cardio_interval.json": [
+    {
+      "pose": {
+        "ankle_l": 9,
+        "ankle_r": 9,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 150,
+        "hip_r": 150,
+        "hip_y": 0.17,
+        "knee_l": 102,
+        "knee_r": 102,
+        "pin": "foot_r",
+        "shoulder_l": 98,
+        "shoulder_r": 98,
+        "trunk": 22,
+        "x": 0.25
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -21,
+        "ankle_r": -21,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 124,
+        "hip_r": 124,
+        "hip_y": 0.17,
+        "knee_l": 50,
+        "knee_r": 50,
+        "pin": "foot_r",
+        "shoulder_l": 93,
+        "shoulder_r": 93,
+        "trunk": 18,
+        "x": 0.25
+      },
+      "t": 0.35
+    },
+    {
+      "pose": {
+        "ankle_l": -47,
+        "ankle_r": -47,
+        "elbow_l": 66,
+        "elbow_r": 66,
+        "hip_l": 60,
+        "hip_r": 60,
+        "hip_y": 0.17,
+        "knee_l": 0,
+        "knee_r": 0,
+        "pin": "foot_r",
+        "shoulder_l": 18,
+        "shoulder_r": 18,
+        "trunk": -22,
+        "x": 0.25
+      },
+      "t": 0.7
+    },
+    {
+      "pose": {
+        "ankle_l": -47,
+        "ankle_r": -47,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 62,
+        "hip_r": 62,
+        "hip_y": 0.17,
+        "knee_l": 0,
+        "knee_r": 0,
+        "pin": "foot_r",
+        "shoulder_l": 56,
+        "shoulder_r": 56,
+        "trunk": -20,
+        "x": 0.25
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 117,
+        "hip_r": 117,
+        "hip_y": 0.17,
+        "knee_l": 18,
+        "knee_r": 18,
+        "pin": "foot_r",
+        "shoulder_l": 104,
+        "shoulder_r": 104,
+        "trunk": 26,
+        "x": 0.25
+      },
+      "t": 1.3
+    },
+    {
+      "pose": {
+        "ankle_l": 9,
+        "ankle_r": 9,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 150,
+        "hip_r": 150,
+        "hip_y": 0.17,
+        "knee_l": 102,
+        "knee_r": 102,
+        "pin": "foot_r",
+        "shoulder_l": 98,
+        "shoulder_r": 98,
+        "trunk": 22,
+        "x": 0.25
+      },
+      "t": 2.2
+    }
+  ],
+  "cat_cow.json": [
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": -49,
+        "elbow_l": 2.6,
+        "elbow_r": 2.6,
+        "head": 0,
+        "hip_l": 69.0,
+        "hip_r": 69.0,
+        "hip_y": 0.245,
+        "knee_l": 97.0,
+        "knee_r": 97.0,
+        "pin": "hip",
+        "shoulder_l": 88.0,
+        "shoulder_r": 88.0,
+        "trunk": 69,
+        "x": 0.0
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": -49,
+        "elbow_l": 0.0,
+        "elbow_r": 0.0,
+        "head": 55,
+        "hip_l": 68.6,
+        "hip_r": 68.6,
+        "hip_y": 0.245,
+        "knee_l": 97.0,
+        "knee_r": 97.0,
+        "pin": "hip",
+        "shoulder_l": 88.9,
+        "shoulder_r": 88.9,
+        "trunk": 68.6,
+        "x": 0.0
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": -49,
+        "elbow_l": 2.6,
+        "elbow_r": 2.6,
+        "head": 0,
+        "hip_l": 69.0,
+        "hip_r": 69.0,
+        "hip_y": 0.245,
+        "knee_l": 97.0,
+        "knee_r": 97.0,
+        "pin": "hip",
+        "shoulder_l": 88.0,
+        "shoulder_r": 88.0,
+        "trunk": 69,
+        "x": 0.0
+      },
+      "t": 3.5
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": -49,
+        "elbow_l": 17.3,
+        "elbow_r": 17.3,
+        "head": -45,
+        "hip_l": 69.8,
+        "hip_r": 69.8,
+        "hip_y": 0.245,
+        "knee_l": 97.0,
+        "knee_r": 97.0,
+        "pin": "hip",
+        "shoulder_l": 81.4,
+        "shoulder_r": 81.4,
+        "trunk": 69.8,
+        "x": 0.0
+      },
+      "t": 5.5
+    },
+    {
+      "pose": {
+        "ankle_l": -49,
+        "ankle_r": -49,
+        "elbow_l": 2.6,
+        "elbow_r": 2.6,
+        "head": 0,
+        "hip_l": 69.0,
+        "hip_r": 69.0,
+        "hip_y": 0.245,
+        "knee_l": 97.0,
+        "knee_r": 97.0,
+        "pin": "hip",
+        "shoulder_l": 88.0,
+        "shoulder_r": 88.0,
+        "trunk": 69,
+        "x": 0.0
+      },
+      "t": 7.0
+    }
+  ],
+  "childs_pose.json": [
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 22,
+        "hip_l": 143,
+        "hip_r": 143,
+        "knee_l": 150,
+        "knee_r": 150,
+        "pin": "hip",
+        "shoulder_l": 153,
+        "shoulder_r": 153,
+        "trunk": 88,
+        "x": -0.25
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 28,
+        "hip_l": 150,
+        "hip_r": 150,
+        "knee_l": 150,
+        "knee_r": 150,
+        "pin": "hip",
+        "shoulder_l": 166,
+        "shoulder_r": 166,
+        "trunk": 95,
+        "x": -0.25
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 28,
+        "hip_l": 150,
+        "hip_r": 150,
+        "knee_l": 150,
+        "knee_r": 150,
+        "pin": "hip",
+        "shoulder_l": 166,
+        "shoulder_r": 166,
+        "trunk": 95,
+        "x": -0.25
+      },
+      "t": 5.5
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "head": 22,
+        "hip_l": 143,
+        "hip_r": 143,
+        "knee_l": 150,
+        "knee_r": 150,
+        "pin": "hip",
+        "shoulder_l": 153,
+        "shoulder_r": 153,
+        "trunk": 88,
+        "x": -0.25
+      },
+      "t": 7
+    }
+  ],
+  "cycling.json": [
+    {
+      "pose": {
+        "ankle_l": -14.0,
+        "ankle_r": 25.1,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 75.4,
+        "hip_r": 118.2,
+        "hip_y": 0.609,
+        "knee_l": 31.4,
+        "knee_r": 107.2,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.0
+    },
+    {
+      "pose": {
+        "ankle_l": -1.4,
+        "ankle_r": 12.9,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 76.1,
+        "hip_r": 122.0,
+        "hip_y": 0.609,
+        "knee_l": 44.3,
+        "knee_r": 99.3,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.06
+    },
+    {
+      "pose": {
+        "ankle_l": 13.3,
+        "ankle_r": 1.2,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 80.6,
+        "hip_r": 117.8,
+        "hip_y": 0.609,
+        "knee_l": 62.4,
+        "knee_r": 84.5,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.12
+    },
+    {
+      "pose": {
+        "ankle_l": 26.2,
+        "ankle_r": -8.4,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 87.4,
+        "hip_r": 107.8,
+        "hip_y": 0.609,
+        "knee_l": 80.6,
+        "knee_r": 66.3,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.18
+    },
+    {
+      "pose": {
+        "ankle_l": 33.9,
+        "ankle_r": -15.6,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 96.7,
+        "hip_r": 94.7,
+        "hip_y": 0.609,
+        "knee_l": 96.1,
+        "knee_r": 47.6,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.24
+    },
+    {
+      "pose": {
+        "ankle_l": 33.5,
+        "ankle_r": -18.7,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 108.1,
+        "hip_r": 82.0,
+        "hip_y": 0.609,
+        "knee_l": 106.0,
+        "knee_r": 32.9,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.3
+    },
+    {
+      "pose": {
+        "ankle_l": 25.1,
+        "ankle_r": -14.0,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 118.2,
+        "hip_r": 75.4,
+        "hip_y": 0.609,
+        "knee_l": 107.2,
+        "knee_r": 31.4,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.36
+    },
+    {
+      "pose": {
+        "ankle_l": 12.9,
+        "ankle_r": -1.4,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 122.0,
+        "hip_r": 76.1,
+        "hip_y": 0.609,
+        "knee_l": 99.3,
+        "knee_r": 44.3,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.42
+    },
+    {
+      "pose": {
+        "ankle_l": 1.2,
+        "ankle_r": 13.3,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 117.8,
+        "hip_r": 80.6,
+        "hip_y": 0.609,
+        "knee_l": 84.5,
+        "knee_r": 62.4,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.48
+    },
+    {
+      "pose": {
+        "ankle_l": -8.4,
+        "ankle_r": 26.2,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 107.8,
+        "hip_r": 87.4,
+        "hip_y": 0.609,
+        "knee_l": 66.3,
+        "knee_r": 80.6,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.54
+    },
+    {
+      "pose": {
+        "ankle_l": -15.6,
+        "ankle_r": 33.9,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 94.7,
+        "hip_r": 96.7,
+        "hip_y": 0.609,
+        "knee_l": 47.6,
+        "knee_r": 96.1,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.6
+    },
+    {
+      "pose": {
+        "ankle_l": -18.7,
+        "ankle_r": 33.5,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 82.0,
+        "hip_r": 108.1,
+        "hip_y": 0.609,
+        "knee_l": 32.9,
+        "knee_r": 106.0,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.66
+    },
+    {
+      "pose": {
+        "ankle_l": -14.0,
+        "ankle_r": 25.1,
+        "elbow_l": 57.3,
+        "elbow_r": 57.3,
+        "head": -25,
+        "hip_l": 75.4,
+        "hip_r": 118.2,
+        "hip_y": 0.609,
+        "knee_l": 31.4,
+        "knee_r": 107.2,
+        "pin": "hip",
+        "shoulder_l": 83.0,
+        "shoulder_r": 83.0,
+        "trunk": 50,
+        "x": 0.046
+      },
+      "t": 0.72
+    }
+  ],
+  "dead_bug.json": [
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "hip_l": 20,
+        "hip_r": 90,
+        "knee_l": 5,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 165,
+        "trunk": -90
+      },
+      "t": 1.6
+    },
+    {
+      "pose": {
+        "hip_l": 20,
+        "hip_r": 90,
+        "knee_l": 5,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 165,
+        "trunk": -90
+      },
+      "t": 2.4
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90
+      },
+      "t": 3.8
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 20,
+        "knee_l": 90,
+        "knee_r": 5,
+        "pin": "hip",
+        "shoulder_l": 165,
+        "shoulder_r": 90,
+        "trunk": -90
+      },
+      "t": 5.4
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 20,
+        "knee_l": 90,
+        "knee_r": 5,
+        "pin": "hip",
+        "shoulder_l": 165,
+        "shoulder_r": 90,
+        "trunk": -90
+      },
+      "t": 6.2
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": -90
+      },
+      "t": 7.6
+    }
+  ],
+  "deadlift.json": [
+    {
+      "pose": {
+        "ankle_l": 8,
+        "ankle_r": 8,
+        "head": -10,
+        "hip_l": 135.5,
+        "hip_r": 135.5,
+        "knee_l": 87,
+        "knee_r": 87,
+        "shoulder_l": 57,
+        "shoulder_r": 57,
+        "trunk": 57
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "head": -10,
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 44,
+        "knee_r": 44,
+        "shoulder_l": 46,
+        "shoulder_r": 46,
+        "trunk": 46
+      },
+      "t": 0.8
+    },
+    {
+      "pose": {},
+      "t": 1.5
+    },
+    {
+      "pose": {},
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "head": -10,
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 44,
+        "knee_r": 44,
+        "shoulder_l": 46,
+        "shoulder_r": 46,
+        "trunk": 46
+      },
+      "t": 2.8
+    },
+    {
+      "pose": {
+        "ankle_l": 8,
+        "ankle_r": 8,
+        "head": -10,
+        "hip_l": 135.5,
+        "hip_r": 135.5,
+        "knee_l": 87,
+        "knee_r": 87,
+        "shoulder_l": 57,
+        "shoulder_r": 57,
+        "trunk": 57
+      },
+      "t": 3.5
+    },
+    {
+      "pose": {
+        "ankle_l": 8,
+        "ankle_r": 8,
+        "head": -10,
+        "hip_l": 135.5,
+        "hip_r": 135.5,
+        "knee_l": 87,
+        "knee_r": 87,
+        "shoulder_l": 57,
+        "shoulder_r": 57,
+        "trunk": 57
+      },
+      "t": 4.1
+    }
+  ],
+  "deep_squat_pry.json": [
+    {
+      "pose": {
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "shoulder_l": 5,
+        "shoulder_r": 5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 42,
+        "ankle_r": 42,
+        "elbow_l": 105,
+        "elbow_r": 105,
+        "head": -15,
+        "hip_l": 128,
+        "hip_r": 128,
+        "knee_l": 140,
+        "knee_r": 140,
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 30
+      },
+      "t": 1.6
+    },
+    {
+      "pose": {
+        "ankle_l": 48,
+        "ankle_r": 48,
+        "elbow_l": 105,
+        "elbow_r": 105,
+        "head": -15,
+        "hip_l": 121,
+        "hip_r": 121,
+        "knee_l": 145,
+        "knee_r": 145,
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 24
+      },
+      "t": 3.2
+    },
+    {
+      "pose": {
+        "ankle_l": 38,
+        "ankle_r": 38,
+        "elbow_l": 105,
+        "elbow_r": 105,
+        "head": -15,
+        "hip_l": 133,
+        "hip_r": 133,
+        "knee_l": 135,
+        "knee_r": 135,
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 36
+      },
+      "t": 4.8
+    },
+    {
+      "pose": {
+        "ankle_l": 42,
+        "ankle_r": 42,
+        "elbow_l": 105,
+        "elbow_r": 105,
+        "head": -15,
+        "hip_l": 128,
+        "hip_r": 128,
+        "knee_l": 140,
+        "knee_r": 140,
+        "shoulder_l": 72,
+        "shoulder_r": 72,
+        "trunk": 30
+      },
+      "t": 6.4
+    },
+    {
+      "pose": {
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "shoulder_l": 5,
+        "shoulder_r": 5
+      },
+      "t": 8.0
+    }
+  ],
+  "down_dog_to_cobra.json": [
+    {
+      "pose": {
+        "ankle_l": 23.0,
+        "ankle_r": 23.0,
+        "elbow_l": 4.6,
+        "elbow_r": 4.6,
+        "head": 0,
+        "hip_l": 80.3,
+        "hip_r": 80.3,
+        "hip_y": 0.416,
+        "knee_l": 3.3,
+        "knee_r": 3.3,
+        "pin": "hip",
+        "shoulder_l": 177.7,
+        "shoulder_r": 177.7,
+        "trunk": 128.0,
+        "x": -0.113
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 23.0,
+        "ankle_r": 23.0,
+        "elbow_l": 4.6,
+        "elbow_r": 4.6,
+        "head": 0,
+        "hip_l": 80.3,
+        "hip_r": 80.3,
+        "hip_y": 0.416,
+        "knee_l": 3.3,
+        "knee_r": 3.3,
+        "pin": "hip",
+        "shoulder_l": 177.7,
+        "shoulder_r": 177.7,
+        "trunk": 128.0,
+        "x": -0.113
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "ankle_l": 7.3,
+        "ankle_r": 7.3,
+        "elbow_l": 3.7,
+        "elbow_r": 3.7,
+        "head": -10,
+        "hip_l": 0.0,
+        "hip_r": 0.0,
+        "hip_y": 0.277,
+        "knee_l": 0.0,
+        "knee_r": 0.0,
+        "pin": "hip",
+        "shoulder_l": 82.1,
+        "shoulder_r": 82.1,
+        "trunk": 72.3,
+        "x": 0.058
+      },
+      "t": 4.0
+    },
+    {
+      "pose": {
+        "ankle_l": 8.4,
+        "ankle_r": 8.4,
+        "elbow_l": 111.4,
+        "elbow_r": 111.4,
+        "head": -30,
+        "hip_l": -31.3,
+        "hip_r": -31.3,
+        "hip_y": 0.07,
+        "knee_l": 5.2,
+        "knee_r": 5.2,
+        "pin": "hip",
+        "shoulder_l": 11.4,
+        "shoulder_r": 11.4,
+        "trunk": 62,
+        "x": 0.133
+      },
+      "t": 5.5
+    },
+    {
+      "pose": {
+        "ankle_l": 8.4,
+        "ankle_r": 8.4,
+        "elbow_l": 111.4,
+        "elbow_r": 111.4,
+        "head": -30,
+        "hip_l": -31.3,
+        "hip_r": -31.3,
+        "hip_y": 0.07,
+        "knee_l": 5.2,
+        "knee_r": 5.2,
+        "pin": "hip",
+        "shoulder_l": 11.4,
+        "shoulder_r": 11.4,
+        "trunk": 62,
+        "x": 0.133
+      },
+      "t": 7.5
+    },
+    {
+      "pose": {
+        "ankle_l": 7.3,
+        "ankle_r": 7.3,
+        "elbow_l": 3.7,
+        "elbow_r": 3.7,
+        "head": -10,
+        "hip_l": 0.0,
+        "hip_r": 0.0,
+        "hip_y": 0.277,
+        "knee_l": 0.0,
+        "knee_r": 0.0,
+        "pin": "hip",
+        "shoulder_l": 82.1,
+        "shoulder_r": 82.1,
+        "trunk": 72.3,
+        "x": 0.058
+      },
+      "t": 9.0
+    },
+    {
+      "pose": {
+        "ankle_l": 23.0,
+        "ankle_r": 23.0,
+        "elbow_l": 4.6,
+        "elbow_r": 4.6,
+        "head": 0,
+        "hip_l": 80.3,
+        "hip_r": 80.3,
+        "hip_y": 0.416,
+        "knee_l": 3.3,
+        "knee_r": 3.3,
+        "pin": "hip",
+        "shoulder_l": 177.7,
+        "shoulder_r": 177.7,
+        "trunk": 128.0,
+        "x": -0.113
+      },
+      "t": 10.5
+    }
+  ],
+  "easy_row_or_bike.json": [
+    {
+      "pose": {
+        "ankle_l": 9,
+        "ankle_r": 9,
+        "head": -10,
+        "hip_l": 149,
+        "hip_r": 149,
+        "hip_y": 0.2,
+        "knee_l": 104,
+        "knee_r": 104,
+        "pin": "foot_r",
+        "shoulder_l": 88,
+        "shoulder_r": 88,
+        "trunk": 15,
+        "x": 0.3
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -16,
+        "ankle_r": -16,
+        "head": -10,
+        "hip_l": 123,
+        "hip_r": 123,
+        "hip_y": 0.2,
+        "knee_l": 57,
+        "knee_r": 57,
+        "pin": "foot_r",
+        "shoulder_l": 80,
+        "shoulder_r": 80,
+        "trunk": 10,
+        "x": 0.3
+      },
+      "t": 0.45
+    },
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "elbow_l": 120,
+        "elbow_r": 120,
+        "head": 10,
+        "hip_l": 73,
+        "hip_r": 73,
+        "hip_y": 0.2,
+        "knee_l": 15,
+        "knee_r": 15,
+        "pin": "foot_r",
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": -20,
+        "x": 0.3
+      },
+      "t": 0.8
+    },
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "head": 10,
+        "hip_l": 73,
+        "hip_r": 73,
+        "hip_y": 0.2,
+        "knee_l": 15,
+        "knee_r": 15,
+        "pin": "foot_r",
+        "shoulder_l": 60,
+        "shoulder_r": 60,
+        "trunk": -20,
+        "x": 0.3
+      },
+      "t": 1.3
+    },
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "head": -10,
+        "hip_l": 108,
+        "hip_r": 108,
+        "hip_y": 0.2,
+        "knee_l": 15,
+        "knee_r": 15,
+        "pin": "foot_r",
+        "shoulder_l": 88,
+        "shoulder_r": 88,
+        "trunk": 15,
+        "x": 0.3
+      },
+      "t": 1.65
+    },
+    {
+      "pose": {
+        "ankle_l": 9,
+        "ankle_r": 9,
+        "head": -10,
+        "hip_l": 149,
+        "hip_r": 149,
+        "hip_y": 0.2,
+        "knee_l": 104,
+        "knee_r": 104,
+        "pin": "foot_r",
+        "shoulder_l": 88,
+        "shoulder_r": 88,
+        "trunk": 15,
+        "x": 0.3
+      },
+      "t": 2.4
+    }
+  ],
+  "easy_run.json": [
+    {
+      "pose": {
+        "ankle_l": -12,
+        "ankle_r": 0,
+        "elbow_l": 80,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": -4,
+        "hip_r": 25,
+        "knee_l": 72,
+        "knee_r": 12,
+        "pin": "hip",
+        "shoulder_l": 34,
+        "shoulder_r": -28,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.0
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 18,
+        "elbow_l": 80,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": 28,
+        "hip_r": 12,
+        "knee_l": 98,
+        "knee_r": 36,
+        "pin": "hip",
+        "shoulder_l": 18,
+        "shoulder_r": -14,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.095
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 8,
+        "elbow_l": 88,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": 42,
+        "hip_r": -4,
+        "knee_l": 58,
+        "knee_r": 30,
+        "pin": "hip",
+        "shoulder_l": -6,
+        "shoulder_r": 8,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.19
+    },
+    {
+      "pose": {
+        "ankle_l": 4,
+        "ankle_r": -22,
+        "elbow_l": 88,
+        "elbow_r": 80,
+        "head": -5,
+        "hip_l": 36,
+        "hip_r": -16,
+        "knee_l": 22,
+        "knee_r": 18,
+        "pin": "hip",
+        "shoulder_l": -22,
+        "shoulder_r": 26,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.285
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": -12,
+        "elbow_l": 88,
+        "elbow_r": 80,
+        "head": -5,
+        "hip_l": 25,
+        "hip_r": -4,
+        "knee_l": 12,
+        "knee_r": 72,
+        "pin": "hip",
+        "shoulder_l": -28,
+        "shoulder_r": 34,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.38
+    },
+    {
+      "pose": {
+        "ankle_l": 18,
+        "ankle_r": 0,
+        "elbow_l": 88,
+        "elbow_r": 80,
+        "head": -5,
+        "hip_l": 12,
+        "hip_r": 28,
+        "knee_l": 36,
+        "knee_r": 98,
+        "pin": "hip",
+        "shoulder_l": -14,
+        "shoulder_r": 18,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.475
+    },
+    {
+      "pose": {
+        "ankle_l": 8,
+        "ankle_r": 5,
+        "elbow_l": 88,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": -4,
+        "hip_r": 42,
+        "knee_l": 30,
+        "knee_r": 58,
+        "pin": "hip",
+        "shoulder_l": 8,
+        "shoulder_r": -6,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.57
+    },
+    {
+      "pose": {
+        "ankle_l": -22,
+        "ankle_r": 4,
+        "elbow_l": 80,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": -16,
+        "hip_r": 36,
+        "knee_l": 18,
+        "knee_r": 22,
+        "pin": "hip",
+        "shoulder_l": 26,
+        "shoulder_r": -22,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.665
+    },
+    {
+      "pose": {
+        "ankle_l": -12,
+        "ankle_r": 0,
+        "elbow_l": 80,
+        "elbow_r": 88,
+        "head": -5,
+        "hip_l": -4,
+        "hip_r": 25,
+        "knee_l": 72,
+        "knee_r": 12,
+        "pin": "hip",
+        "shoulder_l": 34,
+        "shoulder_r": -28,
+        "trunk": 7,
+        "x": 0
+      },
+      "t": 0.76
+    }
+  ],
+  "figure_four_stretch.json": [
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 0,
+        "elbow_l": 9,
+        "elbow_r": 9,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": 100,
+        "knee_l": 90,
+        "knee_r": 98,
+        "pin": "hip",
+        "shoulder_l": 18,
+        "shoulder_r": 18,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 0,
+        "elbow_l": 57,
+        "elbow_r": 57,
+        "head": 10,
+        "hip_l": 95,
+        "hip_r": 118,
+        "knee_l": 90,
+        "knee_r": 116,
+        "pin": "hip",
+        "shoulder_l": 0,
+        "shoulder_r": 0,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 3
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 0,
+        "elbow_l": 57,
+        "elbow_r": 57,
+        "head": 10,
+        "hip_l": 95,
+        "hip_r": 118,
+        "knee_l": 90,
+        "knee_r": 116,
+        "pin": "hip",
+        "shoulder_l": 0,
+        "shoulder_r": 0,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 6.5
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 0,
+        "elbow_l": 9,
+        "elbow_r": 9,
+        "head": 10,
+        "hip_l": 72,
+        "hip_r": 100,
+        "knee_l": 90,
+        "knee_r": 98,
+        "pin": "hip",
+        "shoulder_l": 18,
+        "shoulder_r": 18,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 8
+    }
+  ],
+  "floor_sit_and_rise.json": [
+    {
+      "pose": {
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "shoulder_l": 5,
+        "shoulder_r": 5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 42,
+        "ankle_r": 42,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 128,
+        "hip_r": 128,
+        "knee_l": 140,
+        "knee_r": 140,
+        "shoulder_l": 95,
+        "shoulder_r": 95,
+        "trunk": 30
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": -5.5,
+        "ankle_r": -5.5,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 145.9,
+        "hip_r": 145.9,
+        "knee_l": 128.4,
+        "knee_r": 128.4,
+        "shoulder_l": 100,
+        "shoulder_r": 100,
+        "trunk": 12
+      },
+      "t": 2.6
+    },
+    {
+      "pose": {
+        "ankle_l": -35.0,
+        "ankle_r": -35.0,
+        "elbow_l": 15,
+        "elbow_r": 15,
+        "head": 0,
+        "hip_l": 144.6,
+        "hip_r": 144.6,
+        "knee_l": 104.6,
+        "knee_r": 104.6,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 5
+      },
+      "t": 3.4
+    },
+    {
+      "pose": {
+        "ankle_l": -35.0,
+        "ankle_r": -35.0,
+        "elbow_l": 15,
+        "elbow_r": 15,
+        "head": 0,
+        "hip_l": 144.6,
+        "hip_r": 144.6,
+        "knee_l": 104.6,
+        "knee_r": 104.6,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 5
+      },
+      "t": 4.6
+    },
+    {
+      "pose": {
+        "ankle_l": -5.5,
+        "ankle_r": -5.5,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 145.9,
+        "hip_r": 145.9,
+        "knee_l": 128.4,
+        "knee_r": 128.4,
+        "shoulder_l": 100,
+        "shoulder_r": 100,
+        "trunk": 12
+      },
+      "t": 5.6
+    },
+    {
+      "pose": {
+        "ankle_l": 42,
+        "ankle_r": 42,
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "head": -10,
+        "hip_l": 128,
+        "hip_r": 128,
+        "knee_l": 140,
+        "knee_r": 140,
+        "shoulder_l": 95,
+        "shoulder_r": 95,
+        "trunk": 30
+      },
+      "t": 6.5
+    },
+    {
+      "pose": {
+        "elbow_l": 10,
+        "elbow_r": 10,
+        "shoulder_l": 5,
+        "shoulder_r": 5
+      },
+      "t": 8.0
+    }
+  ],
+  "glute_bridge.json": [
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "hip_l": 45,
+        "hip_r": 45,
+        "knee_l": 97,
+        "knee_r": 97,
+        "pin": "foot_r",
+        "trunk": -90,
+        "x": 0.25
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -28,
+        "ankle_r": -28,
+        "head": 25,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 84,
+        "knee_r": 84,
+        "pin": "foot_r",
+        "shoulder_l": -20,
+        "shoulder_r": -20,
+        "trunk": -112,
+        "x": 0.25
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": -28,
+        "ankle_r": -28,
+        "head": 25,
+        "hip_l": 0,
+        "hip_r": 0,
+        "knee_l": 84,
+        "knee_r": 84,
+        "pin": "foot_r",
+        "shoulder_l": -20,
+        "shoulder_r": -20,
+        "trunk": -112,
+        "x": 0.25
+      },
+      "t": 3.0
+    },
+    {
+      "pose": {
+        "ankle_l": -38,
+        "ankle_r": -38,
+        "hip_l": 45,
+        "hip_r": 45,
+        "knee_l": 97,
+        "knee_r": 97,
+        "pin": "foot_r",
+        "trunk": -90,
+        "x": 0.25
+      },
+      "t": 4.5
+    }
+  ],
+  "half_kneeling_hip_flexor.json": [
+    {
+      "pose": {
+        "ankle_l": 0.0,
+        "ankle_r": -49,
+        "elbow_l": 58.4,
+        "elbow_r": 10,
+        "hip_l": 97.0,
+        "hip_r": -9.0,
+        "hip_y": 0.244,
+        "knee_l": 101.0,
+        "knee_r": 92.0,
+        "pin": "hip",
+        "shoulder_l": 13.8,
+        "shoulder_r": 8,
+        "trunk": -4,
+        "x": 0.021
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 16.3,
+        "ankle_r": -49,
+        "elbow_l": 62.0,
+        "elbow_r": 5,
+        "head": -10,
+        "hip_l": 98.7,
+        "hip_r": -26.0,
+        "hip_y": 0.227,
+        "knee_l": 119.0,
+        "knee_r": 75.0,
+        "pin": "hip",
+        "shoulder_l": 12.7,
+        "shoulder_r": 172,
+        "trunk": -4,
+        "x": 0.092
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "ankle_l": 16.3,
+        "ankle_r": -49,
+        "elbow_l": 62.0,
+        "elbow_r": 5,
+        "head": -10,
+        "hip_l": 98.7,
+        "hip_r": -26.0,
+        "hip_y": 0.227,
+        "knee_l": 119.0,
+        "knee_r": 75.0,
+        "pin": "hip",
+        "shoulder_l": 12.7,
+        "shoulder_r": 172,
+        "trunk": -4,
+        "x": 0.092
+      },
+      "t": 5.5
+    },
+    {
+      "pose": {
+        "ankle_l": 0.0,
+        "ankle_r": -49,
+        "elbow_l": 58.4,
+        "elbow_r": 10,
+        "hip_l": 97.0,
+        "hip_r": -9.0,
+        "hip_y": 0.244,
+        "knee_l": 101.0,
+        "knee_r": 92.0,
+        "pin": "hip",
+        "shoulder_l": 13.8,
+        "shoulder_r": 8,
+        "trunk": -4,
+        "x": 0.021
+      },
+      "t": 8.0
+    }
+  ],
+  "half_kneeling_hip_flexor_stretch.json": [
+    {
+      "pose": {
+        "ankle_l": -5.4,
+        "ankle_r": 37,
+        "elbow_l": 66,
+        "elbow_r": 66,
+        "hip_l": 94.4,
+        "hip_r": -10,
+        "hip_y": 0.2763,
+        "knee_l": 89.0,
+        "knee_r": 102,
+        "pin": "foot_l",
+        "shoulder_l": 4,
+        "shoulder_r": 4,
+        "trunk": 0,
+        "x": 0.11
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 10.9,
+        "ankle_r": 37,
+        "elbow_l": 57,
+        "elbow_r": 5,
+        "head": -5,
+        "hip_l": 93.4,
+        "hip_r": -34,
+        "hip_y": 0.2513,
+        "knee_l": 110.4,
+        "knee_r": 84,
+        "pin": "foot_l",
+        "shoulder_l": 12,
+        "shoulder_r": 178,
+        "trunk": -6,
+        "x": 0.11
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "ankle_l": 10.9,
+        "ankle_r": 37,
+        "elbow_l": 57,
+        "elbow_r": 5,
+        "head": -5,
+        "hip_l": 93.4,
+        "hip_r": -34,
+        "hip_y": 0.2513,
+        "knee_l": 110.4,
+        "knee_r": 84,
+        "pin": "foot_l",
+        "shoulder_l": 12,
+        "shoulder_r": 178,
+        "trunk": -6,
+        "x": 0.11
+      },
+      "t": 6.5
+    },
+    {
+      "pose": {
+        "ankle_l": -5.4,
+        "ankle_r": 37,
+        "elbow_l": 66,
+        "elbow_r": 66,
+        "hip_l": 94.4,
+        "hip_r": -10,
+        "hip_y": 0.2763,
+        "knee_l": 89.0,
+        "knee_r": 102,
+        "pin": "foot_l",
+        "shoulder_l": 4,
+        "shoulder_r": 4,
+        "trunk": 0,
+        "x": 0.11
+      },
+      "t": 8
+    }
+  ],
+  "inchworm.json": [
+    {
+      "pose": {
+        "x": -0.45
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "head": 10,
+        "hip_l": 130,
+        "hip_r": 130,
+        "knee_l": 15,
+        "knee_r": 15,
+        "shoulder_l": 110,
+        "shoulder_r": 110,
+        "trunk": 120,
+        "x": -0.45
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "hip_l": 96,
+        "hip_r": 96,
+        "shoulder_l": 135,
+        "shoulder_r": 135,
+        "trunk": 121,
+        "x": -0.434
+      },
+      "t": 1.9
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "hip_l": 51,
+        "hip_r": 51,
+        "shoulder_l": 115,
+        "shoulder_r": 115,
+        "trunk": 101,
+        "x": -0.402
+      },
+      "t": 2.6
+    },
+    {
+      "pose": {
+        "ankle_l": 20,
+        "ankle_r": 20,
+        "hip_l": 3,
+        "hip_r": 3,
+        "shoulder_l": 88,
+        "shoulder_r": 88,
+        "trunk": 74,
+        "x": -0.371
+      },
+      "t": 3.3
+    },
+    {
+      "pose": {
+        "ankle_l": 20,
+        "ankle_r": 20,
+        "hip_l": 3,
+        "hip_r": 3,
+        "shoulder_l": 88,
+        "shoulder_r": 88,
+        "trunk": 74,
+        "x": -0.371
+      },
+      "t": 3.9
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "hip_l": 51,
+        "hip_r": 51,
+        "shoulder_l": 115,
+        "shoulder_r": 115,
+        "trunk": 101,
+        "x": -0.402
+      },
+      "t": 4.6
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "hip_l": 96,
+        "hip_r": 96,
+        "shoulder_l": 135,
+        "shoulder_r": 135,
+        "trunk": 121,
+        "x": -0.434
+      },
+      "t": 5.3
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "head": 10,
+        "hip_l": 130,
+        "hip_r": 130,
+        "knee_l": 15,
+        "knee_r": 15,
+        "shoulder_l": 110,
+        "shoulder_r": 110,
+        "trunk": 120,
+        "x": -0.45
+      },
+      "t": 6.0
+    },
+    {
+      "pose": {
+        "x": -0.45
+      },
+      "t": 7.2
+    }
+  ],
+  "incline_bench_press.json": [
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": 120,
+        "shoulder_r": 120,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 112,
+        "elbow_r": 112,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": 50,
+        "shoulder_r": 50,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 149,
+        "elbow_r": 149,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": -25,
+        "shoulder_r": -25,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 149,
+        "elbow_r": 149,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": -25,
+        "shoulder_r": -25,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 2.3
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 112,
+        "elbow_r": 112,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": 50,
+        "shoulder_r": 50,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 2.8
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": 120,
+        "shoulder_r": 120,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 3.3
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "hip_l": 25,
+        "hip_r": 25,
+        "knee_l": 100,
+        "knee_r": 100,
+        "shoulder_l": 120,
+        "shoulder_r": 120,
+        "trunk": -60,
+        "x": 0.15
+      },
+      "t": 3.8
+    }
+  ],
+  "leg_swing.json": [
+    {
+      "pose": {
+        "ankle_l": 2,
+        "ankle_r": -10,
+        "elbow_l": 20,
+        "hip_r": 75,
+        "knee_l": 5,
+        "knee_r": 5,
+        "pin": "foot_l",
+        "shoulder_l": 15,
+        "shoulder_r": -25,
+        "trunk": -3,
+        "x": 0
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 7,
+        "ankle_r": 20,
+        "elbow_l": 20,
+        "hip_r": 15,
+        "knee_l": 5,
+        "knee_r": 50,
+        "pin": "foot_l",
+        "shoulder_l": 15,
+        "shoulder_r": 0,
+        "trunk": 2,
+        "x": 0
+      },
+      "t": 0.35
+    },
+    {
+      "pose": {
+        "ankle_l": 13,
+        "ankle_r": 0,
+        "elbow_l": 20,
+        "hip_r": -35,
+        "knee_l": 5,
+        "knee_r": 20,
+        "pin": "foot_l",
+        "shoulder_l": 15,
+        "shoulder_r": 25,
+        "trunk": 8,
+        "x": 0
+      },
+      "t": 0.7
+    },
+    {
+      "pose": {
+        "ankle_l": 7,
+        "ankle_r": 20,
+        "elbow_l": 20,
+        "hip_r": 15,
+        "knee_l": 5,
+        "knee_r": 50,
+        "pin": "foot_l",
+        "shoulder_l": 15,
+        "shoulder_r": 0,
+        "trunk": 2,
+        "x": 0
+      },
+      "t": 1.05
+    },
+    {
+      "pose": {
+        "ankle_l": 2,
+        "ankle_r": -10,
+        "elbow_l": 20,
+        "hip_r": 75,
+        "knee_l": 5,
+        "knee_r": 5,
+        "pin": "foot_l",
+        "shoulder_l": 15,
+        "shoulder_r": -25,
+        "trunk": -3,
+        "x": 0
+      },
+      "t": 1.4
+    }
+  ],
+  "medball_chest_pass.json": [
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 130,
+        "elbow_r": 130,
+        "hip_l": 30,
+        "hip_r": 30,
+        "knee_l": 35,
+        "knee_r": 35,
+        "shoulder_l": 5,
+        "shoulder_r": 5,
+        "trunk": 10
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -10,
+        "ankle_r": -10,
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "hip_l": 10,
+        "hip_r": 10,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 10
+      },
+      "t": 0.3
+    },
+    {
+      "pose": {
+        "ankle_l": -10,
+        "ankle_r": -10,
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "hip_l": 10,
+        "hip_r": 10,
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 10
+      },
+      "t": 0.6
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "elbow_l": 90,
+        "elbow_r": 90,
+        "hip_l": 10,
+        "hip_r": 10,
+        "knee_l": 10,
+        "knee_r": 10,
+        "shoulder_l": 30,
+        "shoulder_r": 30,
+        "trunk": 5
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 130,
+        "elbow_r": 130,
+        "hip_l": 30,
+        "hip_r": 30,
+        "knee_l": 35,
+        "knee_r": 35,
+        "shoulder_l": 5,
+        "shoulder_r": 5,
+        "trunk": 10
+      },
+      "t": 1.6
+    }
+  ],
+  "medball_slam.json": [
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "head": -10,
+        "hip_l": -10,
+        "hip_r": -10,
+        "shoulder_l": 178,
+        "shoulder_r": 178,
+        "trunk": -10
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 47,
+        "ankle_r": 47,
+        "head": -20,
+        "hip_l": 120,
+        "hip_r": 120,
+        "knee_l": 95,
+        "knee_r": 95,
+        "shoulder_l": 75,
+        "shoulder_r": 75,
+        "trunk": 72
+      },
+      "t": 0.4
+    },
+    {
+      "pose": {
+        "ankle_l": 47,
+        "ankle_r": 47,
+        "head": -25,
+        "hip_l": 125,
+        "hip_r": 125,
+        "knee_l": 110,
+        "knee_r": 110,
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": 62
+      },
+      "t": 0.9
+    },
+    {
+      "pose": {
+        "elbow_l": 120,
+        "elbow_r": 120,
+        "shoulder_l": 10,
+        "shoulder_r": 10
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "head": -10,
+        "hip_l": -10,
+        "hip_r": -10,
+        "shoulder_l": 178,
+        "shoulder_r": 178,
+        "trunk": -10
+      },
+      "t": 2.0
+    }
+  ],
+  "overhead_press.json": [
+    {
+      "pose": {
+        "elbow_l": 150,
+        "elbow_r": 150,
+        "head": -10,
+        "hip_l": -5,
+        "hip_r": -5,
+        "shoulder_l": 35,
+        "shoulder_r": 35,
+        "trunk": -5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "elbow_l": 95,
+        "elbow_r": 95,
+        "head": -10,
+        "hip_l": -4,
+        "hip_r": -4,
+        "shoulder_l": 120,
+        "shoulder_r": 120,
+        "trunk": -4
+      },
+      "t": 0.5
+    },
+    {
+      "pose": {
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "head": 5,
+        "shoulder_l": 172,
+        "shoulder_r": 172
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "elbow_l": 5,
+        "elbow_r": 5,
+        "head": 5,
+        "shoulder_l": 172,
+        "shoulder_r": 172
+      },
+      "t": 1.4
+    },
+    {
+      "pose": {
+        "elbow_l": 150,
+        "elbow_r": 150,
+        "head": -10,
+        "hip_l": -5,
+        "hip_r": -5,
+        "shoulder_l": 35,
+        "shoulder_r": 35,
+        "trunk": -5
+      },
+      "t": 2.6
+    }
+  ],
+  "pallof_press.json": [
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 110,
+        "elbow_r": 110,
+        "hip_l": 20,
+        "hip_r": 20,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 25,
+        "shoulder_r": 25,
+        "trunk": 5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 20,
+        "hip_r": 20,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 85,
+        "shoulder_r": 85,
+        "trunk": 5
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 0,
+        "elbow_r": 0,
+        "hip_l": 20,
+        "hip_r": 20,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 85,
+        "shoulder_r": 85,
+        "trunk": 5
+      },
+      "t": 3.5
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 110,
+        "elbow_r": 110,
+        "hip_l": 20,
+        "hip_r": 20,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 25,
+        "shoulder_r": 25,
+        "trunk": 5
+      },
+      "t": 5.0
+    }
+  ],
+  "pogo_hop.json": [
+    {
+      "pose": {
+        "ankle_l": -6,
+        "ankle_r": -6,
+        "elbow_l": 90,
+        "elbow_r": 90,
+        "hip_l": 8,
+        "hip_r": 8,
+        "knee_l": 12,
+        "knee_r": 12,
+        "shoulder_l": 10,
+        "shoulder_r": 10,
+        "trunk": 3
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "air": 0.05,
+        "ankle_l": -30,
+        "ankle_r": -30,
+        "elbow_l": 90,
+        "elbow_r": 90,
+        "hip_l": 3,
+        "hip_r": 3,
+        "knee_l": 4,
+        "knee_r": 4,
+        "shoulder_l": 30,
+        "shoulder_r": 30,
+        "trunk": 2
+      },
+      "t": 0.25
+    },
+    {
+      "pose": {
+        "ankle_l": -6,
+        "ankle_r": -6,
+        "elbow_l": 90,
+        "elbow_r": 90,
+        "hip_l": 8,
+        "hip_r": 8,
+        "knee_l": 12,
+        "knee_r": 12,
+        "shoulder_l": 10,
+        "shoulder_r": 10,
+        "trunk": 3
+      },
+      "t": 0.5
+    }
+  ],
+  "pull_up.json": [
+    {
+      "pose": {
+        "ankle_l": -30,
+        "ankle_r": -30,
+        "hands_y": 1.35,
+        "hip_l": 10,
+        "hip_r": 10,
+        "knee_l": 10,
+        "knee_r": 10,
+        "pin": "hands",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -30,
+        "ankle_r": -30,
+        "elbow_l": 150,
+        "elbow_r": 150,
+        "hands_y": 1.35,
+        "head": -15,
+        "hip_l": 5,
+        "hip_r": 5,
+        "knee_l": 10,
+        "knee_r": 10,
+        "pin": "hands",
+        "shoulder_l": 20,
+        "shoulder_r": 20,
+        "trunk": -10
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": -30,
+        "ankle_r": -30,
+        "elbow_l": 150,
+        "elbow_r": 150,
+        "hands_y": 1.35,
+        "head": -15,
+        "hip_l": 5,
+        "hip_r": 5,
+        "knee_l": 10,
+        "knee_r": 10,
+        "pin": "hands",
+        "shoulder_l": 20,
+        "shoulder_r": 20,
+        "trunk": -10
+      },
+      "t": 1.3
+    },
+    {
+      "pose": {
+        "ankle_l": -30,
+        "ankle_r": -30,
+        "hands_y": 1.35,
+        "hip_l": 10,
+        "hip_r": 10,
+        "knee_l": 10,
+        "knee_r": 10,
+        "pin": "hands",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 3.0
+    }
+  ],
+  "romanian_deadlift.json": [
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "knee_l": 5,
+        "knee_r": 5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "head": -10,
+        "hip_l": 92,
+        "hip_r": 92,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 50,
+        "shoulder_r": 50,
+        "trunk": 62
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "head": -10,
+        "hip_l": 92,
+        "hip_r": 92,
+        "knee_l": 30,
+        "knee_r": 30,
+        "shoulder_l": 50,
+        "shoulder_r": 50,
+        "trunk": 62
+      },
+      "t": 3.0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "knee_l": 5,
+        "knee_r": 5
+      },
+      "t": 4.0
+    }
+  ],
+  "rowing.json": [
+    {
+      "pose": {
+        "ankle_l": 7.4,
+        "ankle_r": 7.4,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": -6.9,
+        "hip_l": 148.4,
+        "hip_r": 148.4,
+        "hip_y": 0.24,
+        "knee_l": 94.8,
+        "knee_r": 94.8,
+        "pin": "hip",
+        "shoulder_l": 87.2,
+        "shoulder_r": 87.2,
+        "trunk": 23,
+        "x": 0.075
+      },
+      "t": 0.0
+    },
+    {
+      "pose": {
+        "ankle_l": -12.7,
+        "ankle_r": -12.7,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": -7.5,
+        "hip_l": 135.5,
+        "hip_r": 135.5,
+        "hip_y": 0.24,
+        "knee_l": 59.7,
+        "knee_r": 59.7,
+        "pin": "hip",
+        "shoulder_l": 89.9,
+        "shoulder_r": 89.9,
+        "trunk": 25,
+        "x": -0.02
+      },
+      "t": 0.45
+    },
+    {
+      "pose": {
+        "ankle_l": -31.6,
+        "ankle_r": -31.6,
+        "elbow_l": 24.9,
+        "elbow_r": 24.9,
+        "head": -1.5,
+        "hip_l": 98.7,
+        "hip_r": 98.7,
+        "hip_y": 0.24,
+        "knee_l": 24.2,
+        "knee_r": 24.2,
+        "pin": "hip",
+        "shoulder_l": 53.3,
+        "shoulder_r": 53.3,
+        "trunk": 5,
+        "x": -0.075
+      },
+      "t": 0.8
+    },
+    {
+      "pose": {
+        "ankle_l": -37.5,
+        "ankle_r": -37.5,
+        "elbow_l": 106.5,
+        "elbow_r": 106.5,
+        "head": 0,
+        "hip_l": 70.1,
+        "hip_r": 70.1,
+        "hip_y": 0.24,
+        "knee_l": 12.6,
+        "knee_r": 12.6,
+        "pin": "hip",
+        "shoulder_l": -29.3,
+        "shoulder_r": -29.3,
+        "trunk": -18,
+        "x": -0.083
+      },
+      "t": 1.05
+    },
+    {
+      "pose": {
+        "ankle_l": -37.5,
+        "ankle_r": -37.5,
+        "elbow_l": 77.3,
+        "elbow_r": 77.3,
+        "head": 0,
+        "hip_l": 70.1,
+        "hip_r": 70.1,
+        "hip_y": 0.24,
+        "knee_l": 12.6,
+        "knee_r": 12.6,
+        "pin": "hip",
+        "shoulder_l": -1.4,
+        "shoulder_r": -1.4,
+        "trunk": -18,
+        "x": -0.083
+      },
+      "t": 1.25
+    },
+    {
+      "pose": {
+        "ankle_l": -37.5,
+        "ankle_r": -37.5,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": 0,
+        "hip_l": 70.1,
+        "hip_r": 70.1,
+        "hip_y": 0.24,
+        "knee_l": 12.6,
+        "knee_r": 12.6,
+        "pin": "hip",
+        "shoulder_l": 44.6,
+        "shoulder_r": 44.6,
+        "trunk": -18,
+        "x": -0.083
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": -37.5,
+        "ankle_r": -37.5,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": -7.8,
+        "hip_l": 114.1,
+        "hip_r": 114.1,
+        "hip_y": 0.24,
+        "knee_l": 12.6,
+        "knee_r": 12.6,
+        "pin": "hip",
+        "shoulder_l": 91.3,
+        "shoulder_r": 91.3,
+        "trunk": 26,
+        "x": -0.083
+      },
+      "t": 1.95
+    },
+    {
+      "pose": {
+        "ankle_l": -7.9,
+        "ankle_r": -7.9,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": -7.5,
+        "hip_l": 139.4,
+        "hip_r": 139.4,
+        "hip_y": 0.24,
+        "knee_l": 68.4,
+        "knee_r": 68.4,
+        "pin": "hip",
+        "shoulder_l": 89.9,
+        "shoulder_r": 89.9,
+        "trunk": 25,
+        "x": 0.0
+      },
+      "t": 2.45
+    },
+    {
+      "pose": {
+        "ankle_l": 7.4,
+        "ankle_r": 7.4,
+        "elbow_l": 2.5,
+        "elbow_r": 2.5,
+        "head": -6.9,
+        "hip_l": 148.4,
+        "hip_r": 148.4,
+        "hip_y": 0.24,
+        "knee_l": 94.8,
+        "knee_r": 94.8,
+        "pin": "hip",
+        "shoulder_l": 87.2,
+        "shoulder_r": 87.2,
+        "trunk": 23,
+        "x": 0.075
+      },
+      "t": 3.0
+    }
+  ],
+  "side_plank.json": [
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "elbow_r": 90,
+        "hip_l": -30,
+        "hip_r": -30,
+        "pin": "hands",
+        "shoulder_r": 60,
+        "trunk": 60,
+        "x": 0.4
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "elbow_r": 90,
+        "pin": "hands",
+        "shoulder_r": 82,
+        "trunk": 82,
+        "x": 0.4
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "elbow_r": 90,
+        "pin": "hands",
+        "shoulder_r": 82,
+        "trunk": 82,
+        "x": 0.4
+      },
+      "t": 6.2
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "elbow_r": 90,
+        "hip_l": -30,
+        "hip_r": -30,
+        "pin": "hands",
+        "shoulder_r": 60,
+        "trunk": 60,
+        "x": 0.4
+      },
+      "t": 7.4
+    },
+    {
+      "pose": {
+        "ankle_l": -50,
+        "ankle_r": -50,
+        "elbow_r": 90,
+        "hip_l": -30,
+        "hip_r": -30,
+        "pin": "hands",
+        "shoulder_r": 60,
+        "trunk": 60,
+        "x": 0.4
+      },
+      "t": 8.2
+    }
+  ],
+  "split_squat.json": [
+    {
+      "pose": {
+        "ankle_l": 8.1,
+        "ankle_r": 4,
+        "hip_l": -19.3,
+        "hip_r": 38,
+        "knee_l": 30.8,
+        "knee_r": 39,
+        "shoulder_l": 3,
+        "shoulder_r": 3,
+        "trunk": 3
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 26.9,
+        "ankle_r": 10,
+        "hip_l": 11.4,
+        "hip_r": 67.5,
+        "knee_l": 87.9,
+        "knee_r": 72,
+        "shoulder_l": 5.5,
+        "shoulder_r": 5.5,
+        "trunk": 5.5
+      },
+      "t": 0.9
+    },
+    {
+      "pose": {
+        "ankle_l": 43.4,
+        "ankle_r": 15,
+        "hip_l": 18.5,
+        "hip_r": 96,
+        "knee_l": 118.9,
+        "knee_r": 103,
+        "shoulder_l": 8,
+        "shoulder_r": 8,
+        "trunk": 8
+      },
+      "t": 1.8
+    },
+    {
+      "pose": {
+        "ankle_l": 43.4,
+        "ankle_r": 15,
+        "hip_l": 18.5,
+        "hip_r": 96,
+        "knee_l": 118.9,
+        "knee_r": 103,
+        "shoulder_l": 8,
+        "shoulder_r": 8,
+        "trunk": 8
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": 26.9,
+        "ankle_r": 10,
+        "hip_l": 11.4,
+        "hip_r": 67.5,
+        "knee_l": 87.9,
+        "knee_r": 72,
+        "shoulder_l": 5.5,
+        "shoulder_r": 5.5,
+        "trunk": 5.5
+      },
+      "t": 2.5
+    },
+    {
+      "pose": {
+        "ankle_l": 8.1,
+        "ankle_r": 4,
+        "hip_l": -19.3,
+        "hip_r": 38,
+        "knee_l": 30.8,
+        "knee_r": 39,
+        "shoulder_l": 3,
+        "shoulder_r": 3,
+        "trunk": 3
+      },
+      "t": 3.0
+    },
+    {
+      "pose": {
+        "ankle_l": 8.1,
+        "ankle_r": 4,
+        "hip_l": -19.3,
+        "hip_r": 38,
+        "knee_l": 30.8,
+        "knee_r": 39,
+        "shoulder_l": 3,
+        "shoulder_r": 3,
+        "trunk": 3
+      },
+      "t": 3.5
+    }
+  ],
+  "suitcase_carry.json": [
+    {
+      "pose": {
+        "ankle_l": -10,
+        "ankle_r": 10,
+        "hip_l": -15,
+        "hip_r": 18,
+        "knee_l": 30,
+        "knee_r": 5,
+        "pin": "hip"
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "hip_l": 22,
+        "hip_r": 0,
+        "knee_l": 55,
+        "knee_r": 8,
+        "pin": "hip"
+      },
+      "t": 0.5
+    },
+    {
+      "pose": {
+        "ankle_l": 10,
+        "ankle_r": -10,
+        "hip_l": 18,
+        "hip_r": -15,
+        "knee_l": 5,
+        "knee_r": 30,
+        "pin": "hip"
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "ankle_l": 5,
+        "ankle_r": 5,
+        "hip_l": 0,
+        "hip_r": 22,
+        "knee_l": 8,
+        "knee_r": 55,
+        "pin": "hip"
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": -10,
+        "ankle_r": 10,
+        "hip_l": -15,
+        "hip_r": 18,
+        "knee_l": 30,
+        "knee_r": 5,
+        "pin": "hip"
+      },
+      "t": 2.0
+    }
+  ],
+  "supine_hamstring_stretch.json": [
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 5,
+        "elbow_l": 23,
+        "elbow_r": 23,
+        "hip_r": 62,
+        "pin": "hip",
+        "shoulder_l": 28,
+        "shoulder_r": 28,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 5,
+        "elbow_l": 23,
+        "elbow_r": 23,
+        "hip_r": 82,
+        "pin": "hip",
+        "shoulder_l": 42,
+        "shoulder_r": 42,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 3
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 5,
+        "elbow_l": 23,
+        "elbow_r": 23,
+        "hip_r": 82,
+        "pin": "hip",
+        "shoulder_l": 42,
+        "shoulder_r": 42,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 6.5
+    },
+    {
+      "pose": {
+        "ankle_l": 0,
+        "ankle_r": 5,
+        "elbow_l": 23,
+        "elbow_r": 23,
+        "hip_r": 62,
+        "pin": "hip",
+        "shoulder_l": 28,
+        "shoulder_r": 28,
+        "trunk": -90,
+        "x": -0.1
+      },
+      "t": 8
+    }
+  ],
+  "test_broad_jump.json": [
+    {
+      "pose": {
+        "x": -0.4
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 30,
+        "ankle_r": 30,
+        "head": -25,
+        "hip_l": 100,
+        "hip_r": 100,
+        "knee_l": 95,
+        "knee_r": 95,
+        "shoulder_l": -50,
+        "shoulder_r": -50,
+        "trunk": 45,
+        "x": -0.4
+      },
+      "t": 0.7
+    },
+    {
+      "pose": {
+        "ankle_l": -35,
+        "ankle_r": -35,
+        "head": -15,
+        "hip_l": -5,
+        "hip_r": -5,
+        "shoulder_l": 150,
+        "shoulder_r": 150,
+        "trunk": 35,
+        "x": -0.35
+      },
+      "t": 1.0
+    },
+    {
+      "pose": {
+        "air": 0.2,
+        "ankle_l": 10,
+        "ankle_r": 10,
+        "hip_l": 80,
+        "hip_r": 80,
+        "knee_l": 70,
+        "knee_r": 70,
+        "shoulder_l": 110,
+        "shoulder_r": 110,
+        "trunk": 25,
+        "x": 0.05
+      },
+      "t": 1.25
+    },
+    {
+      "pose": {
+        "ankle_l": 35,
+        "ankle_r": 35,
+        "head": -20,
+        "hip_l": 110,
+        "hip_r": 110,
+        "knee_l": 105,
+        "knee_r": 105,
+        "shoulder_l": 60,
+        "shoulder_r": 60,
+        "trunk": 45,
+        "x": 0.45
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": 35,
+        "ankle_r": 35,
+        "head": -20,
+        "hip_l": 110,
+        "hip_r": 110,
+        "knee_l": 105,
+        "knee_r": 105,
+        "shoulder_l": 60,
+        "shoulder_r": 60,
+        "trunk": 45,
+        "x": 0.45
+      },
+      "t": 2.2
+    },
+    {
+      "pose": {
+        "x": 0.45
+      },
+      "t": 2.9
+    },
+    {
+      "pose": {
+        "x": 0.45
+      },
+      "t": 3.4
+    }
+  ],
+  "test_dead_hang.json": [
+    {
+      "pose": {
+        "hip_y": 0.616,
+        "pin": "hip"
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "hip_y": 0.616,
+        "pin": "hip",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 1
+    },
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "hip_l": 20,
+        "hip_r": 20,
+        "hip_y": 0.616,
+        "knee_l": 70,
+        "knee_r": 70,
+        "pin": "hip",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 2
+    },
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "hip_l": 20,
+        "hip_r": 20,
+        "hip_y": 0.616,
+        "knee_l": 70,
+        "knee_r": 70,
+        "pin": "hip",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 5
+    },
+    {
+      "pose": {
+        "hip_y": 0.616,
+        "pin": "hip",
+        "shoulder_l": 180,
+        "shoulder_r": 180
+      },
+      "t": 6
+    },
+    {
+      "pose": {
+        "hip_y": 0.616,
+        "pin": "hip"
+      },
+      "t": 7
+    }
+  ],
+  "test_one_leg_stand.json": [
+    {
+      "pose": {
+        "pin": "foot_l"
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_r": -50,
+        "hip_r": 40,
+        "knee_r": 100,
+        "pin": "foot_l"
+      },
+      "t": 0.8
+    },
+    {
+      "pose": {
+        "ankle_r": -50,
+        "hip_r": 40,
+        "knee_r": 100,
+        "pin": "foot_l"
+      },
+      "t": 4.2
+    },
+    {
+      "pose": {
+        "pin": "foot_l"
+      },
+      "t": 5
+    }
+  ],
+  "test_push_ups.json": [
+    {
+      "pose": {
+        "ankle_l": 1.8,
+        "ankle_r": 1.8,
+        "pin": "hands",
+        "shoulder_l": 69.9,
+        "shoulder_r": 69.9,
+        "trunk": 71.8,
+        "x": 0.5
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 16.2,
+        "ankle_r": 16.2,
+        "elbow_l": 120,
+        "elbow_r": 120,
+        "pin": "hands",
+        "shoulder_l": 9.5,
+        "shoulder_r": 9.5,
+        "trunk": 86.2,
+        "x": 0.5
+      },
+      "t": 0.75
+    },
+    {
+      "pose": {
+        "ankle_l": 1.8,
+        "ankle_r": 1.8,
+        "pin": "hands",
+        "shoulder_l": 69.9,
+        "shoulder_r": 69.9,
+        "trunk": 71.8,
+        "x": 0.5
+      },
+      "t": 1.5
+    }
+  ],
+  "test_sit_rise.json": [
+    {
+      "pose": {
+        "shoulder_l": 20,
+        "shoulder_r": 20
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 45,
+        "ankle_r": 45,
+        "head": -20,
+        "hip_l": 135,
+        "hip_r": 135,
+        "knee_l": 140,
+        "knee_r": 140,
+        "pin": "hip",
+        "shoulder_l": 90,
+        "shoulder_r": 90,
+        "trunk": 40,
+        "x": -0.07
+      },
+      "t": 1.2
+    },
+    {
+      "pose": {
+        "ankle_l": -45,
+        "ankle_r": -45,
+        "elbow_l": 20,
+        "elbow_r": 20,
+        "hip_l": 125,
+        "hip_r": 125,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": -10,
+        "x": -0.07
+      },
+      "t": 2.0
+    },
+    {
+      "pose": {
+        "ankle_l": -45,
+        "ankle_r": -45,
+        "elbow_l": 20,
+        "elbow_r": 20,
+        "hip_l": 125,
+        "hip_r": 125,
+        "knee_l": 90,
+        "knee_r": 90,
+        "pin": "hip",
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": -10,
+        "x": -0.07
+      },
+      "t": 3.0
+    },
+    {
+      "pose": {
+        "ankle_l": 15,
+        "ankle_r": 15,
+        "elbow_l": 20,
+        "elbow_r": 20,
+        "hip_l": 140,
+        "hip_r": 140,
+        "knee_l": 160,
+        "knee_r": 160,
+        "shoulder_l": 80,
+        "shoulder_r": 80,
+        "trunk": -5,
+        "x": 0
+      },
+      "t": 3.7
+    },
+    {
+      "pose": {
+        "ankle_l": 50,
+        "ankle_r": 50,
+        "head": -20,
+        "hip_l": 145,
+        "hip_r": 145,
+        "knee_l": 150,
+        "knee_r": 150,
+        "shoulder_l": 100,
+        "shoulder_r": 100,
+        "trunk": 45
+      },
+      "t": 4.6
+    },
+    {
+      "pose": {
+        "shoulder_l": 20,
+        "shoulder_r": 20
+      },
+      "t": 5.8
+    }
+  ],
+  "test_wall_sit.json": [
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "hip_l": 40,
+        "hip_r": 40,
+        "knee_l": 20,
+        "knee_r": 20,
+        "shoulder_l": 90,
+        "shoulder_r": 90
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 90,
+        "knee_r": 90,
+        "shoulder_l": 90,
+        "shoulder_r": 90
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "hip_l": 90,
+        "hip_r": 90,
+        "knee_l": 90,
+        "knee_r": 90,
+        "shoulder_l": 90,
+        "shoulder_r": 90
+      },
+      "t": 5
+    },
+    {
+      "pose": {
+        "ankle_l": -20,
+        "ankle_r": -20,
+        "hip_l": 40,
+        "hip_r": 40,
+        "knee_l": 20,
+        "knee_r": 20,
+        "shoulder_l": 90,
+        "shoulder_r": 90
+      },
+      "t": 6.5
+    }
+  ],
+  "worlds_greatest_stretch.json": [
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -33.7,
+        "elbow_r": 40,
+        "head": -20,
+        "hip_l": 52.4,
+        "hip_r": 149.2,
+        "hip_y": 0.27,
+        "knee_l": 103.4,
+        "knee_r": 51.5,
+        "pin": "foot_r",
+        "shoulder_l": 64,
+        "shoulder_r": 49,
+        "trunk": 64,
+        "x": 0.25
+      },
+      "t": 0
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -33.7,
+        "head": -45,
+        "hip_l": 50.4,
+        "hip_r": 147.2,
+        "hip_y": 0.27,
+        "knee_l": 103.4,
+        "knee_r": 51.5,
+        "pin": "foot_r",
+        "shoulder_l": 62,
+        "shoulder_r": 190,
+        "trunk": 62,
+        "x": 0.25
+      },
+      "t": 1.5
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -33.7,
+        "head": -45,
+        "hip_l": 50.4,
+        "hip_r": 147.2,
+        "hip_y": 0.27,
+        "knee_l": 103.4,
+        "knee_r": 51.5,
+        "pin": "foot_r",
+        "shoulder_l": 62,
+        "shoulder_r": 190,
+        "trunk": 62,
+        "x": 0.25
+      },
+      "t": 2.7
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -33.7,
+        "elbow_r": 40,
+        "head": -20,
+        "hip_l": 52.4,
+        "hip_r": 149.2,
+        "hip_y": 0.27,
+        "knee_l": 103.4,
+        "knee_r": 51.5,
+        "pin": "foot_r",
+        "shoulder_l": 64,
+        "shoulder_r": 49,
+        "trunk": 64,
+        "x": 0.25
+      },
+      "t": 4.0
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -22.8,
+        "head": 10,
+        "hip_l": 70.0,
+        "hip_r": 142.9,
+        "hip_y": 0.275,
+        "knee_l": 115.0,
+        "knee_r": 20.1,
+        "pin": "foot_r",
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": 70,
+        "x": 0.25
+      },
+      "t": 5.5
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -22.8,
+        "head": 10,
+        "hip_l": 70.0,
+        "hip_r": 142.9,
+        "hip_y": 0.275,
+        "knee_l": 115.0,
+        "knee_r": 20.1,
+        "pin": "foot_r",
+        "shoulder_l": 70,
+        "shoulder_r": 70,
+        "trunk": 70,
+        "x": 0.25
+      },
+      "t": 6.7
+    },
+    {
+      "pose": {
+        "ankle_l": 40,
+        "ankle_r": -33.7,
+        "elbow_r": 40,
+        "head": -20,
+        "hip_l": 52.4,
+        "hip_r": 149.2,
+        "hip_y": 0.27,
+        "knee_l": 103.4,
+        "knee_r": 51.5,
+        "pin": "foot_r",
+        "shoulder_l": 64,
+        "shoulder_r": 49,
+        "trunk": 64,
+        "x": 0.25
+      },
+      "t": 8.2
+    }
+  ]
+}

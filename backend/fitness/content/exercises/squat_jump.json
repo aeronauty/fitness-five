@@ -1,0 +1,150 @@
+{
+  "id": "squat_jump",
+  "name": "Squat jump",
+  "library_id": "Freehand_Jump_Squat",
+  "equipment": [],
+  "cues": [
+    "Quick dip to a quarter or half squat, arms swinging back",
+    "Jump straight up as high as you can, arms driving up",
+    "Land on the balls of the feet, then heels, knees bending to soak it up",
+    "Stick the landing for a second; reset before the next rep"
+  ],
+  "faults": [
+    "Landing stiff-legged",
+    "Knees caving in on landing",
+    "Chaining reps together until they get slow"
+  ],
+  "easier": "Smaller jumps, or a fast rise onto the toes",
+  "harder": "Pause two seconds in the dip, then jump",
+  "animation": {
+    "camera": {
+      "az": 25,
+      "el": 10
+    },
+    "props": [],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1
+        },
+        "label": "stand"
+      },
+      {
+        "t": 0.6,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 35,
+          "hip_l": 95,
+          "hip_r": 95,
+          "knee_l": 100,
+          "knee_r": 100,
+          "shoulder_l": -30,
+          "shoulder_r": -30,
+          "head": -15,
+          "ankle_l": 40,
+          "ankle_r": 40
+        },
+        "label": "dip"
+      },
+      {
+        "t": 1.15,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 5,
+          "ankle_l": -35,
+          "ankle_r": -35,
+          "shoulder_l": 130,
+          "shoulder_r": 130
+        },
+        "label": "drive"
+      },
+      {
+        "t": 1.35,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 3,
+          "ankle_l": -30,
+          "ankle_r": -30,
+          "shoulder_l": 150,
+          "shoulder_r": 150,
+          "air": 0.12
+        },
+        "label": "fly"
+      },
+      {
+        "t": 1.55,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 5,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "knee_l": 10,
+          "knee_r": 10,
+          "hip_l": 10,
+          "hip_r": 10,
+          "shoulder_l": 90,
+          "shoulder_r": 90
+        },
+        "label": "toes first",
+        "via": true
+      },
+      {
+        "t": 1.75,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 25,
+          "hip_l": 60,
+          "hip_r": 60,
+          "knee_l": 65,
+          "knee_r": 65,
+          "shoulder_l": 70,
+          "shoulder_r": 70,
+          "head": -10,
+          "ankle_l": 30,
+          "ankle_r": 30
+        },
+        "label": "land soft"
+      },
+      {
+        "t": 2.2,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1,
+          "trunk": 25,
+          "hip_l": 60,
+          "hip_r": 60,
+          "knee_l": 65,
+          "knee_r": 65,
+          "shoulder_l": 70,
+          "shoulder_r": 70,
+          "head": -10,
+          "ankle_l": 30,
+          "ankle_r": 30
+        },
+        "label": "stick it"
+      },
+      {
+        "t": 2.9,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1
+        },
+        "label": "stand"
+      },
+      {
+        "t": 3.3,
+        "pose": {
+          "pin": "toe_r",
+          "x": 0.1
+        }
+      }
+    ]
+  }
+}

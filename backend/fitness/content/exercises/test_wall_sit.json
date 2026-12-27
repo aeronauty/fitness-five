@@ -1,0 +1,32 @@
+{
+  "id": "test_wall_sit",
+  "name": "Wall sit test",
+  "library_id": null,
+  "equipment": ["wall"],
+  "protocol": [
+    "Warm up with a few minutes of easy movement. Do the test the same way every time.",
+    "Stand with your back and head flat on a smooth wall, feet hip-width apart and far enough out that your shins will be vertical at the bottom.",
+    "Slide down until your thighs are level with the floor and your knees are at 90 degrees.",
+    "Hold your arms straight out in front or folded across your chest. Hands stay off your legs and the wall.",
+    "Start the clock once you are in position. Breathe steadily; do not hold your breath.",
+    "Stop the clock when your hips rise or drop out of position, you stand up, or a hand touches your legs."
+  ],
+  "cues": ["Shins vertical, thighs level", "Whole back on the wall", "Weight through your heels", "Breathe out slowly; never hold your breath"],
+  "faults": ["Hips creeping up the wall as you tire: that ends the test", "Feet too close to the wall, so the knees run past the toes", "Hands pushing on the thighs", "Holding your breath"],
+  "easier": "For practice, hold higher with the knees at about 120 degrees, or do shorter holds.",
+  "harder": "The training dose from the trials: 4 x 2 min at a depth you can only just finish, 2 min rest, three times a week.",
+  "sources": [
+    "Edwards et al., Br J Sports Med, 2023: network meta-analysis of 270 trials; isometric training lowered resting blood pressure most, and wall squats ranked first for systolic",
+    "Lea, O'Driscoll and Wiles, Eur J Appl Physiol, 2024: home wall squats, 4 x 2 min three times a week for four weeks, lowered resting blood pressure; depth set by perceived effort worked as well as by heart rate"
+  ],
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "wall", "x": -0.4, "y": 0, "w": 0.15, "h": 1.1}],
+    "keyframes": [
+      {"t": 0, "label": "back on the wall", "pose": {"hip_l": 40, "hip_r": 40, "knee_l": 20, "knee_r": 20, "ankle_l": -20, "ankle_r": -20, "shoulder_l": 90, "shoulder_r": 90}},
+      {"t": 1.5, "label": "thighs level, start the clock", "pose": {"hip_l": 90, "hip_r": 90, "knee_l": 90, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 90}},
+      {"t": 5, "label": "hold and breathe", "pose": {"hip_l": 90, "hip_r": 90, "knee_l": 90, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 90}},
+      {"t": 6.5, "label": "back on the wall", "pose": {"hip_l": 40, "hip_r": 40, "knee_l": 20, "knee_r": 20, "ankle_l": -20, "ankle_r": -20, "shoulder_l": 90, "shoulder_r": 90}}
+    ]
+  }
+}

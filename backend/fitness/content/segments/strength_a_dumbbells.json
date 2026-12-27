@@ -1,0 +1,39 @@
+{
+  "segment": "strength_a_dumbbells",
+  "title": "Goblet squat, dumbbell press, row",
+  "intent": "The A day with a hotel gym's dumbbells. Away from the home kit: the same block, same sets, so the week's quota still counts. Progression is tracked for these lifts on their own. Five sets of 6 to 10, two or three reps short of failure; if the heaviest dumbbell is too light, slow the lowering to 3 s rather than adding reps past 12.",
+  "items": [
+    {
+      "exercise": "goblet_squat",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 120,
+      "load": "RPE 7 to 8",
+      "tempo": "3 s down, drive up",
+      "notes": "Warm up with one light set of 8. The heaviest dumbbell you can hold at the chest; if it goes past 12 reps, pause two seconds at the bottom."
+    },
+    {
+      "exercise": "dumbbell_bench_press",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 90,
+      "load": "RPE 8",
+      "tempo": "2 s down, press",
+      "notes": "Pair with the row: press, 90 s, row, 90 s. One warm-up set of 8 with lighter dumbbells."
+    },
+    {
+      "exercise": "dumbbell_row",
+      "sets": 5,
+      "reps": "6 to 10 each arm",
+      "rest_s": 90,
+      "load": "RPE 7 to 8",
+      "tempo": "pull, 1 s at the hip, 2 s down",
+      "notes": "Each arm in turn counts as one set. Log the dumbbell's weight."
+    }
+  ],
+  "sources": [
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: muscle growth is similar across loads taken close to failure, so lighter dumbbells done for more reps still build muscle while you are away.",
+    "Saeterbakken AH, van den Tillaar R, Fimland MS. Journal of Sports Sciences, 2011: dumbbell and barbell bench press gave similar chest activation at matched effort; the dumbbell press loads less but asks more of the stabilisers.",
+    "Helms ER, Cronin J, Storey A, Zourdos MC. Strength and Conditioning Journal, 2016: reps in reserve as a practical way to set and adjust load."
+  ]
+}

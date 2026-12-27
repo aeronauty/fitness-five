@@ -1,0 +1,101 @@
+{
+  "id": "single_leg_glute_bridge",
+  "name": "Single-leg glute bridge",
+  "library_id": "Single_Leg_Glute_Bridge",
+  "equipment": [
+    "mat or towel"
+  ],
+  "cues": [
+    "On your back, one heel near the bum, the other leg straight",
+    "Push through the heel and lift the hips until the body is straight",
+    "Squeeze the glute at the top for two seconds; the hips stay level",
+    "Lower slowly"
+  ],
+  "faults": [
+    "Hips tipping to the free side",
+    "Arching the lower back instead of using the glute",
+    "Pushing through the toes"
+  ],
+  "easier": "Two-leg glute bridge",
+  "harder": "Shoulders on the bed edge (hip thrust), or a pause of five seconds at the top",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "mat",
+        "x": -0.65,
+        "y": 0,
+        "w": 1.1,
+        "h": 0.015
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "down",
+        "pose": {
+          "pin": "foot_r",
+          "x": 0.25,
+          "trunk": -90,
+          "hip_l": 45,
+          "hip_r": 45,
+          "knee_l": 0,
+          "knee_r": 97,
+          "ankle_l": -20,
+          "ankle_r": -38
+        }
+      },
+      {
+        "t": 1.0,
+        "label": "up, squeeze",
+        "pose": {
+          "pin": "foot_r",
+          "x": 0.25,
+          "trunk": -112,
+          "head": 25,
+          "hip_l": 0,
+          "hip_r": 0,
+          "knee_l": 0,
+          "knee_r": 84,
+          "ankle_l": -20,
+          "ankle_r": -28,
+          "shoulder_l": -20,
+          "shoulder_r": -20
+        }
+      },
+      {
+        "t": 3.0,
+        "label": "up, squeeze",
+        "pose": {
+          "pin": "foot_r",
+          "x": 0.25,
+          "trunk": -112,
+          "head": 25,
+          "hip_l": 0,
+          "hip_r": 0,
+          "knee_l": 0,
+          "knee_r": 84,
+          "ankle_l": -20,
+          "ankle_r": -28,
+          "shoulder_l": -20,
+          "shoulder_r": -20
+        }
+      },
+      {
+        "t": 4.5,
+        "label": "down",
+        "pose": {
+          "pin": "foot_r",
+          "x": 0.25,
+          "trunk": -90,
+          "hip_l": 45,
+          "hip_r": 45,
+          "knee_l": 0,
+          "knee_r": 97,
+          "ankle_l": -20,
+          "ankle_r": -38
+        }
+      }
+    ]
+  }
+}

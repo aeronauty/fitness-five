@@ -1,0 +1,45 @@
+{
+  "segment": "long_easy",
+  "title": "Long easy ride",
+  "intent": "The week's long aerobic session: seventy-five minutes in Zone 2, with an easy start and finish. Conversational the whole way. The length is the stimulus, so resist the urge to go harder because it feels easy.",
+  "items": [
+    {
+      "exercise": "cycling",
+      "minutes": 10,
+      "load": "below Zone 2, RPE 2-3",
+      "notes": "Light gear, 85-95 rpm. Let heart rate settle into the zone by the end.",
+      "notes_by_activity": {
+        "row": "Rate 18-20, light pressure. Let heart rate settle into the zone by the end.",
+        "run": "Walk 2 minutes, then the easiest jog you can. Let heart rate settle into the zone."
+      }
+    },
+    {
+      "exercise": "cycling",
+      "minutes": 60,
+      "load": "Zone 2, RPE 3-4, talk test",
+      "notes": "Steady 80-95 rpm. Expect heart rate to drift up a few beats in the second half at the same power; ease off to stay in the zone. Drink to thirst; no food needed for this length if you have eaten in the last few hours. Row instead if you prefer. Run only when the app offers it, at a pace you could hold for twice as long, walking hills if needed.",
+      "notes_by_activity": {
+        "row": "Rate 18-22, damper 3-5. Expect heart rate to drift up a few beats in the second half; ease off to hold it.",
+        "run": "Conversational all the way. Expect heart rate to drift up in the second half; slow down or walk to hold it."
+      }
+    },
+    {
+      "exercise": "cycling",
+      "minutes": 5,
+      "load": "easy spin, RPE 2",
+      "notes": "Spin down before the stretches.",
+      "notes_by_activity": {
+        "row": "Paddle easily before the stretches.",
+        "run": "Walk the last 5 minutes before the stretches."
+      }
+    }
+  ],
+  "sources": [
+    "Seiler KS, Kjerland GØ, Scandinavian Journal of Medicine & Science in Sports, 2006: elite endurance athletes do about 80% of their sessions below the first ventilatory threshold",
+    "Coyle EF, González-Alonso J, Exercise and Sport Sciences Reviews, 2001: in prolonged steady exercise heart rate drifts upwards while stroke volume falls, largely from rising body temperature and fluid loss",
+    "Kodama S, Saito K, Tanaka S, et al., JAMA, 2009: each 1 MET higher cardiorespiratory fitness was associated with about 13% lower all-cause mortality",
+    "Bini R, Hume PA, Croft JL, Sports Medicine, 2011: a saddle height giving about 25-30 degrees of knee flexion at the bottom of the stroke balances performance and knee load",
+    "Heiderscheit BC, Chumanov ES, Michalski MP, Wille CM, Ryan MB, Medicine & Science in Sports & Exercise, 2011: raising step rate 5-10% reduced hip and knee loading in running",
+    "Nielsen RO, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S, Journal of Orthopaedic & Sports Physical Therapy, 2014: novice runners who raised weekly distance by more than 30% had more distance-related injuries"
+  ]
+}

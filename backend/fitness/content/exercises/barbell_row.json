@@ -1,0 +1,36 @@
+{
+  "id": "barbell_row",
+  "name": "Bent-over barbell row",
+  "library_id": "Bent_Over_Barbell_Row",
+  "equipment": [
+    "barbell",
+    "plates"
+  ],
+  "cues": [
+    "Hinge until the trunk is 30 to 45 degrees above the floor, knees bent, shins near vertical",
+    "Back flat and braced, neck long, eyes a metre in front of your feet",
+    "Pull the bar to the lower ribs, driving the elbows back past the body",
+    "Lower under control to straight arms; the trunk does not move"
+  ],
+  "faults": [
+    "Standing up on each rep to swing the bar",
+    "Lower back rounding",
+    "Pulling to the chest with elbows flared",
+    "Shrugging instead of driving the elbows back"
+  ],
+  "easier": "Chest-supported dumbbell row, face down on an inclined bench",
+  "harder": "Pendlay row: trunk near horizontal, bar back to the floor and dead still each rep",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "barbell", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "label": "hang", "pose": {"trunk": 55, "head": -15, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": 55, "shoulder_r": 55}},
+      {"t": 0.4, "via": true, "pose": {"trunk": 55.0, "head": -15.0, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": 2.7, "shoulder_r": 2.7, "elbow_l": 95.4, "elbow_r": 95.4}},
+      {"t": 0.8, "label": "to the ribs", "pose": {"trunk": 55, "head": -15, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": -30.7, "shoulder_r": -30.7, "elbow_l": 138.9, "elbow_r": 138.9}},
+      {"t": 1.6, "label": "lower", "pose": {"trunk": 55, "head": -15, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": -30.7, "shoulder_r": -30.7, "elbow_l": 138.9, "elbow_r": 138.9}},
+      {"t": 2.5, "via": true, "pose": {"trunk": 55.0, "head": -15.0, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": 2.7, "shoulder_r": 2.7, "elbow_l": 95.4, "elbow_r": 95.4}},
+      {"t": 3.4, "label": "hang", "pose": {"trunk": 55, "head": -15, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": 55, "shoulder_r": 55}},
+      {"t": 3.8, "label": "hang", "pose": {"trunk": 55, "head": -15, "hip_l": 101.0, "hip_r": 101.0, "knee_l": 44.3, "knee_r": 44.3, "ankle_l": -1.7, "ankle_r": -1.7, "shoulder_l": 55, "shoulder_r": 55}}
+    ]
+  }
+}

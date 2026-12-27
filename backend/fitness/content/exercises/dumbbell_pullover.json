@@ -1,0 +1,117 @@
+{
+  "id": "dumbbell_pullover",
+  "name": "Dumbbell pullover",
+  "library_id": "Bent-Arm_Dumbbell_Pullover",
+  "equipment": [
+    "one dumbbell",
+    "flat bench"
+  ],
+  "cues": [
+    "Lie on the bench, one dumbbell held in both hands over the chest",
+    "Elbows slightly bent and fixed",
+    "Lower it in an arc behind the head until the lats stretch",
+    "Pull it back over the chest with the lats, not the arms",
+    "Ribs stay down; the lower back does not arch"
+  ],
+  "faults": [
+    "Bending the elbows to make it a triceps press",
+    "Lower back arching as the weight goes back",
+    "Going further than the shoulders allow"
+  ],
+  "easier": "Lighter dumbbell, shorter arc",
+  "harder": "Three-second lowering and a one-second pause in the stretch",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.52,
+        "y": 0,
+        "w": 0.55,
+        "h": 0.295
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hands"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10,
+          "shoulder_l": 90,
+          "shoulder_r": 90,
+          "elbow_l": 15,
+          "elbow_r": 15
+        },
+        "label": "over the chest"
+      },
+      {
+        "t": 2.0,
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10,
+          "shoulder_l": 165,
+          "shoulder_r": 165,
+          "elbow_l": 25,
+          "elbow_r": 25
+        },
+        "label": "behind the head"
+      },
+      {
+        "t": 2.4,
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10,
+          "shoulder_l": 165,
+          "shoulder_r": 165,
+          "elbow_l": 25,
+          "elbow_r": 25
+        },
+        "label": "stretch"
+      },
+      {
+        "t": 3.4,
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10,
+          "shoulder_l": 90,
+          "shoulder_r": 90,
+          "elbow_l": 15,
+          "elbow_r": 15
+        },
+        "label": "over the chest"
+      }
+    ]
+  }
+}

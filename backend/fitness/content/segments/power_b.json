@@ -1,0 +1,16 @@
+{
+  "segment": "power_b",
+  "title": "Throws and pogos",
+  "intent": "Short, fast efforts with full rest: every rep as quick as the first, and stop a set when the speed drops. The upper body and trunk do most of the work and the legs only bounce, so they stay fresh for the cardio either side.",
+  "items": [
+    {"exercise": "pogo_hop", "sets": 2, "reps": 10, "rest_s": 60, "load": "bodyweight", "notes": "Each landing is a contact. Small hops, about 5 cm, as little time on the floor as you can manage. End the set early if your heels start to touch."},
+    {"exercise": "medball_chest_pass", "sets": 3, "reps": 5, "rest_s": 60, "load": "3 to 5 kg ball; light enough that it hits the wall hard", "notes": "Each throw is a contact. About 2 m from the wall: throw, catch the rebound, reset, throw again. If the ball slows over the set, take a lighter one."},
+    {"exercise": "medball_slam", "sets": 3, "reps": 5, "rest_s": 60, "load": "4 to 8 kg slam ball that does not bounce", "notes": "Each slam is a contact. Full reset between reps; quality over pace. Use a mat or rubber floor."}
+  ],
+  "sources": [
+    "Reid & Fielding, Exercise and Sport Sciences Reviews, 2012: muscle power falls faster than strength with age and predicts physical function better",
+    "Byrne et al., Sports Medicine, 2016: in older adults, power is more strongly linked to physical function than strength is",
+    "Flanagan & Comyns, Strength and Conditioning Journal, 2008: fast stretch-shortening work means short ground contacts (under about 250 ms); coach stiffness and contact time, not height",
+    "Ignjatovic et al., Journal of Strength and Conditioning Research, 2012: 12 weeks of medicine-ball throws raised upper-body power"
+  ]
+}

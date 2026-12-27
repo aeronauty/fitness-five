@@ -1,0 +1,140 @@
+{
+  "id": "calf_stretch_wall",
+  "name": "Calf stretch at a wall",
+  "library_id": "Calf_Stretch_Hands_Against_Wall",
+  "equipment": [
+    "wall"
+  ],
+  "cues": [
+    "Hands on the wall, one foot back, toes of both feet pointing forward",
+    "Back leg straight, heel down: lean in until the calf pulls",
+    "Then bend the back knee, heel still down, to move the stretch low into the calf",
+    "Breathe slowly; ease in on each breath out"
+  ],
+  "faults": [
+    "Back heel lifting",
+    "Back foot turned out",
+    "Bouncing"
+  ],
+  "easier": "Shorter stance, less lean",
+  "harder": "Ball of the back foot on a step, heel dropping off it",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "wall",
+        "x": 0.28,
+        "y": 0,
+        "w": 0.04,
+        "h": 1.1
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "straight knee",
+        "pose": {
+          "pin": "foot_r",
+          "x": -0.3,
+          "trunk": 22,
+          "hip_r": 0,
+          "knee_r": 0,
+          "ankle_r": 22,
+          "head": -5,
+          "hip_y": 0.5002,
+          "hip_l": 53.3,
+          "knee_l": 33.8,
+          "ankle_l": 2.6,
+          "shoulder_l": 66,
+          "elbow_l": 81,
+          "shoulder_r": 66,
+          "elbow_r": 81
+        }
+      },
+      {
+        "t": 3,
+        "label": "straight knee",
+        "pose": {
+          "pin": "foot_r",
+          "x": -0.3,
+          "trunk": 22,
+          "hip_r": 0,
+          "knee_r": 0,
+          "ankle_r": 22,
+          "head": -5,
+          "hip_y": 0.5002,
+          "hip_l": 53.3,
+          "knee_l": 33.8,
+          "ankle_l": 2.6,
+          "shoulder_l": 66,
+          "elbow_l": 81,
+          "shoulder_r": 66,
+          "elbow_r": 81
+        }
+      },
+      {
+        "t": 4.5,
+        "label": "bent knee",
+        "pose": {
+          "pin": "foot_r",
+          "x": -0.3,
+          "trunk": 14,
+          "hip_r": 9,
+          "knee_r": 30,
+          "ankle_r": 35,
+          "head": -5,
+          "hip_y": 0.4906,
+          "hip_l": 49.4,
+          "knee_l": 36.5,
+          "ankle_l": 1.0,
+          "shoulder_l": 78,
+          "elbow_l": 45,
+          "shoulder_r": 78,
+          "elbow_r": 45
+        }
+      },
+      {
+        "t": 7.5,
+        "label": "bent knee",
+        "pose": {
+          "pin": "foot_r",
+          "x": -0.3,
+          "trunk": 14,
+          "hip_r": 9,
+          "knee_r": 30,
+          "ankle_r": 35,
+          "head": -5,
+          "hip_y": 0.4906,
+          "hip_l": 49.4,
+          "knee_l": 36.5,
+          "ankle_l": 1.0,
+          "shoulder_l": 78,
+          "elbow_l": 45,
+          "shoulder_r": 78,
+          "elbow_r": 45
+        }
+      },
+      {
+        "t": 9,
+        "label": "straight knee",
+        "pose": {
+          "pin": "foot_r",
+          "x": -0.3,
+          "trunk": 22,
+          "hip_r": 0,
+          "knee_r": 0,
+          "ankle_r": 22,
+          "head": -5,
+          "hip_y": 0.5002,
+          "hip_l": 53.3,
+          "knee_l": 33.8,
+          "ankle_l": 2.6,
+          "shoulder_l": 66,
+          "elbow_l": 81,
+          "shoulder_r": 66,
+          "elbow_r": 81
+        }
+      }
+    ]
+  }
+}

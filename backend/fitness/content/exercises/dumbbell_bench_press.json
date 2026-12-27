@@ -1,0 +1,139 @@
+{
+  "id": "dumbbell_bench_press",
+  "name": "Dumbbell bench press",
+  "library_id": "Dumbbell_Bench_Press",
+  "equipment": [
+    "two dumbbells",
+    "flat bench"
+  ],
+  "cues": [
+    "Sit with the dumbbells on your thighs, then lie back and kick them up over the chest",
+    "Shoulder blades back and down, feet flat",
+    "Lower to the sides of the chest, elbows about 45 degrees out",
+    "Press up and slightly in until the arms are straight over the shoulders"
+  ],
+  "faults": [
+    "Elbows flared to 90 degrees",
+    "Dumbbells drifting over the face",
+    "Bum lifting off the bench"
+  ],
+  "easier": "Push-ups with hands on the bench",
+  "harder": "Three-second lowering, or a one-second pause at the chest",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.52,
+        "y": 0,
+        "w": 0.55,
+        "h": 0.295
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_l"
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_r"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "lockout",
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "shoulder_l": 90,
+          "shoulder_r": 90,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      },
+      {
+        "t": 2.0,
+        "label": "touch",
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "shoulder_l": -40.0,
+          "shoulder_r": -40.0,
+          "elbow_l": 133.8,
+          "elbow_r": 133.8,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      },
+      {
+        "t": 2.3,
+        "label": "touch",
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "shoulder_l": -40.0,
+          "shoulder_r": -40.0,
+          "elbow_l": 133.8,
+          "elbow_r": 133.8,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      },
+      {
+        "t": 3.2,
+        "label": "lockout",
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "shoulder_l": 90,
+          "shoulder_r": 90,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      },
+      {
+        "t": 3.8,
+        "label": "lockout",
+        "pose": {
+          "trunk": -90,
+          "pin": "hip",
+          "x": -0.05,
+          "shoulder_l": 90,
+          "shoulder_r": 90,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "hip_l": -10,
+          "hip_r": -10,
+          "knee_l": 90,
+          "knee_r": 90,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      }
+    ]
+  }
+}

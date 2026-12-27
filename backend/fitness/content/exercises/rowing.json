@@ -1,0 +1,25 @@
+{
+  "id": "rowing",
+  "name": "Rowing (indoor rower)",
+  "library_id": "Rowing_Stationary",
+  "equipment": ["rower"],
+  "cues": ["Drive with the legs first; the arms are just hooks until the legs are nearly flat", "Legs, body, arms on the drive; arms, body, legs on the way back", "Finish with a slight lean back and the handle at the bottom of the ribs", "Take twice as long coming forward as driving back", "Keep the handle level and the shins vertical at the catch, no further"],
+  "faults": ["Bending the arms early and pulling with the back", "Knees coming up before the hands have passed them, so the handle has to go over them", "Rushing the slide forward and slamming into the catch", "Over-reaching at the catch: rounding the back to get longer", "Rating too high at Zone 2: more strokes is not more aerobic work"],
+  "easier": "Lower the damper to 3-4 and row at 18 strokes a minute with legs-and-arms only for the first few minutes",
+  "harder": "Same heart rate for longer, or a slightly higher damper with the rate held at 20-22",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "rower", "x": -0.45, "y": 0, "w": 0.8, "h": 0.185}, {"kind": "rower", "x": 0.35, "y": 0, "w": 0.2, "h": 0.08}, {"kind": "rower", "x": 0.6, "y": 0, "w": 0.2, "h": 0.42}],
+    "keyframes": [
+      {"t": 0.0, "label": "catch", "pose": {"trunk": 23, "head": -6.9, "hip_l": 148.4, "hip_r": 148.4, "knee_l": 94.8, "knee_r": 94.8, "ankle_l": 7.4, "ankle_r": 7.4, "shoulder_l": 87.2, "shoulder_r": 87.2, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": 0.075, "hip_y": 0.24}},
+      {"t": 0.45, "label": "legs drive", "pose": {"trunk": 25, "head": -7.5, "hip_l": 135.5, "hip_r": 135.5, "knee_l": 59.7, "knee_r": 59.7, "ankle_l": -12.7, "ankle_r": -12.7, "shoulder_l": 89.9, "shoulder_r": 89.9, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": -0.02, "hip_y": 0.24}},
+      {"t": 0.8, "label": "body swings", "pose": {"trunk": 5, "head": -1.5, "hip_l": 98.7, "hip_r": 98.7, "knee_l": 24.2, "knee_r": 24.2, "ankle_l": -31.6, "ankle_r": -31.6, "shoulder_l": 53.3, "shoulder_r": 53.3, "elbow_l": 24.9, "elbow_r": 24.9, "pin": "hip", "x": -0.075, "hip_y": 0.24}},
+      {"t": 1.05, "label": "finish", "pose": {"trunk": -18, "head": 0, "hip_l": 70.1, "hip_r": 70.1, "knee_l": 12.6, "knee_r": 12.6, "ankle_l": -37.5, "ankle_r": -37.5, "shoulder_l": -29.3, "shoulder_r": -29.3, "elbow_l": 106.5, "elbow_r": 106.5, "pin": "hip", "x": -0.083, "hip_y": 0.24}},
+      {"t": 1.25, "pose": {"trunk": -18, "head": 0, "hip_l": 70.1, "hip_r": 70.1, "knee_l": 12.6, "knee_r": 12.6, "ankle_l": -37.5, "ankle_r": -37.5, "shoulder_l": -1.4, "shoulder_r": -1.4, "elbow_l": 77.3, "elbow_r": 77.3, "pin": "hip", "x": -0.083, "hip_y": 0.24}},
+      {"t": 1.5, "label": "hands away", "pose": {"trunk": -18, "head": 0, "hip_l": 70.1, "hip_r": 70.1, "knee_l": 12.6, "knee_r": 12.6, "ankle_l": -37.5, "ankle_r": -37.5, "shoulder_l": 44.6, "shoulder_r": 44.6, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": -0.083, "hip_y": 0.24}},
+      {"t": 1.95, "label": "body over", "pose": {"trunk": 26, "head": -7.8, "hip_l": 114.1, "hip_r": 114.1, "knee_l": 12.6, "knee_r": 12.6, "ankle_l": -37.5, "ankle_r": -37.5, "shoulder_l": 91.3, "shoulder_r": 91.3, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": -0.083, "hip_y": 0.24}},
+      {"t": 2.45, "label": "slide", "pose": {"trunk": 25, "head": -7.5, "hip_l": 139.4, "hip_r": 139.4, "knee_l": 68.4, "knee_r": 68.4, "ankle_l": -7.9, "ankle_r": -7.9, "shoulder_l": 89.9, "shoulder_r": 89.9, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": 0.0, "hip_y": 0.24}},
+      {"t": 3.0, "label": "catch", "pose": {"trunk": 23, "head": -6.9, "hip_l": 148.4, "hip_r": 148.4, "knee_l": 94.8, "knee_r": 94.8, "ankle_l": 7.4, "ankle_r": 7.4, "shoulder_l": 87.2, "shoulder_r": 87.2, "elbow_l": 2.5, "elbow_r": 2.5, "pin": "hip", "x": 0.075, "hip_y": 0.24}}
+    ]
+  }
+}

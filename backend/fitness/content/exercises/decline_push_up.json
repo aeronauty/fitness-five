@@ -1,0 +1,127 @@
+{
+  "id": "decline_push_up",
+  "name": "Decline push-up",
+  "library_id": "Decline_Push-Up",
+  "equipment": [
+    "a chair, bed or step for the feet"
+  ],
+  "cues": [
+    "Feet on the chair, hands on the floor just wider than the shoulders",
+    "Body straight from heels to head",
+    "Lower until the head is a fist from the floor, elbows about 45 degrees out",
+    "Push the floor away to straight arms"
+  ],
+  "faults": [
+    "Hips piking up",
+    "Hips sagging",
+    "Elbows flared out"
+  ],
+  "easier": "Push-up on the floor",
+  "harder": "Higher feet, or a backpack on",
+  "animation": {
+    "camera": {
+      "az": 0,
+      "el": 5
+    },
+    "props": [
+      {
+        "kind": "box",
+        "x": -0.434,
+        "y": 0,
+        "w": 0.3,
+        "h": 0.245
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 90.0,
+          "shoulder_l": 90.0,
+          "shoulder_r": 90.0,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": 10,
+          "ankle_r": 10
+        },
+        "label": "top"
+      },
+      {
+        "t": 0.8,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 93.0,
+          "shoulder_l": 64.24,
+          "shoulder_r": 64.24,
+          "elbow_l": 55,
+          "elbow_r": 55,
+          "ankle_l": 10,
+          "ankle_r": 10
+        },
+        "via": true
+      },
+      {
+        "t": 1.6,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 99.4,
+          "shoulder_l": 46.39,
+          "shoulder_r": 46.39,
+          "elbow_l": 100,
+          "elbow_r": 100,
+          "ankle_l": 10,
+          "ankle_r": 10
+        },
+        "label": "bottom"
+      },
+      {
+        "t": 1.8,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 99.4,
+          "shoulder_l": 46.39,
+          "shoulder_r": 46.39,
+          "elbow_l": 100,
+          "elbow_r": 100,
+          "ankle_l": 10,
+          "ankle_r": 10
+        }
+      },
+      {
+        "t": 2.6,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 93.0,
+          "shoulder_l": 64.24,
+          "shoulder_r": 64.24,
+          "elbow_l": 55,
+          "elbow_r": 55,
+          "ankle_l": 10,
+          "ankle_r": 10
+        },
+        "via": true
+      },
+      {
+        "t": 3.4,
+        "pose": {
+          "pin": "hands",
+          "x": 0.5,
+          "trunk": 90.0,
+          "shoulder_l": 90.0,
+          "shoulder_r": 90.0,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": 10,
+          "ankle_r": 10
+        },
+        "label": "top"
+      }
+    ]
+  }
+}

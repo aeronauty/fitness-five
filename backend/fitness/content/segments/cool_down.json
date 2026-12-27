@@ -1,0 +1,18 @@
+{
+  "segment": "cool_down",
+  "title": "Cool-down stretch",
+  "intent": "Five minutes of slow static stretching for the muscles every session in this plan uses most: calves, hip flexors, hamstrings, glutes and back. Its job is long-term range of motion and a calm finish; it will not prevent soreness. Hold at mild tension, never pain, and breathe slowly.",
+  "items": [
+    {"exercise": "calf_stretch_wall", "minutes": 1, "reps": "30 s each side", "notes": "15 s straight knee, then 15 s bent knee."},
+    {"exercise": "half_kneeling_hip_flexor_stretch", "minutes": 1, "reps": "30 s each side"},
+    {"exercise": "supine_hamstring_stretch", "minutes": 1, "reps": "30 s each side"},
+    {"exercise": "figure_four_stretch", "minutes": 1, "reps": "30 s each side"},
+    {"exercise": "childs_pose", "minutes": 1, "reps": "60 s hold", "notes": "Last 20 s with both hands walked to one side, then the other."}
+  ],
+  "sources": [
+    "Garber CE et al., ACSM position stand, Med Sci Sports Exerc, 2011: stretch each major muscle group 2 or more days a week, about 60 s per group, holds of 10 to 30 s to mild tension",
+    "Herbert RD, de Noronha M, Kamper SJ, Cochrane Database Syst Rev, 2011: stretching before or after exercise does not meaningfully reduce delayed-onset soreness",
+    "Van Hooren B, Peake JM, Sports Med, 2018: an active cool-down does little for next-day recovery or injury; its value is in the habit and in time for flexibility work",
+    "Thomas E et al., Int J Sports Med, 2018: range-of-motion gains come from weekly stretching volume (at least about 5 min per muscle a week), not from long single holds"
+  ]
+}

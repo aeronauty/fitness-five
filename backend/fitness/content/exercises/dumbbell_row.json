@@ -1,0 +1,165 @@
+{
+  "id": "dumbbell_row",
+  "name": "One-arm dumbbell row",
+  "library_id": "One-Arm_Dumbbell_Row",
+  "equipment": [
+    "one dumbbell",
+    "bench or sturdy chair"
+  ],
+  "cues": [
+    "Free hand on the bench under the shoulder, back flat and level",
+    "Dumbbell hangs straight below the shoulder",
+    "Pull it to the hip, driving the elbow back past the body",
+    "Lower to a straight arm; the trunk does not twist"
+  ],
+  "faults": [
+    "Twisting the trunk open to heave the weight",
+    "Shrugging instead of driving the elbow back",
+    "Lower back rounding"
+  ],
+  "easier": "Lighter dumbbell, or a chest-supported row on an incline bench",
+  "harder": "Three-second lowering, pause at the hip",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.188,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.245,
+        "z": -0.13,
+        "d": 0.2
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_r"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "hang",
+        "pose": {
+          "trunk": 55,
+          "head": -15,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": 55,
+          "elbow_l": 0
+        }
+      },
+      {
+        "t": 0.4,
+        "via": true,
+        "pose": {
+          "trunk": 55.0,
+          "head": -15.0,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": 2.7,
+          "elbow_l": 0,
+          "elbow_r": 95.4
+        }
+      },
+      {
+        "t": 0.8,
+        "label": "to the ribs",
+        "pose": {
+          "trunk": 55,
+          "head": -15,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": -30.7,
+          "elbow_l": 0,
+          "elbow_r": 138.9
+        }
+      },
+      {
+        "t": 1.6,
+        "label": "lower",
+        "pose": {
+          "trunk": 55,
+          "head": -15,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": -30.7,
+          "elbow_l": 0,
+          "elbow_r": 138.9
+        }
+      },
+      {
+        "t": 2.5,
+        "via": true,
+        "pose": {
+          "trunk": 55.0,
+          "head": -15.0,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": 2.7,
+          "elbow_l": 0,
+          "elbow_r": 95.4
+        }
+      },
+      {
+        "t": 3.4,
+        "label": "hang",
+        "pose": {
+          "trunk": 55,
+          "head": -15,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": 55,
+          "elbow_l": 0
+        }
+      },
+      {
+        "t": 3.8,
+        "label": "hang",
+        "pose": {
+          "trunk": 55,
+          "head": -15,
+          "hip_l": 101.0,
+          "hip_r": 101.0,
+          "knee_l": 44.3,
+          "knee_r": 44.3,
+          "ankle_l": -1.7,
+          "ankle_r": -1.7,
+          "shoulder_l": 55,
+          "shoulder_r": 55,
+          "elbow_l": 0
+        }
+      }
+    ]
+  }
+}

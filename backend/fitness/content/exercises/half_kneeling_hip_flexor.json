@@ -1,0 +1,20 @@
+{
+  "id": "half_kneeling_hip_flexor",
+  "name": "Half-kneeling hip flexor stretch with reach",
+  "library_id": "Kneeling_Hip_Flexor",
+  "equipment": ["mat"],
+  "cues": ["Back knee under the hip, front foot flat, shin roughly vertical", "Tuck the tailbone and squeeze the back-leg glute before you move", "Shift the hips forward a few centimetres; stop when the front of the back hip stretches", "Reach the back-leg arm up and lean a little away from the back leg", "Ribs down: the stretch is in the hip, not the lower back"],
+  "faults": ["Arching the lower back to fake range", "Lunging a long way forward instead of tucking the pelvis", "Front knee collapsing inwards"],
+  "easier": "Hands on the front knee, no reach; put a folded towel under the back knee",
+  "harder": "Back foot up on a bench or sofa behind you (couch stretch)",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.5, "y": 0, "w": 1.0, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "pose": {"trunk": -4, "hip_r": -9.0, "knee_r": 92.0, "ankle_r": -49, "hip_l": 97.0, "knee_l": 101.0, "ankle_l": 0.0, "shoulder_l": 13.8, "elbow_l": 58.4, "shoulder_r": 8, "elbow_r": 10, "pin": "hip", "x": 0.021, "hip_y": 0.244}, "label": "tall half-kneel, tuck the tailbone"},
+      {"t": 2.5, "pose": {"trunk": -4, "hip_r": -26.0, "knee_r": 75.0, "ankle_r": -49, "hip_l": 98.7, "knee_l": 119.0, "ankle_l": 16.3, "shoulder_l": 12.7, "elbow_l": 62.0, "shoulder_r": 172, "elbow_r": 5, "head": -10, "pin": "hip", "x": 0.092, "hip_y": 0.227}, "label": "shift forward, reach up"},
+      {"t": 5.5, "pose": {"trunk": -4, "hip_r": -26.0, "knee_r": 75.0, "ankle_r": -49, "hip_l": 98.7, "knee_l": 119.0, "ankle_l": 16.3, "shoulder_l": 12.7, "elbow_l": 62.0, "shoulder_r": 172, "elbow_r": 5, "head": -10, "pin": "hip", "x": 0.092, "hip_y": 0.227}, "label": "hold and breathe"},
+      {"t": 8.0, "pose": {"trunk": -4, "hip_r": -9.0, "knee_r": 92.0, "ankle_r": -49, "hip_l": 97.0, "knee_l": 101.0, "ankle_l": 0.0, "shoulder_l": 13.8, "elbow_l": 58.4, "shoulder_r": 8, "elbow_r": 10, "pin": "hip", "x": 0.021, "hip_y": 0.244}}
+    ]
+  }
+}

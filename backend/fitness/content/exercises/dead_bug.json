@@ -1,0 +1,29 @@
+{
+  "id": "dead_bug",
+  "name": "Dead bug",
+  "library_id": "Dead_Bug",
+  "equipment": ["mat"],
+  "cues": [
+    "On your back, arms to the ceiling, hips and knees at 90 degrees",
+    "Breathe out and press your low back gently into the floor; keep it there",
+    "Reach one arm overhead and the opposite leg long, slowly, a hand's width off the floor",
+    "Go only as far as your back stays down, then return and switch sides",
+    "Keep breathing; the ribs stay down"
+  ],
+  "faults": ["Low back arching off the floor as the leg goes long", "Rushing, so momentum does the work", "Holding the breath", "Same-side arm and leg moving together"],
+  "easier": "Legs only, heel taps to the floor with the knee bent, arms stay up",
+  "harder": "Hold a light plate or kettlebell in the hands, or press against a band anchored behind your head",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.55, "y": 0, "w": 1.2, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "start", "pose": {"pin": "hip", "trunk": -90, "hip_l": 90, "hip_r": 90, "knee_l": 90, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 90}},
+      {"t": 1.6, "label": "near arm, far leg", "pose": {"pin": "hip", "trunk": -90, "hip_l": 20, "hip_r": 90, "knee_l": 5, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 165}},
+      {"t": 2.4, "label": "hold", "pose": {"pin": "hip", "trunk": -90, "hip_l": 20, "hip_r": 90, "knee_l": 5, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 165}},
+      {"t": 3.8, "label": "start", "pose": {"pin": "hip", "trunk": -90, "hip_l": 90, "hip_r": 90, "knee_l": 90, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 90}},
+      {"t": 5.4, "label": "far arm, near leg", "pose": {"pin": "hip", "trunk": -90, "hip_l": 90, "hip_r": 20, "knee_l": 90, "knee_r": 5, "shoulder_l": 165, "shoulder_r": 90}},
+      {"t": 6.2, "label": "hold", "pose": {"pin": "hip", "trunk": -90, "hip_l": 90, "hip_r": 20, "knee_l": 90, "knee_r": 5, "shoulder_l": 165, "shoulder_r": 90}},
+      {"t": 7.6, "label": "start", "pose": {"pin": "hip", "trunk": -90, "hip_l": 90, "hip_r": 90, "knee_l": 90, "knee_r": 90, "shoulder_l": 90, "shoulder_r": 90}}
+    ]
+  }
+}

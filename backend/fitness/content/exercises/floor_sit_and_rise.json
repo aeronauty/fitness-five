@@ -1,0 +1,24 @@
+{
+  "id": "floor_sit_and_rise",
+  "name": "Floor sit and rise",
+  "library_id": null,
+  "equipment": ["mat"],
+  "cues": ["From standing, squat and sit back onto the floor with as little help from your hands as you can", "Arms reach forward as a counterweight on the way down and up", "To stand, rock forward until your weight is over your feet, then drive up", "Vary it: cross-legged, kneeling, one knee down; find the routes that are hard"],
+  "faults": ["Dropping the last few centimetres onto the floor", "Using a hand or knee every time without trying the harder route", "Holding the breath"],
+  "easier": "Sit down to a low step or a stack of plates; use one hand on the floor",
+  "harder": "Cross-legged down and up with no hands and no knees",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.5, "y": 0, "w": 1.0, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "stand", "pose": {"shoulder_l": 5, "shoulder_r": 5, "elbow_l": 10, "elbow_r": 10}},
+      {"t": 1.5, "label": "squat down", "pose": {"trunk": 30, "head": -10, "hip_l": 128, "knee_l": 140, "ankle_l": 42, "shoulder_l": 95, "elbow_l": 10, "hip_r": 128, "knee_r": 140, "ankle_r": 42, "shoulder_r": 95, "elbow_r": 10}},
+      {"t": 2.6, "label": "sit back to the floor, no hands", "pose": {"trunk": 12, "head": -10, "hip_l": 145.9, "knee_l": 128.4, "ankle_l": -5.5, "shoulder_l": 100, "elbow_l": 10, "hip_r": 145.9, "knee_r": 128.4, "ankle_r": -5.5, "shoulder_r": 100, "elbow_r": 10}},
+      {"t": 3.4, "label": "seated", "pose": {"trunk": 5, "head": 0, "hip_l": 144.6, "knee_l": 104.6, "ankle_l": -35.0, "shoulder_l": 90, "elbow_l": 15, "hip_r": 144.6, "knee_r": 104.6, "ankle_r": -35.0, "shoulder_r": 90, "elbow_r": 15}},
+      {"t": 4.6, "pose": {"trunk": 5, "head": 0, "hip_l": 144.6, "knee_l": 104.6, "ankle_l": -35.0, "shoulder_l": 90, "elbow_l": 15, "hip_r": 144.6, "knee_r": 104.6, "ankle_r": -35.0, "shoulder_r": 90, "elbow_r": 15}},
+      {"t": 5.6, "label": "rock forward over the feet", "pose": {"trunk": 12, "head": -10, "hip_l": 145.9, "knee_l": 128.4, "ankle_l": -5.5, "shoulder_l": 100, "elbow_l": 10, "hip_r": 145.9, "knee_r": 128.4, "ankle_r": -5.5, "shoulder_r": 100, "elbow_r": 10}},
+      {"t": 6.5, "label": "squat", "pose": {"trunk": 30, "head": -10, "hip_l": 128, "knee_l": 140, "ankle_l": 42, "shoulder_l": 95, "elbow_l": 10, "hip_r": 128, "knee_r": 140, "ankle_r": 42, "shoulder_r": 95, "elbow_r": 10}},
+      {"t": 8.0, "label": "stand", "pose": {"shoulder_l": 5, "shoulder_r": 5, "elbow_l": 10, "elbow_r": 10}}
+    ]
+  }
+}

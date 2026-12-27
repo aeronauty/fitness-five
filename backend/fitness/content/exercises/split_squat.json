@@ -1,0 +1,27 @@
+{
+  "id": "split_squat",
+  "name": "Dumbbell split squat",
+  "library_id": "Split_Squat_with_Dumbbells",
+  "equipment": ["dumbbells"],
+  "cues": ["Long stance, feet hip-width apart: train tracks, not a tightrope", "Drop the back knee straight down to just above the floor", "Front foot flat; push the floor away through the whole foot", "Front knee follows the toes; going past them is fine", "Chest tall, a slight forward lean; the back leg is only a kickstand"],
+  "faults": ["Feet in line, so you wobble", "Front heel lifting because the stance is too short", "Back knee banging the floor", "Pushing up off the back foot", "Front knee caving inwards"],
+  "easier": "Bodyweight, holding a rack upright for balance, or a shorter range to a cushion under the back knee",
+  "harder": "Rear-foot-elevated split squat with the back foot on the bench; drop the load about a third the first time",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "dumbbell", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "pose": {"trunk": 3, "hip_r": 38, "knee_r": 39, "ankle_r": 4, "hip_l": -19.3, "knee_l": 30.8, "ankle_l": 8.1, "shoulder_l": 3, "shoulder_r": 3}, "label": "top"},
+      {"t": 0.467, "via": true, "pose": {"trunk": 3.8, "hip_l": -8.0, "hip_r": 47.9, "knee_l": 49.3, "knee_r": 50.0, "ankle_l": 14.6, "ankle_r": 6.0, "shoulder_l": 3.8, "shoulder_r": 3.8}},
+      {"t": 0.9, "via": true, "pose": {"trunk": 5.5, "hip_l": 11.4, "hip_r": 67.5, "knee_l": 87.9, "knee_r": 72, "ankle_l": 26.9, "ankle_r": 10, "shoulder_l": 5.5, "shoulder_r": 5.5}},
+      {"t": 1.133, "via": true, "pose": {"trunk": 6.4, "hip_l": 15.6, "hip_r": 78.3, "knee_l": 99.2, "knee_r": 83.8, "ankle_l": 33.7, "ankle_r": 11.9, "shoulder_l": 6.4, "shoulder_r": 6.4}},
+      {"t": 1.8, "pose": {"trunk": 8, "hip_r": 96, "knee_r": 103, "ankle_r": 15, "hip_l": 18.5, "knee_l": 118.9, "ankle_l": 43.4, "shoulder_l": 8, "shoulder_r": 8}, "label": "bottom"},
+      {"t": 2.0, "pose": {"trunk": 8, "hip_r": 96, "knee_r": 103, "ankle_r": 15, "hip_l": 18.5, "knee_l": 118.9, "ankle_l": 43.4, "shoulder_l": 8, "shoulder_r": 8}},
+      {"t": 2.283, "via": true, "pose": {"trunk": 7.0, "hip_l": 17.4, "hip_r": 84.9, "knee_l": 106.3, "knee_r": 90.9, "ankle_l": 37.6, "ankle_r": 13.1, "shoulder_l": 7.0, "shoulder_r": 7.0}},
+      {"t": 2.5, "via": true, "pose": {"trunk": 5.5, "hip_l": 11.4, "hip_r": 67.5, "knee_l": 87.9, "knee_r": 72, "ankle_l": 26.9, "ankle_r": 10, "shoulder_l": 5.5, "shoulder_r": 5.5}},
+      {"t": 2.617, "via": true, "pose": {"trunk": 4.6, "hip_l": 2.0, "hip_r": 57.3, "knee_l": 67.7, "knee_r": 60.6, "ankle_l": 20.7, "ankle_r": 7.9, "shoulder_l": 4.6, "shoulder_r": 4.6}},
+      {"t": 3.0, "pose": {"trunk": 3, "hip_r": 38, "knee_r": 39, "ankle_r": 4, "hip_l": -19.3, "knee_l": 30.8, "ankle_l": 8.1, "shoulder_l": 3, "shoulder_r": 3}, "label": "top"},
+      {"t": 3.5, "pose": {"trunk": 3, "hip_r": 38, "knee_r": 39, "ankle_r": 4, "hip_l": -19.3, "knee_l": 30.8, "ankle_l": 8.1, "shoulder_l": 3, "shoulder_r": 3}}
+    ]
+  }
+}

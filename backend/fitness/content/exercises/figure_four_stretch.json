@@ -1,0 +1,31 @@
+{
+  "id": "figure_four_stretch",
+  "name": "Lying figure-four stretch",
+  "library_id": "Ankle_On_The_Knee",
+  "equipment": [
+    "mat"
+  ],
+  "cues": [
+    "On your back, knees bent; cross the right ankle over the left knee",
+    "Let the right knee fall out to the side",
+    "Hands behind the left thigh, draw both legs towards you until the right buttock pulls",
+    "Head and shoulders stay down; breathe out to sink in"
+  ],
+  "faults": [
+    "Lifting the head and shoulders to pull",
+    "Hips twisting off square",
+    "Pulling on the knee of the crossed leg"
+  ],
+  "easier": "Leave the bottom foot on the floor and just let the knee fall out",
+  "harder": "Press the crossed knee gently away with the same-side elbow",
+  "animation": {
+    "camera": {"az": 70, "el": 30},
+    "props": [{"kind": "mat", "x": -0.65, "y": 0, "w": 1.1, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "cross and settle", "pose": {"pin": "hip", "x": -0.1, "trunk": -90, "head": 10, "hip_l": 72, "hip_r": 115.0, "hip_abd_r": 30.6, "hip_rot_r": 45.0, "knee_l": 90, "knee_r": 109.7, "ankle_r": 44.0, "shoulder_l": 0.5, "shoulder_r": 16.8, "shoulder_abd_l": -3.3, "shoulder_abd_r": -19.6, "elbow_l": 29.6}},
+      {"t": 3, "label": "draw in, hold", "pose": {"pin": "hip", "x": -0.1, "trunk": -90, "head": 10, "hip_l": 95, "hip_r": 129.1, "hip_abd_r": 30.8, "hip_rot_r": 45.0, "knee_l": 90, "knee_r": 107.7, "ankle_r": 44.0, "shoulder_l": -16.2, "shoulder_r": 16.6, "shoulder_abd_l": -4.7, "shoulder_abd_r": -21.4, "elbow_l": 71.3, "elbow_r": 9.5}},
+      {"t": 6.5, "label": "draw in, hold", "pose": {"pin": "hip", "x": -0.1, "trunk": -90, "head": 10, "hip_l": 95, "hip_r": 129.1, "hip_abd_r": 30.8, "hip_rot_r": 45.0, "knee_l": 90, "knee_r": 107.7, "ankle_r": 44.0, "shoulder_l": -16.2, "shoulder_r": 16.6, "shoulder_abd_l": -4.7, "shoulder_abd_r": -21.4, "elbow_l": 71.3, "elbow_r": 9.5}},
+      {"t": 8, "label": "cross and settle", "pose": {"pin": "hip", "x": -0.1, "trunk": -90, "head": 10, "hip_l": 72, "hip_r": 115.0, "hip_abd_r": 30.6, "hip_rot_r": 45.0, "knee_l": 90, "knee_r": 109.7, "ankle_r": 44.0, "shoulder_l": 0.5, "shoulder_r": 16.8, "shoulder_abd_l": -3.3, "shoulder_abd_r": -19.6, "elbow_l": 29.6}}
+    ]
+  }
+}

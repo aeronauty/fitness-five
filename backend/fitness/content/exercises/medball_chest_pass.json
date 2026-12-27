@@ -1,0 +1,21 @@
+{
+  "id": "medball_chest_pass",
+  "name": "Medicine-ball chest pass",
+  "library_id": "Medicine_Ball_Chest_Pass",
+  "equipment": ["medicine ball (3 to 5 kg)", "solid wall"],
+  "cues": ["Stand about 2 m from the wall, feet hip width, knees soft", "Ball at the chest, elbows back", "Push from the legs and punch both arms through the ball", "Throw as hard as you can, every rep", "Catch the rebound with soft arms and reset before the next"],
+  "faults": ["Throwing with the arms only, no leg drive", "Lobbing it: the ball should hit the wall at chest height", "Rushing the reset, so throws get slower"],
+  "easier": "Lighter ball, or seated against a wall",
+  "harder": "Split stance with a step into the throw, or a single-arm put from a split stance",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "medball", "at": "hands"}, {"kind": "wall", "x": 0.78, "y": 0, "w": 0.05, "h": 1.1}],
+    "keyframes": [
+      {"t": 0, "label": "load", "pose": {"trunk": 10, "hip_l": 30, "hip_r": 30, "knee_l": 35, "knee_r": 35, "ankle_l": 15, "ankle_r": 15, "shoulder_l": 5, "shoulder_r": 5, "elbow_l": 130, "elbow_r": 130}},
+      {"t": 0.3, "label": "release", "pose": {"trunk": 10, "hip_l": 10, "hip_r": 10, "ankle_l": -10, "ankle_r": -10, "shoulder_l": 90, "shoulder_r": 90, "elbow_l": 5, "elbow_r": 5}},
+      {"t": 0.6, "label": "release", "pose": {"trunk": 10, "hip_l": 10, "hip_r": 10, "ankle_l": -10, "ankle_r": -10, "shoulder_l": 90, "shoulder_r": 90, "elbow_l": 5, "elbow_r": 5}},
+      {"t": 1.0, "label": "catch", "pose": {"trunk": 5, "hip_l": 10, "hip_r": 10, "knee_l": 10, "knee_r": 10, "ankle_l": 5, "ankle_r": 5, "shoulder_l": 30, "shoulder_r": 30, "elbow_l": 90, "elbow_r": 90}},
+      {"t": 1.6, "label": "load", "pose": {"trunk": 10, "hip_l": 30, "hip_r": 30, "knee_l": 35, "knee_r": 35, "ankle_l": 15, "ankle_r": 15, "shoulder_l": 5, "shoulder_r": 5, "elbow_l": 130, "elbow_r": 130}}
+    ]
+  }
+}

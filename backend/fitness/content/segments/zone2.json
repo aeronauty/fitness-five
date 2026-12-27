@@ -1,0 +1,34 @@
+{
+  "segment": "zone2",
+  "title": "Zone 2",
+  "intent": "Forty-five minutes of steady aerobic work, easy enough to talk in full sentences throughout. Zone 2 is the top of the easy range: about 60-70% of maximum heart rate if you know yours, RPE 3-4 out of 10, and the highest effort at which you could still breathe through your nose. It should feel almost too easy; the benefit comes from the time, not the strain.",
+  "items": [
+    {
+      "exercise": "rowing",
+      "minutes": 5,
+      "load": "below Zone 2, RPE 2-3",
+      "notes": "Rate 18-20, light pressure. Heart rate lags effort by a few minutes; let it rise into the zone rather than chasing it.",
+      "notes_by_activity": {
+        "ride": "Light gear, 85-95 rpm. Heart rate lags effort by a few minutes; let it rise into the zone.",
+        "run": "Walk 2 minutes, then jog so easily you could chat. Heart rate lags; let it rise into the zone."
+      }
+    },
+    {
+      "exercise": "rowing",
+      "minutes": 40,
+      "load": "Zone 2, RPE 3-4, talk test",
+      "notes": "Rate 18-22, damper 3-5. Hold heart rate, not pace: if it drifts over the top of the zone, ease the pressure rather than stopping. Every ten minutes, check you could still say a paragraph. Ride instead if you prefer, same minutes and same zone. Run only when the app offers it: that means the weekly running cap has room.",
+      "notes_by_activity": {
+        "ride": "Steady 80-95 rpm. Hold heart rate, not power: if it drifts over the top of the zone, ease the gear.",
+        "run": "Hold heart rate, not pace: walk a few steps if it drifts over the top of the zone. Short, light steps."
+      }
+    }
+  ],
+  "sources": [
+    "Seiler KS, Kjerland GØ, Scandinavian Journal of Medicine & Science in Sports, 2006: elite endurance athletes do about 80% of their sessions below the first ventilatory threshold",
+    "Stöggl T, Sperlich B, Frontiers in Physiology, 2014: a polarised mix of mostly easy work with some hard intervals improved endurance more than threshold-heavy or high-volume training over nine weeks",
+    "Persinger R, Foster C, Gibson M, Fater DCW, Porcari JP, Medicine & Science in Sports & Exercise, 2004: the last stage at which speech is comfortable sits close to the ventilatory threshold, so the talk test can set easy intensity",
+    "Mandsager K, Harb S, Cremer P, Phelan D, Nissen SE, Jaber W, JAMA Network Open, 2018: higher cardiorespiratory fitness was associated with lower long-term mortality with no upper limit of benefit",
+    "Thornton JS, Vinther A, Wilson F, et al., Sports Medicine, 2017: the lower back is the commonest site of rowing injury; technique and sudden rises in volume are the modifiable risks"
+  ]
+}

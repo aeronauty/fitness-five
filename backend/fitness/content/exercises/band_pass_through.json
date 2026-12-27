@@ -1,0 +1,26 @@
+{
+  "id": "band_pass_through",
+  "name": "Band pass-through",
+  "library_id": "Round_The_World_Shoulder_Stretch",
+  "equipment": ["resistance band (a broomstick works)"],
+  "cues": [
+    "Hold a light band wide, arms straight, in front of the hips",
+    "Lift it overhead and over to behind you in one smooth arc",
+    "Ribs down and glutes on: the shoulders move, not the lower back",
+    "Narrow the grip a little each few reps as the shoulders loosen"
+  ],
+  "faults": ["Bending the elbows to get it over", "Arching the back as the band goes overhead", "Grip so narrow the shoulders pinch"],
+  "easier": "Wider grip, or go only to overhead and back",
+  "harder": "Narrower grip, or pause two seconds behind",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "band", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "label": "front", "pose": {"shoulder_l": 15, "shoulder_r": 15}},
+      {"t": 1.2, "label": "overhead", "pose": {"shoulder_l": 175, "shoulder_r": 175}},
+      {"t": 2.0, "label": "behind", "pose": {"shoulder_l": 180, "shoulder_r": 180, "head": 5}},
+      {"t": 2.8, "label": "overhead", "pose": {"shoulder_l": 175, "shoulder_r": 175}},
+      {"t": 4.0, "label": "front", "pose": {"shoulder_l": 15, "shoulder_r": 15}}
+    ]
+  }
+}

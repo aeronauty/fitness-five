@@ -1,0 +1,39 @@
+{
+  "segment": "strength_a_bodyweight",
+  "title": "Single-leg squat, push-up, inverted row",
+  "intent": "The A day in a hotel room: one leg does the work of a barbell, the floor does the bench, a sturdy table does the row. Away from the home kit: the same block, same sets, so the week's quota still counts. Progression is tracked for these lifts on their own. A backpack with books or bottles is the load when 10 reps gets easy; the app's 2.5 kg step means one more bottle.",
+  "items": [
+    {
+      "exercise": "single_leg_box_squat",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 90,
+      "load": "RPE 7 to 8",
+      "tempo": "3 s down to touch, stand in 1 s",
+      "notes": "Each leg in turn is one set. Start on the bed if the chair is too low."
+    },
+    {
+      "exercise": "push_up",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 60,
+      "load": "RPE 8: two reps left",
+      "tempo": "2 s down, push",
+      "notes": "Pair with the row: push-up, 60 s, row, 60 s. Over 15 reps, go to the decline push-up."
+    },
+    {
+      "exercise": "inverted_row",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 60,
+      "load": "RPE 7 to 8",
+      "tempo": "pull, 1 s at the top, 2 s down",
+      "notes": "Test the table first and pull from the middle of a long side. Bend the knees to make it easier."
+    }
+  ],
+  "sources": [
+    "Kikuchi N, Nakazato K. Journal of Exercise Science and Fitness, 2017: push-ups taken to a similar effort gave bench-press-like gains in strength and muscle over eight weeks.",
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: muscle grows across load ranges when sets end near failure, which is how bodyweight work earns its place.",
+    "McCurdy KW, Langford GA, Doscher MW, Wiley LP, Mallard KG. Journal of Strength and Conditioning Research, 2005: eight weeks of unilateral leg training improved bilateral strength and jumping about as much as bilateral training did."
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "half_kneeling_hip_flexor_stretch",
+  "name": "Half-kneeling hip flexor stretch",
+  "library_id": "Kneeling_Hip_Flexor",
+  "equipment": [
+    "mat"
+  ],
+  "cues": [
+    "Back knee on the mat under the hip, front foot flat, front knee over the ankle",
+    "Tuck the tailbone and squeeze the back-side glute before you move",
+    "Shift the hips forward a few centimetres until the front of the back hip pulls",
+    "Reach the back-side arm overhead to take it up into the side",
+    "Tall trunk; breathe slowly"
+  ],
+  "faults": [
+    "Arching the lower back instead of tucking",
+    "Lunging far forward with no tuck: the stretch goes nowhere",
+    "Front knee caving in"
+  ],
+  "easier": "Pad under the knee, smaller shift, hands on the front thigh",
+  "harder": "Back foot up on a bench behind you (couch stretch) to add the quadriceps",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "mat",
+        "x": -0.6,
+        "y": 0,
+        "w": 1.0,
+        "h": 0.015
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "set up",
+        "pose": {
+          "pin": "foot_l",
+          "x": 0.11,
+          "hip_y": 0.2763,
+          "trunk": 0,
+          "hip_r": -10,
+          "knee_r": 102,
+          "ankle_r": 37,
+          "hip_l": 94.4,
+          "knee_l": 89.0,
+          "ankle_l": -5.4,
+          "shoulder_l": 4,
+          "elbow_l": 66,
+          "shoulder_r": 4,
+          "elbow_r": 66
+        }
+      },
+      {
+        "t": 2.5,
+        "label": "tuck, shift, reach",
+        "pose": {
+          "pin": "foot_l",
+          "x": 0.11,
+          "hip_y": 0.2513,
+          "trunk": -6,
+          "hip_r": -34,
+          "knee_r": 84,
+          "ankle_r": 37,
+          "hip_l": 93.4,
+          "knee_l": 110.4,
+          "ankle_l": 10.9,
+          "shoulder_l": 12,
+          "elbow_l": 57,
+          "shoulder_r": 178,
+          "elbow_r": 5,
+          "head": -5
+        }
+      },
+      {
+        "t": 6.5,
+        "label": "hold",
+        "pose": {
+          "pin": "foot_l",
+          "x": 0.11,
+          "hip_y": 0.2513,
+          "trunk": -6,
+          "hip_r": -34,
+          "knee_r": 84,
+          "ankle_r": 37,
+          "hip_l": 93.4,
+          "knee_l": 110.4,
+          "ankle_l": 10.9,
+          "shoulder_l": 12,
+          "elbow_l": 57,
+          "shoulder_r": 178,
+          "elbow_r": 5,
+          "head": -5
+        }
+      },
+      {
+        "t": 8,
+        "label": "set up",
+        "pose": {
+          "pin": "foot_l",
+          "x": 0.11,
+          "hip_y": 0.2763,
+          "trunk": 0,
+          "hip_r": -10,
+          "knee_r": 102,
+          "ankle_r": 37,
+          "hip_l": 94.4,
+          "knee_l": 89.0,
+          "ankle_l": -5.4,
+          "shoulder_l": 4,
+          "elbow_l": 66,
+          "shoulder_r": 4,
+          "elbow_r": 66
+        }
+      }
+    ]
+  }
+}

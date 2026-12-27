@@ -1,0 +1,146 @@
+{
+  "id": "inverted_row",
+  "name": "Inverted row",
+  "library_id": "Inverted_Row",
+  "equipment": [
+    "a sturdy table, or a low bar"
+  ],
+  "cues": [
+    "Lie under a sturdy table, hands on its edge a little wider than the shoulders",
+    "Heels on the floor, body straight and braced from heels to head",
+    "Pull the chest to the edge, elbows back at about 45 degrees",
+    "Lower to straight arms under control"
+  ],
+  "faults": [
+    "Hips sagging",
+    "Shrugging the shoulders to the ears",
+    "A table that tips: test it first, and pull from the middle of a long side"
+  ],
+  "easier": "Knees bent, feet flat, so the legs help",
+  "harder": "Feet up on a chair, or a two-second hold at the top",
+  "animation": {
+    "camera": {
+      "az": 20,
+      "el": 10
+    },
+    "props": [
+      {
+        "kind": "pullup_bar",
+        "x": -0.395,
+        "y": 0.635
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -62,
+          "shoulder_l": 62,
+          "shoulder_r": 62,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        },
+        "label": "hang"
+      },
+      {
+        "t": 0.5,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -58.14,
+          "shoulder_l": 31.68,
+          "shoulder_r": 31.68,
+          "elbow_l": 60,
+          "elbow_r": 60,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        },
+        "via": true
+      },
+      {
+        "t": 1.0,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -48.56,
+          "shoulder_l": -0.39,
+          "shoulder_r": -0.39,
+          "elbow_l": 115,
+          "elbow_r": 115,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        },
+        "label": "chest to the edge"
+      },
+      {
+        "t": 1.5,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -48.56,
+          "shoulder_l": -0.39,
+          "shoulder_r": -0.39,
+          "elbow_l": 115,
+          "elbow_r": 115,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        }
+      },
+      {
+        "t": 2.3,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -58.14,
+          "shoulder_l": 31.68,
+          "shoulder_r": 31.68,
+          "elbow_l": 60,
+          "elbow_r": 60,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        },
+        "via": true
+      },
+      {
+        "t": 3.0,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -62,
+          "shoulder_l": 62,
+          "shoulder_r": 62,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        },
+        "label": "hang"
+      },
+      {
+        "t": 3.4,
+        "pose": {
+          "pin": "heel_r",
+          "x": 0,
+          "trunk": -62,
+          "shoulder_l": 62,
+          "shoulder_r": 62,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -20,
+          "ankle_r": -20,
+          "head": 10
+        }
+      }
+    ]
+  }
+}

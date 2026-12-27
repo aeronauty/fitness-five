@@ -1,0 +1,26 @@
+{
+  "id": "side_plank",
+  "name": "Side plank",
+  "library_id": "Side_Bridge",
+  "equipment": ["mat"],
+  "cues": [
+    "Lie on your side, elbow under the shoulder, feet stacked or top foot in front",
+    "Lift the hips until ankles, hips and shoulders make one straight line",
+    "Push the floor away with the forearm; don't sink into the shoulder",
+    "Hold 10 s, breathing, lower for a moment, repeat; then the other side"
+  ],
+  "faults": ["Hips sagging towards the floor", "Hips piking back behind the line", "Rolling forwards onto the chest", "Elbow drifting away from under the shoulder"],
+  "easier": "From the knees, knees bent at 90 degrees",
+  "harder": "Lift the top leg a hand's width, or roll slowly from one side plank through a front plank to the other",
+  "animation": {
+    "camera": {"az": 85, "el": 12},
+    "props": [{"kind": "mat", "x": -0.3, "y": 0, "w": 0.6, "h": 0.015, "z": -0.45, "d": 1.4}],
+    "keyframes": [
+      {"t": 0, "label": "hips down, top hand on the hip", "pose": {"pin": "elbow_r", "trunk_side": -30, "hip_abd_r": 7.6, "shoulder_l": -45.9, "shoulder_abd_l": 8.3, "shoulder_abd_r": 58.9, "shoulder_rot_l": -20, "elbow_l": 96.5, "elbow_r": 90, "roll": 88.9}},
+      {"t": 1.2, "label": "lift: one straight line", "pose": {"pin": "elbow_r", "shoulder_l": -38.5, "shoulder_abd_l": 9.4, "shoulder_abd_r": 72.6, "shoulder_rot_l": -20, "elbow_l": 81.3, "elbow_r": 90, "roll": 72.6}},
+      {"t": 6.2, "label": "hold, breathing", "pose": {"pin": "elbow_r", "shoulder_l": -38.5, "shoulder_abd_l": 9.4, "shoulder_abd_r": 72.6, "shoulder_rot_l": -20, "elbow_l": 81.3, "elbow_r": 90, "roll": 72.6}},
+      {"t": 7.4, "label": "lower", "pose": {"pin": "elbow_r", "trunk_side": -30, "hip_abd_r": 7.6, "shoulder_l": -45.9, "shoulder_abd_l": 8.3, "shoulder_abd_r": 58.9, "shoulder_rot_l": -20, "elbow_l": 96.5, "elbow_r": 90, "roll": 88.9}},
+      {"t": 8.2, "label": "hips down", "pose": {"pin": "elbow_r", "trunk_side": -30, "hip_abd_r": 7.6, "shoulder_l": -45.9, "shoulder_abd_l": 8.3, "shoulder_abd_r": 58.9, "shoulder_rot_l": -20, "elbow_l": 96.5, "elbow_r": 90, "roll": 88.9}}
+    ]
+  }
+}

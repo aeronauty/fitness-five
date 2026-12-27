@@ -1,0 +1,155 @@
+{
+  "id": "single_leg_box_squat",
+  "name": "Single-leg squat to a chair",
+  "library_id": "Single-Leg_High_Box_Squat",
+  "equipment": [
+    "a chair or bed"
+  ],
+  "cues": [
+    "Stand in front of the chair on one leg, the other heel just off the floor in front",
+    "Arms forward for balance; sit back and down slowly",
+    "Touch the chair without sitting or rocking",
+    "Stand on the one leg, knee in line with the toes"
+  ],
+  "faults": [
+    "Knee caving in",
+    "Dropping onto the chair",
+    "Rocking back to stand"
+  ],
+  "easier": "A higher seat (bed, two cushions), or the free heel lightly on the floor",
+  "harder": "A lower seat, or a backpack held at the chest",
+  "animation": {
+    "camera": {
+      "az": 30,
+      "el": 12
+    },
+    "props": [
+      {
+        "kind": "box",
+        "x": -0.245,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.277
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 3,
+          "hip_r": 5,
+          "knee_r": 8,
+          "hip_l": 33,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 6
+        },
+        "label": "stand on one leg"
+      },
+      {
+        "t": 1.0,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 20,
+          "hip_r": 60,
+          "knee_r": 65,
+          "hip_l": 80,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 25
+        },
+        "via": true
+      },
+      {
+        "t": 2.0,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 40,
+          "hip_r": 102,
+          "knee_r": 106,
+          "hip_l": 120,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 44
+        },
+        "label": "touch the chair"
+      },
+      {
+        "t": 2.4,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 40,
+          "hip_r": 102,
+          "knee_r": 106,
+          "hip_l": 120,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 44
+        }
+      },
+      {
+        "t": 3.2,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 20,
+          "hip_r": 60,
+          "knee_r": 65,
+          "hip_l": 80,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 25
+        },
+        "via": true
+      },
+      {
+        "t": 4.0,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 3,
+          "hip_r": 5,
+          "knee_r": 8,
+          "hip_l": 33,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 6
+        },
+        "label": "stand"
+      },
+      {
+        "t": 4.4,
+        "pose": {
+          "pin": "foot_r",
+          "x": 0,
+          "trunk": 3,
+          "hip_r": 5,
+          "knee_r": 8,
+          "hip_l": 33,
+          "knee_l": 0,
+          "shoulder_l": 80,
+          "shoulder_r": 80,
+          "head": -10,
+          "ankle_r": 6
+        }
+      }
+    ]
+  }
+}

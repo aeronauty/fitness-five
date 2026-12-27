@@ -1,0 +1,224 @@
+{
+  "id": "pike_push_up",
+  "name": "Pike push-up",
+  "library_id": "Handstand_Push-Ups",
+  "equipment": [],
+  "cues": [
+    "Hands shoulder width, hips high, so the body makes an upside-down V",
+    "Lower the top of the head towards the floor just in front of the hands",
+    "Elbows point back, not out",
+    "Press back up until the arms are straight and the shoulders push to the ears"
+  ],
+  "faults": [
+    "Bending the knees to drop the hips",
+    "Elbows flaring out",
+    "Nose rather than head to the floor: the hips are too low"
+  ],
+  "easier": "Hands on a bed or a step, feet on the floor",
+  "harder": "Feet on a chair, which puts more weight on the arms",
+  "animation": {
+    "camera": {
+      "az": 15,
+      "el": 10
+    },
+    "props": [],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 135,
+          "hip_l": 113.7,
+          "hip_r": 113.7,
+          "shoulder_l": 150,
+          "shoulder_r": 150,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "label": "hips high"
+      },
+      {
+        "t": 0.35,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 123.25,
+          "hip_l": 86.92,
+          "hip_r": 86.92,
+          "shoulder_l": 96.0,
+          "shoulder_r": 96.0,
+          "elbow_l": 27,
+          "elbow_r": 27,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 0.7,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 126.25,
+          "hip_l": 81.06,
+          "hip_r": 81.06,
+          "shoulder_l": 71.0,
+          "shoulder_r": 71.0,
+          "elbow_l": 55,
+          "elbow_r": 55,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 1.05,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 132.97,
+          "hip_l": 81.51,
+          "hip_r": 81.51,
+          "shoulder_l": 55.0,
+          "shoulder_r": 55.0,
+          "elbow_l": 78,
+          "elbow_r": 78,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 1.4,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 142.34,
+          "hip_l": 85.76,
+          "hip_r": 85.76,
+          "shoulder_l": 42.5,
+          "shoulder_r": 42.5,
+          "elbow_l": 100,
+          "elbow_r": 100,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "label": "head to the floor"
+      },
+      {
+        "t": 1.6,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 142.34,
+          "hip_l": 85.76,
+          "hip_r": 85.76,
+          "shoulder_l": 42.5,
+          "shoulder_r": 42.5,
+          "elbow_l": 100,
+          "elbow_r": 100,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        }
+      },
+      {
+        "t": 1.95,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 132.97,
+          "hip_l": 81.51,
+          "hip_r": 81.51,
+          "shoulder_l": 55.0,
+          "shoulder_r": 55.0,
+          "elbow_l": 78,
+          "elbow_r": 78,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 2.3,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 126.25,
+          "hip_l": 81.06,
+          "hip_r": 81.06,
+          "shoulder_l": 71.0,
+          "shoulder_r": 71.0,
+          "elbow_l": 55,
+          "elbow_r": 55,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 2.65,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 123.25,
+          "hip_l": 86.92,
+          "hip_r": 86.92,
+          "shoulder_l": 96.0,
+          "shoulder_r": 96.0,
+          "elbow_l": 27,
+          "elbow_r": 27,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "via": true
+      },
+      {
+        "t": 3.0,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 135,
+          "hip_l": 113.7,
+          "hip_r": 113.7,
+          "shoulder_l": 150,
+          "shoulder_r": 150,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        },
+        "label": "push up"
+      },
+      {
+        "t": 3.4,
+        "pose": {
+          "pin": "hands",
+          "x": 0.4,
+          "trunk": 135,
+          "hip_l": 113.7,
+          "hip_r": 113.7,
+          "shoulder_l": 150,
+          "shoulder_r": 150,
+          "elbow_l": 0,
+          "elbow_r": 0,
+          "ankle_l": -25,
+          "ankle_r": -25,
+          "head": 15
+        }
+      }
+    ]
+  }
+}

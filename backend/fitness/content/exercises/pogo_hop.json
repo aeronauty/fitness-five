@@ -1,0 +1,19 @@
+{
+  "id": "pogo_hop",
+  "name": "Pogo hop",
+  "library_id": null,
+  "equipment": [],
+  "cues": ["Stay on the balls of your feet; heels never touch", "Stiff ankles, knees nearly straight", "Small and quick: off the floor as soon as you land", "Arms bent, a short swing up with each hop"],
+  "faults": ["Sinking into the knees, which turns it into a squat jump", "Heels landing", "Chasing height instead of speed"],
+  "easier": "Low pogos with the hands on a wall, or skipping with a rope",
+  "harder": "Pogos over a line forwards and back, or single-leg pogos",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "contact", "pose": {"trunk": 3, "hip_l": 8, "hip_r": 8, "knee_l": 12, "knee_r": 12, "ankle_l": -6, "ankle_r": -6, "shoulder_l": 10, "shoulder_r": 10, "elbow_l": 90, "elbow_r": 90}},
+      {"t": 0.25, "label": "air", "pose": {"trunk": 2, "hip_l": 3, "hip_r": 3, "knee_l": 4, "knee_r": 4, "ankle_l": -30, "ankle_r": -30, "shoulder_l": 30, "shoulder_r": 30, "elbow_l": 90, "elbow_r": 90, "air": 0.05}},
+      {"t": 0.5, "label": "contact", "pose": {"trunk": 3, "hip_l": 8, "hip_r": 8, "knee_l": 12, "knee_r": 12, "ankle_l": -6, "ankle_r": -6, "shoulder_l": 10, "shoulder_r": 10, "elbow_l": 90, "elbow_r": 90}}
+    ]
+  }
+}

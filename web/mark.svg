@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Fitness Five">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#092f2b"/><stop offset="1" stop-color="#105548"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1024v1024H0z"/>
+  <circle cx="643" cy="370" r="205" fill="#dcffa6"/>
+  <path fill="#8ce5b8" d="M0 478Q280 631 572 456T1024 311V1024H0Z"/>
+  <path fill="#48bea0" d="M0 524C466 758 721 295 1024 405V1024H0Z"/>
+  <path fill="#1e937b" d="M0 624C430 793 732 404 1024 518V1024H0Z"/>
+  <path fill="#146456" d="M0 732C462 851 634 595 1024 644V1024H0Z"/>
+  <path fill="#0b4139" d="M0 844C376 950 790 681 1024 805V1024H0Z"/>
+</svg>

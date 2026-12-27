@@ -1,0 +1,142 @@
+{
+  "id": "dumbbell_shoulder_press",
+  "name": "Dumbbell shoulder press",
+  "library_id": "Dumbbell_Shoulder_Press",
+  "equipment": [
+    "two dumbbells"
+  ],
+  "cues": [
+    "Dumbbells at the shoulders, palms forward or facing in",
+    "Squeeze the glutes and brace, ribs down",
+    "Press straight up until the arms are locked by the ears",
+    "Lower under control to the shoulders"
+  ],
+  "faults": [
+    "Leaning back to press",
+    "Dumbbells drifting forward",
+    "Knees dipping to push them"
+  ],
+  "easier": "Seated, back against an upright bench",
+  "harder": "One arm at a time, the other dumbbell held at the shoulder",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "dumbbell",
+        "at": "hand_l"
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_r"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "rack",
+        "pose": {
+          "trunk": -5.6,
+          "head": -10,
+          "hip_l": -4.3,
+          "hip_r": -4.3,
+          "shoulder_l": 34.2,
+          "shoulder_r": 34.2,
+          "elbow_l": 150.0,
+          "elbow_r": 150.0
+        }
+      },
+      {
+        "t": 0.25,
+        "via": true,
+        "pose": {
+          "trunk": -4.8,
+          "head": -10.0,
+          "hip_l": -4.2,
+          "hip_r": -4.2,
+          "shoulder_l": 83.0,
+          "shoulder_r": 83.0,
+          "elbow_l": 127.5,
+          "elbow_r": 127.5
+        }
+      },
+      {
+        "t": 0.5,
+        "label": "past the face",
+        "pose": {
+          "trunk": -4,
+          "head": -10,
+          "hip_l": -4,
+          "hip_r": -4,
+          "shoulder_l": 114.5,
+          "shoulder_r": 114.5,
+          "elbow_l": 92.4,
+          "elbow_r": 92.4
+        }
+      },
+      {
+        "t": 1.0,
+        "label": "lockout",
+        "pose": {
+          "shoulder_l": 172,
+          "shoulder_r": 172,
+          "elbow_l": 5,
+          "elbow_r": 5,
+          "head": 5
+        }
+      },
+      {
+        "t": 1.4,
+        "label": "lockout",
+        "pose": {
+          "shoulder_l": 172,
+          "shoulder_r": 172,
+          "elbow_l": 5,
+          "elbow_r": 5,
+          "head": 5
+        }
+      },
+      {
+        "t": 2.0,
+        "via": true,
+        "pose": {
+          "trunk": -4,
+          "head": -10,
+          "hip_l": -4,
+          "hip_r": -4,
+          "shoulder_l": 114.5,
+          "shoulder_r": 114.5,
+          "elbow_l": 92.4,
+          "elbow_r": 92.4
+        }
+      },
+      {
+        "t": 2.3,
+        "via": true,
+        "pose": {
+          "trunk": -4.8,
+          "head": -10.0,
+          "hip_l": -4.2,
+          "hip_r": -4.2,
+          "shoulder_l": 83.0,
+          "shoulder_r": 83.0,
+          "elbow_l": 127.5,
+          "elbow_r": 127.5
+        }
+      },
+      {
+        "t": 2.6,
+        "label": "rack",
+        "pose": {
+          "trunk": -5.6,
+          "head": -10,
+          "hip_l": -4.3,
+          "hip_r": -4.3,
+          "shoulder_l": 34.2,
+          "shoulder_r": 34.2,
+          "elbow_l": 150.0,
+          "elbow_r": 150.0
+        }
+      }
+    ]
+  }
+}

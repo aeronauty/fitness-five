@@ -1,0 +1,25 @@
+{
+  "segment": "mobility_flow",
+  "title": "Mobility flow",
+  "intent": "Thirty minutes taking every major joint through its full range, from the floor up to standing. Slow, steady breathing and no forcing: you should finish looser and warmer than you started. It is the warm-up on Zone 2 days and the week's long mobility session.",
+  "items": [
+    {"exercise": "cat_cow", "minutes": 3, "reps": "8-10 slow cycles", "notes": "Start small; let each cycle get a little bigger."},
+    {"exercise": "bird_dog", "minutes": 3, "reps": "5 each side", "tempo": "two-breath hold at full reach", "notes": "Long, not high. If the back sags, shorten the reach."},
+    {"exercise": "down_dog_to_cobra", "minutes": 3, "reps": "6-8 slow cycles", "notes": "Pause two breaths in each position. Bend the knees in down dog as much as you need."},
+    {"exercise": "hip_90_90", "minutes": 4, "reps": "10 switches, then 3 breaths over each shin", "notes": "Hands behind for support at first. Range comes over weeks, not in one session."},
+    {"exercise": "half_kneeling_hip_flexor", "minutes": 3, "reps": "about 90 s each side", "notes": "Tuck and squeeze first, then shift forward. Most people need less range than they think."},
+    {"exercise": "ankle_rock", "minutes": 2, "reps": "12-15 rocks each side", "tempo": "two-second pause at the end", "notes": "Heel down throughout. Note how far past the toes the knee goes; it is a useful number to track."},
+    {"exercise": "worlds_greatest_stretch", "minutes": 4, "reps": "4 each side", "notes": "Elbow down, then rotate and reach; eyes follow the hand. Two breaths in each position."},
+    {"exercise": "deep_squat_pry", "minutes": 3, "reps": "accumulate 2 min at the bottom", "notes": "Stand up whenever you need to and sit back down. Heels on a thin plate if they lift."},
+    {"exercise": "floor_sit_and_rise", "minutes": 3, "reps": "6-8, a different route each time", "notes": "Slow and controlled, as few hands and knees as you can manage. Being able to get down to the floor and up again easily is worth keeping for life."},
+    {"exercise": "leg_swing", "minutes": 2, "reps": "15 front-to-back and 15 side-to-side, each leg", "notes": "Loose and rhythmic; finishes the flow upright and ready to row or ride."}
+  ],
+  "sources": [
+    "Behm DG, Blazevich AJ, Kay AD, McHugh M, Applied Physiology, Nutrition, and Metabolism, 2016: in a warm-up, dynamic stretching and short static holds (under 60 s per muscle) improve range with trivial or no loss of performance",
+    "Opplert J, Babault N, Sports Medicine, 2018: dynamic stretching raises range of motion acutely and tends to help, not hurt, subsequent performance",
+    "Brito LBB de, Ricardo DR, Araújo DSMS de, Ramos PS, Myers J, Araújo CGS de, European Journal of Preventive Cardiology, 2014: lower scores on a sit-and-rise-from-the-floor test predicted higher all-cause mortality in adults aged 51-80",
+    "Callaghan JP, Gunning JL, McGill SM, Physical Therapy, 1998: the bird dog activates the back extensors with low lumbar compression compared with other extensor exercises",
+    "Bennell KL, Talbot RC, Wajswelner H, Techovanich W, Kelly DH, Hall AJ, Australian Journal of Physiotherapy, 1998: the weight-bearing lunge (knee-to-wall) is a reliable measure of ankle dorsiflexion",
+    "Afonso J, Ramirez-Campillo R, Moscão J, et al., Healthcare, 2021: strength training through full range improves range of motion about as much as stretching, so the lifting days add to this work"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "incline_dumbbell_press",
+  "name": "Incline dumbbell press",
+  "library_id": "Incline_Dumbbell_Press",
+  "equipment": [
+    "two dumbbells",
+    "adjustable bench"
+  ],
+  "cues": [
+    "Bench at about 30 degrees",
+    "Shoulder blades back and down, feet flat",
+    "Lower to the top of the chest, elbows about 45 degrees out",
+    "Press up to over the shoulders"
+  ],
+  "faults": [
+    "Bench set too steep, turning it into a shoulder press",
+    "Elbows flared wide",
+    "Arching off the bench"
+  ],
+  "easier": "Flat dumbbell press",
+  "harder": "Three-second lowering",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.16,
+        "y": 0,
+        "w": 0.2,
+        "h": 0.28
+      },
+      {
+        "kind": "bench",
+        "x": -0.25,
+        "y": 0,
+        "w": 0.09,
+        "h": 0.37
+      },
+      {
+        "kind": "bench",
+        "x": -0.34,
+        "y": 0,
+        "w": 0.09,
+        "h": 0.42
+      },
+      {
+        "kind": "bench",
+        "x": -0.43,
+        "y": 0,
+        "w": 0.09,
+        "h": 0.47
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_l"
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_r"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": 120,
+          "shoulder_r": 120
+        },
+        "label": "arms locked"
+      },
+      {
+        "t": 1.0,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": 50,
+          "shoulder_r": 50,
+          "elbow_l": 112,
+          "elbow_r": 112
+        }
+      },
+      {
+        "t": 2.0,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": -25,
+          "shoulder_r": -25,
+          "elbow_l": 149,
+          "elbow_r": 149
+        },
+        "label": "bar touches upper chest"
+      },
+      {
+        "t": 2.3,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": -25,
+          "shoulder_r": -25,
+          "elbow_l": 149,
+          "elbow_r": 149
+        }
+      },
+      {
+        "t": 2.8,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": 50,
+          "shoulder_r": 50,
+          "elbow_l": 112,
+          "elbow_r": 112
+        }
+      },
+      {
+        "t": 3.3,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": 120,
+          "shoulder_r": 120
+        },
+        "label": "arms locked"
+      },
+      {
+        "t": 3.8,
+        "pose": {
+          "trunk": -60,
+          "hip_l": 25,
+          "hip_r": 25,
+          "knee_l": 100,
+          "knee_r": 100,
+          "ankle_l": 15,
+          "ankle_r": 15,
+          "x": 0.15,
+          "shoulder_l": 120,
+          "shoulder_r": 120
+        }
+      }
+    ]
+  }
+}

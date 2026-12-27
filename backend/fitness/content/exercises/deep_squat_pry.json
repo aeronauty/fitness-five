@@ -1,0 +1,22 @@
+{
+  "id": "deep_squat_pry",
+  "name": "Deep squat hold with pry",
+  "library_id": null,
+  "equipment": [],
+  "cues": ["Feet a little wider than hips, toes turned out", "Sit as deep as you can with heels down and a long spine", "Elbows inside the knees, palms together; use them to ease the knees out", "Shift slowly: knees forward over the toes, then hips back and chest up", "Stand up and sit back down every 30 seconds or so to reset"],
+  "faults": ["Heels lifting: raise them on a thin plate rather than letting them float", "Collapsing into the bottom with a rounded back", "Knees falling in"],
+  "easier": "Hold a door frame or the rack for balance, or heels on a 2.5 kg plate",
+  "harder": "Goblet hold: a light kettlebell at the chest lets you sit deeper and taller",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "stand", "pose": {"shoulder_l": 5, "shoulder_r": 5, "elbow_l": 10, "elbow_r": 10}},
+      {"t": 1.6, "label": "sit deep, heels down", "pose": {"trunk": 30, "head": -15, "hip_l": 128, "knee_l": 140, "ankle_l": 42, "shoulder_l": 72, "elbow_l": 105, "hip_r": 128, "knee_r": 140, "ankle_r": 42, "shoulder_r": 72, "elbow_r": 105}},
+      {"t": 3.2, "label": "pry: knees forward over the toes", "pose": {"trunk": 24, "head": -15, "hip_l": 121, "knee_l": 141, "ankle_l": 44, "shoulder_l": 72, "elbow_l": 105, "hip_r": 121, "knee_r": 141, "ankle_r": 44, "shoulder_r": 72, "elbow_r": 105}},
+      {"t": 4.8, "label": "pry: sit back, chest up", "pose": {"trunk": 36, "head": -15, "hip_l": 133, "knee_l": 135, "ankle_l": 38, "shoulder_l": 72, "elbow_l": 105, "hip_r": 133, "knee_r": 135, "ankle_r": 38, "shoulder_r": 72, "elbow_r": 105}},
+      {"t": 6.4, "pose": {"trunk": 30, "head": -15, "hip_l": 128, "knee_l": 140, "ankle_l": 42, "shoulder_l": 72, "elbow_l": 105, "hip_r": 128, "knee_r": 140, "ankle_r": 42, "shoulder_r": 72, "elbow_r": 105}},
+      {"t": 8.0, "label": "stand", "pose": {"shoulder_l": 5, "shoulder_r": 5, "elbow_l": 10, "elbow_r": 10}}
+    ]
+  }
+}

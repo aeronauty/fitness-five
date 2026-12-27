@@ -1,0 +1,23 @@
+{
+  "id": "deadlift",
+  "name": "Deadlift",
+  "library_id": "Barbell_Deadlift",
+  "equipment": ["barbell", "plates"],
+  "cues": ["Bar over the middle of your foot, 2 to 3 cm from the shins", "Hinge down, grip just outside the knees, shins to the bar", "Chest up, armpits over the bar, pull the slack out before it leaves the floor", "Push the floor away; the bar stays on your legs all the way up", "Stand tall with glutes, not by leaning back", "Hips back first on the way down, knees once the bar passes them"],
+  "faults": ["Hips shooting up first, turning it into a stiff-legged pull", "Back rounding as the load comes off the floor", "Bar drifting forward of the mid-foot", "Jerking the bar instead of taking the slack out", "Leaning back at lockout", "Bouncing reps off the plates"],
+  "easier": "Kettlebell deadlift, or the barbell pulled from blocks at knee height",
+  "harder": "Deficit deadlift standing on a 2 to 5 cm plate, or a 2 s pause just below the knee",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "barbell", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "label": "set up", "pose": {"trunk": 57, "head": -10, "hip_l": 135.5, "hip_r": 135.5, "knee_l": 87, "knee_r": 87, "ankle_l": 8, "ankle_r": 8, "shoulder_l": 57, "shoulder_r": 57}},
+      {"t": 0.8, "label": "past the knee", "pose": {"trunk": 46, "head": -10, "hip_l": 90, "hip_r": 90, "knee_l": 44, "knee_r": 44, "shoulder_l": 46, "shoulder_r": 46}},
+      {"t": 1.5, "label": "lockout", "pose": {"trunk": 4, "ankle_l": 4, "ankle_r": 4}},
+      {"t": 2.0, "label": "lockout", "pose": {"trunk": 4, "ankle_l": 4, "ankle_r": 4}},
+      {"t": 2.8, "label": "past the knee", "pose": {"trunk": 46, "head": -10, "hip_l": 90, "hip_r": 90, "knee_l": 44, "knee_r": 44, "shoulder_l": 46, "shoulder_r": 46}},
+      {"t": 3.5, "label": "set up", "pose": {"trunk": 57, "head": -10, "hip_l": 135.5, "hip_r": 135.5, "knee_l": 87, "knee_r": 87, "ankle_l": 8, "ankle_r": 8, "shoulder_l": 57, "shoulder_r": 57}},
+      {"t": 4.1, "label": "reset", "pose": {"trunk": 57, "head": -10, "hip_l": 135.5, "hip_r": 135.5, "knee_l": 87, "knee_r": 87, "ankle_l": 8, "ankle_r": 8, "shoulder_l": 57, "shoulder_r": 57}}
+    ]
+  }
+}

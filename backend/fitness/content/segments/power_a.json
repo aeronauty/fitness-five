@@ -1,0 +1,28 @@
+{
+  "segment": "power_a",
+  "title": "Jumps",
+  "intent": "Fast, springy jumping while you are fresh, before the heavy squat. Every rep is a single all-out jump with a full reset, so it should feel sharp, not tiring; end a set early if the jumps slow or the landings get loud.",
+  "items": [
+    {
+      "exercise": "box_jump",
+      "sets": 5,
+      "reps": 5,
+      "rest_s": 60,
+      "load": "bodyweight, every rep maximal",
+      "notes": "Start with a box between mid-shin and knee height (40 to 60 cm): high enough that you land in a quarter squat, no higher. Step down, never jump down. Reset your feet and breathe between reps."
+    },
+    {
+      "exercise": "broad_jump",
+      "sets": 5,
+      "reps": 5,
+      "rest_s": 60,
+      "load": "bodyweight, every rep maximal",
+      "notes": "Jump on grass, a mat or a gym floor. Stick each landing for a second, then walk back to the line. Now and then measure the best jump of a set; distance is the progress marker, not more reps."
+    }
+  ],
+  "sources": [
+    "Reid KF, Fielding RA. Exercise and Sport Sciences Reviews, 2012: muscle power falls faster than strength with age and predicts physical function in older adults better than strength does.",
+    "Markovic G. British Journal of Sports Medicine, 2007: meta-analysis; plyometric training reliably improves jump height.",
+    "Sáez-Sáez de Villarreal E, Kellis E, Kraemer WJ, Izquierdo M. Journal of Strength and Conditioning Research, 2009: meta-analysis of plyometric programme variables; longer programmes, high-intensity jumps and a mix of jump types gave the largest gains."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "inchworm",
+  "name": "Inchworm",
+  "library_id": "Inchworm",
+  "equipment": [],
+  "cues": [
+    "Hinge and put your hands on the floor, knees soft",
+    "Walk the hands out to a plank, hips level, ribs down",
+    "Walk the hands back and stand up tall",
+    "Keep the feet still; let the heels rise as you go long"
+  ],
+  "faults": ["Hips sagging in the plank", "Walking the feet in instead of the hands back", "Rushing: it is a slow stretch, not a race"],
+  "easier": "Bend the knees more, and stop short of a full plank",
+  "harder": "Add a press-up in the plank, or walk the hands out past the shoulders",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "stand", "pose": {"x": -0.45}},
+      {"t": 1.2, "label": "hands down", "pose": {"trunk": 120, "head": 10, "hip_l": 130, "hip_r": 130, "knee_l": 15, "knee_r": 15, "ankle_l": 5, "ankle_r": 5, "shoulder_l": 110, "shoulder_r": 110, "x": -0.45}},
+      {"t": 1.9, "label": "walk out", "pose": {"x": -0.434, "trunk": 121, "hip_l": 96, "hip_r": 96, "ankle_l": 10, "ankle_r": 10, "shoulder_l": 135, "shoulder_r": 135}},
+      {"t": 2.6, "label": "walk out", "pose": {"x": -0.402, "trunk": 101, "hip_l": 51, "hip_r": 51, "ankle_l": 15, "ankle_r": 15, "shoulder_l": 115, "shoulder_r": 115}},
+      {"t": 3.3, "label": "plank", "pose": {"x": -0.371, "trunk": 74, "hip_l": 3, "hip_r": 3, "ankle_l": 20, "ankle_r": 20, "shoulder_l": 88, "shoulder_r": 88}},
+      {"t": 3.9, "label": "plank", "pose": {"x": -0.371, "trunk": 74, "hip_l": 3, "hip_r": 3, "ankle_l": 20, "ankle_r": 20, "shoulder_l": 88, "shoulder_r": 88}},
+      {"t": 4.6, "label": "walk back", "pose": {"x": -0.402, "trunk": 101, "hip_l": 51, "hip_r": 51, "ankle_l": 15, "ankle_r": 15, "shoulder_l": 115, "shoulder_r": 115}},
+      {"t": 5.3, "label": "walk back", "pose": {"x": -0.434, "trunk": 121, "hip_l": 96, "hip_r": 96, "ankle_l": 10, "ankle_r": 10, "shoulder_l": 135, "shoulder_r": 135}},
+      {"t": 6.0, "label": "hands down", "pose": {"trunk": 120, "head": 10, "hip_l": 130, "hip_r": 130, "knee_l": 15, "knee_r": 15, "ankle_l": 5, "ankle_r": 5, "shoulder_l": 110, "shoulder_r": 110, "x": -0.45}},
+      {"t": 7.2, "label": "stand", "pose": {"x": -0.45}}
+    ]
+  }
+}

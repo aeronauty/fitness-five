@@ -1,0 +1,254 @@
+{
+  "id": "walking_lunge",
+  "name": "Walking lunge",
+  "library_id": "Bodyweight_Walking_Lunge",
+  "equipment": [],
+  "cues": [
+    "Long step forward, then drop the back knee towards the floor",
+    "Front shin near vertical, trunk tall",
+    "Push through the front heel to come up",
+    "With room, walk on into the next step; in a hotel room, step back and swap legs"
+  ],
+  "faults": [
+    "Front knee caving in",
+    "Short steps that push the knee far past the toes",
+    "Leaning the trunk forward over the front leg"
+  ],
+  "easier": "Shorter step, or a hand on a wall",
+  "harder": "A backpack on, or a three-second lowering",
+  "animation": {
+    "camera": {
+      "az": 25,
+      "el": 10
+    },
+    "props": [],
+    "keyframes": [
+      {
+        "t": 0,
+        "pose": {
+          "pin": "toe_l",
+          "x": -0.36
+        },
+        "label": "stand"
+      },
+      {
+        "t": 0.5,
+        "pose": {
+          "pin": "toe_l",
+          "x": -0.36,
+          "hip_r": 55,
+          "knee_r": 75,
+          "ankle_r": 10,
+          "trunk": 2
+        },
+        "label": "step",
+        "via": true
+      },
+      {
+        "t": 1.0,
+        "pose": {
+          "trunk": 3,
+          "hip_r": 38,
+          "knee_r": 39,
+          "ankle_r": 4,
+          "hip_l": -19.3,
+          "knee_l": 30.8,
+          "ankle_l": 8.1,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        },
+        "label": "land"
+      },
+      {
+        "t": 1.467,
+        "via": true,
+        "pose": {
+          "trunk": 3.8,
+          "hip_l": -8.0,
+          "hip_r": 47.9,
+          "knee_l": 49.3,
+          "knee_r": 50.0,
+          "ankle_l": 14.6,
+          "ankle_r": 6.0,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 1.9,
+        "via": true,
+        "pose": {
+          "trunk": 5.5,
+          "hip_l": 11.4,
+          "hip_r": 67.5,
+          "knee_l": 87.9,
+          "knee_r": 72,
+          "ankle_l": 26.9,
+          "ankle_r": 10,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 2.133,
+        "via": true,
+        "pose": {
+          "trunk": 6.4,
+          "hip_l": 15.6,
+          "hip_r": 78.3,
+          "knee_l": 99.2,
+          "knee_r": 83.8,
+          "ankle_l": 33.7,
+          "ankle_r": 11.9,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 2.8,
+        "pose": {
+          "trunk": 8,
+          "hip_r": 96,
+          "knee_r": 103,
+          "ankle_r": 15,
+          "hip_l": 18.5,
+          "knee_l": 118.9,
+          "ankle_l": 43.4,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        },
+        "label": "back knee to the floor"
+      },
+      {
+        "t": 3.0,
+        "pose": {
+          "trunk": 8,
+          "hip_r": 96,
+          "knee_r": 103,
+          "ankle_r": 15,
+          "hip_l": 18.5,
+          "knee_l": 118.9,
+          "ankle_l": 43.4,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 3.283,
+        "via": true,
+        "pose": {
+          "trunk": 7.0,
+          "hip_l": 17.4,
+          "hip_r": 84.9,
+          "knee_l": 106.3,
+          "knee_r": 90.9,
+          "ankle_l": 37.6,
+          "ankle_r": 13.1,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 3.5,
+        "via": true,
+        "pose": {
+          "trunk": 5.5,
+          "hip_l": 11.4,
+          "hip_r": 67.5,
+          "knee_l": 87.9,
+          "knee_r": 72,
+          "ankle_l": 26.9,
+          "ankle_r": 10,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 3.617,
+        "via": true,
+        "pose": {
+          "trunk": 4.6,
+          "hip_l": 2.0,
+          "hip_r": 57.3,
+          "knee_l": 67.7,
+          "knee_r": 60.6,
+          "ankle_l": 20.7,
+          "ankle_r": 7.9,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 4.0,
+        "pose": {
+          "trunk": 3,
+          "hip_r": 38,
+          "knee_r": 39,
+          "ankle_r": 4,
+          "hip_l": -19.3,
+          "knee_l": 30.8,
+          "ankle_l": 8.1,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        }
+      },
+      {
+        "t": 4.4,
+        "pose": {
+          "trunk": 3,
+          "hip_r": 38,
+          "knee_r": 39,
+          "ankle_r": 4,
+          "hip_l": -19.3,
+          "knee_l": 30.8,
+          "ankle_l": 8.1,
+          "shoulder_l": 0,
+          "shoulder_r": 0,
+          "pin": "toe_l",
+          "x": -0.36
+        },
+        "label": "push back"
+      },
+      {
+        "t": 4.9,
+        "pose": {
+          "pin": "toe_l",
+          "x": -0.36,
+          "hip_r": 55,
+          "knee_r": 75,
+          "ankle_r": 10,
+          "trunk": 2
+        },
+        "via": true
+      },
+      {
+        "t": 5.4,
+        "pose": {
+          "pin": "toe_l",
+          "x": -0.36
+        },
+        "label": "stand"
+      }
+    ]
+  }
+}

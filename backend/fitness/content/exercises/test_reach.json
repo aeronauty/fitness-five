@@ -1,0 +1,147 @@
+{
+  "id": "test_reach",
+  "name": "Seated reach",
+  "library_id": null,
+  "equipment": [
+    "chair"
+  ],
+  "cues": [
+    "Keep one foot flat and the other heel on the floor.",
+    "Reach slowly, stopping at mild tension."
+  ],
+  "animation": {
+    "view": "side",
+    "camera": {
+      "az": 16,
+      "el": 6
+    },
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.14,
+        "y": 0.225,
+        "w": 0.24,
+        "h": 0.028,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.14,
+        "y": 0.23,
+        "w": 0.02,
+        "h": 0.275,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.12,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": -0.12,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      },
+      {
+        "kind": "bench",
+        "x": 0.06,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": 0.06,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "Sit tall",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 90,
+          "knee_l": 90,
+          "hip_r": 60.5,
+          "knee_r": 0,
+          "shoulder_r": 57,
+          "shoulder_l": 57,
+          "shoulder_abd_l": -20,
+          "shoulder_abd_r": -8
+        }
+      },
+      {
+        "t": 2.5,
+        "label": "Hinge forward",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "trunk": 58,
+          "head": -20,
+          "hip_l": 148,
+          "knee_l": 90,
+          "hip_r": 118.5,
+          "knee_r": 0,
+          "shoulder_r": 85,
+          "shoulder_l": 85,
+          "shoulder_abd_l": -20,
+          "shoulder_abd_r": -8
+        }
+      },
+      {
+        "t": 4.6,
+        "label": "Hold",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "trunk": 58,
+          "head": -20,
+          "hip_l": 148,
+          "knee_l": 90,
+          "hip_r": 118.5,
+          "knee_r": 0,
+          "shoulder_r": 85,
+          "shoulder_l": 85,
+          "shoulder_abd_l": -20,
+          "shoulder_abd_r": -8
+        }
+      },
+      {
+        "t": 7,
+        "label": "Return",
+        "pose": {
+          "pin": "hip",
+          "hip_y": 0.291,
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 90,
+          "knee_l": 90,
+          "hip_r": 60.5,
+          "knee_r": 0,
+          "shoulder_r": 57,
+          "shoulder_l": 57,
+          "shoulder_abd_l": -20,
+          "shoulder_abd_r": -8
+        }
+      }
+    ]
+  }
+}

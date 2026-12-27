@@ -1,0 +1,25 @@
+{
+  "id": "glute_bridge",
+  "name": "Glute bridge",
+  "library_id": "Butt_Lift_Bridge",
+  "equipment": ["mat"],
+  "cues": [
+    "On your back, knees bent, feet flat and hip width, heels under the knees",
+    "Breathe out, ribs down, then drive through the heels",
+    "Lift until shoulders, hips and knees make one line",
+    "Squeeze the glutes for two seconds at the top, lower slowly"
+  ],
+  "faults": ["Arching the lower back to get higher", "Feeling it in the hamstrings: bring the feet closer", "Pushing through the toes"],
+  "easier": "Smaller lift, or hold the top for one second",
+  "harder": "Single-leg bridge, or a band just above the knees pushed apart",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.65, "y": 0, "w": 1.1, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "down", "pose": {"pin": "foot_r", "x": 0.25, "trunk": -90, "hip_l": 45, "hip_r": 45, "knee_l": 97, "knee_r": 97, "ankle_l": -38, "ankle_r": -38}},
+      {"t": 1.0, "label": "up, squeeze", "pose": {"pin": "foot_r", "x": 0.25, "trunk": -112, "head": 25, "hip_l": 0, "hip_r": 0, "knee_l": 84, "knee_r": 84, "ankle_l": -28, "ankle_r": -28, "shoulder_l": -20, "shoulder_r": -20}},
+      {"t": 3.0, "label": "up, squeeze", "pose": {"pin": "foot_r", "x": 0.25, "trunk": -112, "head": 25, "hip_l": 0, "hip_r": 0, "knee_l": 84, "knee_r": 84, "ankle_l": -28, "ankle_r": -28, "shoulder_l": -20, "shoulder_r": -20}},
+      {"t": 4.5, "label": "down", "pose": {"pin": "foot_r", "x": 0.25, "trunk": -90, "hip_l": 45, "hip_r": 45, "knee_l": 97, "knee_r": 97, "ankle_l": -38, "ankle_r": -38}}
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "segment": "power_b_travel",
+  "title": "Pogos and explosive push-ups",
+  "intent": "The B day's 50 fast contacts without a medicine ball: more pogo hops, and explosive push-ups for the upper-body throw. Short, fast efforts with full rest.",
+  "items": [
+    {
+      "exercise": "pogo_hop",
+      "sets": 3,
+      "reps": 10,
+      "rest_s": 60,
+      "load": "bodyweight",
+      "notes": "Each landing is a contact. Small hops, about 5 cm, as little time on the floor as you can manage. End the set early if your heels start to touch."
+    },
+    {
+      "exercise": "explosive_push_up",
+      "sets": 4,
+      "reps": 5,
+      "rest_s": 60,
+      "load": "bodyweight, every rep maximal",
+      "notes": "Each push is a contact. Hands leave the floor, catch on soft elbows. Hands on a bed if they won't leave the floor yet."
+    }
+  ],
+  "sources": [
+    "Reid & Fielding, Exercise and Sport Sciences Reviews, 2012: muscle power falls faster than strength with age and predicts physical function better",
+    "Byrne et al., Sports Medicine, 2016: in older adults, power is more strongly linked to physical function than strength is",
+    "Flanagan & Comyns, Strength and Conditioning Journal, 2008: fast stretch-shortening work means short ground contacts (under about 250 ms); coach stiffness and contact time, not height",
+    "Ignjatovic et al., Journal of Strength and Conditioning Research, 2012: 12 weeks of medicine-ball throws raised upper-body power",
+    "Hinshaw TJ, Stephenson ML, Sha Z, Dai B. Journal of Strength and Conditioning Research, 2018: force and power in plyometric push-ups, and how added load changes them."
+  ]
+}

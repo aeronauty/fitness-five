@@ -1,0 +1,20 @@
+{
+  "id": "pull_up",
+  "name": "Pull-up",
+  "library_id": "Pullups",
+  "equipment": ["pull-up bar", "resistance band (to assist)", "dip belt or dumbbell (to add load)"],
+  "cues": ["Overhand grip, just wider than the shoulders", "Start from a full hang, then pull the shoulder blades down", "Pull your elbows to your ribs until the chin clears the bar", "Legs together and slightly in front: no kicking", "Lower under control to straight arms"],
+  "faults": ["Half reps: not reaching a straight-arm hang", "Kipping or kicking to get the chin over", "Craning the neck to reach the bar"],
+  "easier": "Band-assisted pull-ups, or jump up and lower for 3 to 5 s",
+  "harder": "Add load on a belt, or pause 2 s with the chin over the bar",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "pullup_bar", "x": 0, "y": 1.35}],
+    "keyframes": [
+      {"t": 0, "label": "hang", "pose": {"pin": "hands", "hands_y": 1.35, "shoulder_l": 180, "shoulder_r": 180, "hip_l": 10, "hip_r": 10, "knee_l": 10, "knee_r": 10, "ankle_l": -30, "ankle_r": -30}},
+      {"t": 1.0, "label": "chin over", "pose": {"pin": "hands", "hands_y": 1.35, "trunk": -10, "shoulder_l": 20, "shoulder_r": 20, "elbow_l": 150, "elbow_r": 150, "hip_l": 5, "hip_r": 5, "knee_l": 10, "knee_r": 10, "ankle_l": -30, "ankle_r": -30, "head": -15}},
+      {"t": 1.3, "label": "chin over", "pose": {"pin": "hands", "hands_y": 1.35, "trunk": -10, "shoulder_l": 20, "shoulder_r": 20, "elbow_l": 150, "elbow_r": 150, "hip_l": 5, "hip_r": 5, "knee_l": 10, "knee_r": 10, "ankle_l": -30, "ankle_r": -30, "head": -15}},
+      {"t": 3.0, "label": "hang", "pose": {"pin": "hands", "hands_y": 1.35, "shoulder_l": 180, "shoulder_r": 180, "hip_l": 10, "hip_r": 10, "knee_l": 10, "knee_r": 10, "ankle_l": -30, "ankle_r": -30}}
+    ]
+  }
+}

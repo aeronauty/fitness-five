@@ -1,0 +1,154 @@
+{
+  "id": "wall_press",
+  "name": "Wall press",
+  "library_id": null,
+  "equipment": [
+    "wall"
+  ],
+  "cues": [
+    "Use a firm wall.",
+    "Stay long through your trunk and bend the elbows, then press back."
+  ],
+  "animation": {
+    "view": "side",
+    "camera": {
+      "az": -26,
+      "el": 6
+    },
+    "props": [
+      {
+        "kind": "wall",
+        "x": 0.48,
+        "y": 0,
+        "w": 0.025,
+        "h": 1.08,
+        "d": 0.56
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0.0,
+        "label": "Lower",
+        "pose": {
+          "trunk": 8,
+          "ankle_l": 8,
+          "shoulder_l": 84.51,
+          "elbow_l": 26.6,
+          "ankle_r": 8,
+          "shoulder_r": 84.51,
+          "elbow_r": 26.6
+        }
+      },
+      {
+        "t": 0.375,
+        "label": "Lower",
+        "pose": {
+          "trunk": 11,
+          "ankle_l": 11,
+          "shoulder_l": 71.65,
+          "elbow_l": 60.3,
+          "ankle_r": 11,
+          "shoulder_r": 71.65,
+          "elbow_r": 60.3
+        },
+        "via": true
+      },
+      {
+        "t": 0.75,
+        "label": "Lower",
+        "pose": {
+          "trunk": 14,
+          "ankle_l": 14,
+          "shoulder_l": 65.89,
+          "elbow_l": 81.4,
+          "ankle_r": 14,
+          "shoulder_r": 65.89,
+          "elbow_r": 81.4
+        },
+        "via": true
+      },
+      {
+        "t": 1.125,
+        "label": "Lower",
+        "pose": {
+          "trunk": 17,
+          "ankle_l": 17,
+          "shoulder_l": 63.38,
+          "elbow_l": 98.21,
+          "ankle_r": 17,
+          "shoulder_r": 63.38,
+          "elbow_r": 98.21
+        },
+        "via": true
+      },
+      {
+        "t": 1.5,
+        "label": "Lower",
+        "pose": {
+          "trunk": 20,
+          "ankle_l": 20,
+          "shoulder_l": 63.84,
+          "elbow_l": 112.37,
+          "ankle_r": 20,
+          "shoulder_r": 63.84,
+          "elbow_r": 112.37
+        }
+      },
+      {
+        "t": 1.875,
+        "label": "Press",
+        "pose": {
+          "trunk": 17,
+          "ankle_l": 17,
+          "shoulder_l": 63.38,
+          "elbow_l": 98.21,
+          "ankle_r": 17,
+          "shoulder_r": 63.38,
+          "elbow_r": 98.21
+        },
+        "via": true
+      },
+      {
+        "t": 2.25,
+        "label": "Press",
+        "pose": {
+          "trunk": 14,
+          "ankle_l": 14,
+          "shoulder_l": 65.89,
+          "elbow_l": 81.4,
+          "ankle_r": 14,
+          "shoulder_r": 65.89,
+          "elbow_r": 81.4
+        },
+        "via": true
+      },
+      {
+        "t": 2.625,
+        "label": "Press",
+        "pose": {
+          "trunk": 11,
+          "ankle_l": 11,
+          "shoulder_l": 71.65,
+          "elbow_l": 60.3,
+          "ankle_r": 11,
+          "shoulder_r": 71.65,
+          "elbow_r": 60.3
+        },
+        "via": true
+      },
+      {
+        "t": 3.0,
+        "label": "Press",
+        "pose": {
+          "trunk": 8,
+          "ankle_l": 8,
+          "shoulder_l": 84.51,
+          "elbow_l": 26.6,
+          "ankle_r": 8,
+          "shoulder_r": 84.51,
+          "elbow_r": 26.6
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "leg_swing",
+  "name": "Leg swing, front to back",
+  "library_id": null,
+  "equipment": [
+    "wall or rack to hold"
+  ],
+  "cues": [
+    "Stand side-on to a wall or rack, far hand on it, tall on the far leg with a soft knee",
+    "Swing the near leg forward and back like a pendulum",
+    "Start small and let the range grow each swing",
+    "Trunk stays still; the movement is at the hip"
+  ],
+  "faults": [
+    "Rounding the back to kick higher",
+    "Leaning back to swing further forward",
+    "Forcing the end range instead of letting it come"
+  ],
+  "easier": "Smaller swings, knee bent",
+  "harder": "Add side-to-side swings across the body after the front-to-back set",
+  "animation": {
+    "camera": {"az": 35, "el": 12},
+    "props": [{"kind": "rack", "x": 0.03, "y": 0, "w": 0.06, "h": 1.1, "d": 0.06, "z": -0.42}],
+    "keyframes": [
+      {"t": 0, "label": "forward", "pose": {"pin": "foot_l", "x": 0, "trunk": -3, "hip_r": 75, "hip_abd_r": 4, "knee_l": 5, "knee_r": 5, "ankle_l": 2, "ankle_r": -10, "shoulder_l": -52.5, "shoulder_r": -25, "shoulder_abd_l": 86.3, "elbow_l": 59.3}},
+      {"t": 0.35, "label": "through", "pose": {"pin": "foot_l", "x": 0, "trunk": 2, "hip_r": 15, "hip_abd_r": 4, "knee_l": 5, "knee_r": 50, "ankle_l": 7, "ankle_r": 20, "shoulder_l": -60.0, "shoulder_abd_l": 80.3, "elbow_l": 51.3}},
+      {"t": 0.7, "label": "back", "pose": {"pin": "foot_l", "x": 0, "trunk": 8, "hip_r": -35, "hip_abd_r": 4, "knee_l": 5, "knee_r": 20, "ankle_l": 13, "shoulder_l": -60.0, "shoulder_r": 25, "shoulder_abd_l": 68.4, "elbow_l": 35.5}},
+      {"t": 1.05, "label": "through", "pose": {"pin": "foot_l", "x": 0, "trunk": 2, "hip_r": 15, "hip_abd_r": 4, "knee_l": 5, "knee_r": 50, "ankle_l": 7, "ankle_r": 20, "shoulder_l": -60.0, "shoulder_abd_l": 80.3, "elbow_l": 51.3}},
+      {"t": 1.4, "label": "forward", "pose": {"pin": "foot_l", "x": 0, "trunk": -3, "hip_r": 75, "hip_abd_r": 4, "knee_l": 5, "knee_r": 5, "ankle_l": 2, "ankle_r": -10, "shoulder_l": -52.5, "shoulder_r": -25, "shoulder_abd_l": 86.3, "elbow_l": 59.3}}
+    ]
+  }
+}

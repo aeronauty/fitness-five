@@ -1,0 +1,19 @@
+{
+  "id": "air_squat",
+  "name": "Air squat",
+  "library_id": "Bodyweight_Squat",
+  "equipment": [],
+  "cues": ["Feet shoulder width, toes out a little", "Sit between your heels, chest up", "Knees track over toes", "Stand by pushing the floor away"],
+  "faults": ["Heels lifting", "Knees caving in"],
+  "easier": "Squat to a bench",
+  "harder": "Goblet squat",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "top", "pose": {"shoulder_l": 70, "shoulder_r": 70}},
+      {"t": 1.2, "label": "bottom", "pose": {"trunk": 40, "hip_l": 115, "hip_r": 115, "knee_l": 119, "knee_r": 119, "ankle_l": 44, "ankle_r": 44, "shoulder_l": 100, "shoulder_r": 100, "head": -20}},
+      {"t": 2.2, "label": "top", "pose": {"shoulder_l": 70, "shoulder_r": 70}}
+    ]
+  }
+}

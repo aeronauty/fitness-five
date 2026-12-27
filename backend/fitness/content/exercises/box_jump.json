@@ -1,0 +1,41 @@
+{
+  "id": "box_jump",
+  "name": "Box jump",
+  "library_id": "Front_Box_Jump",
+  "equipment": [
+    "plyo box"
+  ],
+  "cues": [
+    "Stand a short step from the box, feet hip width",
+    "Swing the arms back as you dip, then throw them up as you jump",
+    "Land softly on the whole foot in a quarter squat, knees over the toes",
+    "Stand tall on the box, then step down one foot at a time",
+    "Reset fully: every rep is a single, all-out jump"
+  ],
+  "faults": [
+    "Jumping down off the box",
+    "Landing in a deep squat because the box is too high",
+    "Knees caving in on the landing",
+    "Rushing reps so they become a fast, tired circuit",
+    "Landing on the toes or the box edge"
+  ],
+  "easier": "Lower box, or a squat jump on the floor landing softly in place",
+  "harder": "Higher box, or a seated box jump from a bench to take away the dip",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "box", "x": 0.26, "y": 0, "w": 0.34, "h": 0.28}],
+    "keyframes": [
+      {"t": 0, "label": "set", "pose": {"x": 0, "air": 0}},
+      {"t": 0.5, "label": "dip", "pose": {"x": 0, "air": 0, "trunk": 40, "head": -20, "hip_l": 85, "hip_r": 85, "knee_l": 75, "knee_r": 75, "ankle_l": 30, "ankle_r": 30, "shoulder_l": -40, "shoulder_r": -40, "elbow_l": 10, "elbow_r": 10}},
+      {"t": 0.95, "label": "drive", "pose": {"x": 0.067, "air": 0, "trunk": 15, "head": -5, "hip_l": 10, "hip_r": 10, "ankle_l": -40, "ankle_r": -40, "shoulder_l": 150, "shoulder_r": 150, "elbow_l": 10, "elbow_r": 10}},
+      {"t": 1.2, "label": "tuck", "pose": {"trunk": 30, "hip_l": 110, "hip_r": 110, "knee_l": 115, "knee_r": 115, "ankle_l": 25, "ankle_r": 25, "shoulder_l": 80, "shoulder_r": 80, "elbow_l": 20, "elbow_r": 20, "head": -10, "x": 0.2, "air": 0.42}},
+      {"t": 1.45, "label": "land soft", "pose": {"trunk": 35, "hip_l": 80, "hip_r": 80, "knee_l": 75, "knee_r": 75, "ankle_l": 30, "ankle_r": 30, "shoulder_l": 70, "shoulder_r": 70, "elbow_l": 10, "elbow_r": 10, "head": -20, "x": 0.37, "air": 0.28}},
+      {"t": 2.1, "label": "stand tall", "pose": {"x": 0.37, "air": 0.28}},
+      {"t": 2.5, "label": "step down", "pose": {"knee_l": 0, "x": 0.37, "trunk": 1.8, "shoulder_l": 5.2, "air": 0.271, "shoulder_r": -3.5, "hip_r": 34.3, "ankle_r": -8.8, "ankle_l": 10, "hip_l": -30, "knee_r": 23.8}},
+      {"t": 2.9, "label": "step down", "pose": {"pin": "foot_l", "x": -0.0001, "air": 0, "trunk": 5, "hip_l": 5, "hip_r": 98, "knee_l": 5, "knee_r": 68, "ankle_l": 5, "ankle_r": -25, "shoulder_l": 15, "shoulder_r": -10}},
+      {"t": 3.2, "label": "step down", "pose": {"pin": "foot_l", "x": 0.0001, "air": 0, "trunk": 5, "hip_l": 5, "hip_r": 126, "knee_l": 5, "knee_r": 116, "ankle_l": 5, "ankle_r": 15, "shoulder_l": 15, "shoulder_r": -10}},
+      {"t": 3.5, "label": "step down", "pose": {"pin": "foot_l", "x": -0.0001, "air": 0, "trunk": 5, "hip_l": 5, "hip_r": 85, "knee_r": 150, "ankle_r": 40, "shoulder_r": 5}},
+      {"t": 3.9, "label": "reset", "pose": {"pin": "foot_l", "x": 0.0, "air": 0}}
+    ]
+  }
+}

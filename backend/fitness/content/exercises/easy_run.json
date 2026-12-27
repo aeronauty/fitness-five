@@ -1,0 +1,26 @@
+{
+  "id": "easy_run",
+  "name": "Easy run",
+  "library_id": null,
+  "equipment": [],
+  "cues": ["Slow enough to talk in full sentences the whole way", "Short, quick steps: land with the foot under you, not out in front", "Tall and relaxed: eyes on the horizon, shoulders down, hands loose", "Walk the hills if they push you out of Zone 2"],
+  "faults": ["Running every easy run at a pace that is neither easy nor hard", "Over-striding: a long reach that lands heel-first with a straight knee", "Adding distance faster than the weekly cap allows"],
+  "easier": "Run-walk: 4 minutes running, 1 minute walking, repeated",
+  "harder": "Same heart rate for longer, or on hillier ground at the same effort",
+  "animation": {
+    "view": "side",
+    "props": [],
+    "breaks": {"planted": "running on the spot: the ground moves under the feet, as on a treadmill"},
+    "keyframes": [
+      {"t": 0.0, "pose": {"trunk": 7, "head": -5, "hip_r": 25, "knee_r": 12, "ankle_r": 0, "shoulder_r": -28, "elbow_r": 88, "hip_l": -4, "knee_l": 72, "ankle_l": -12, "shoulder_l": 34, "elbow_l": 80, "pin": "hip", "x": 0}, "label": "near foot lands"},
+      {"t": 0.095, "pose": {"trunk": 7, "head": -5, "hip_r": 12, "knee_r": 36, "ankle_r": 18, "shoulder_r": -14, "elbow_r": 88, "hip_l": 28, "knee_l": 98, "ankle_l": 0, "shoulder_l": 18, "elbow_l": 80, "pin": "hip", "x": 0}},
+      {"t": 0.19, "pose": {"trunk": 7, "head": -5, "hip_r": -4, "knee_r": 30, "ankle_r": 8, "shoulder_r": 8, "elbow_r": 88, "hip_l": 42, "knee_l": 58, "ankle_l": 5, "shoulder_l": -6, "elbow_l": 88, "pin": "hip", "x": 0}},
+      {"t": 0.285, "pose": {"trunk": 7, "head": -5, "hip_r": -16, "knee_r": 18, "ankle_r": -22, "shoulder_r": 26, "elbow_r": 80, "hip_l": 36, "knee_l": 22, "ankle_l": 4, "shoulder_l": -22, "elbow_l": 88, "pin": "hip", "x": 0}},
+      {"t": 0.38, "pose": {"trunk": 7, "head": -5, "hip_r": -4, "knee_r": 72, "ankle_r": -12, "shoulder_r": 34, "elbow_r": 80, "hip_l": 25, "knee_l": 12, "ankle_l": 0, "shoulder_l": -28, "elbow_l": 88, "pin": "hip", "x": 0}, "label": "far foot lands"},
+      {"t": 0.475, "pose": {"trunk": 7, "head": -5, "hip_r": 28, "knee_r": 98, "ankle_r": 0, "shoulder_r": 18, "elbow_r": 80, "hip_l": 12, "knee_l": 36, "ankle_l": 18, "shoulder_l": -14, "elbow_l": 88, "pin": "hip", "x": 0}},
+      {"t": 0.57, "pose": {"trunk": 7, "head": -5, "hip_r": 42, "knee_r": 58, "ankle_r": 5, "shoulder_r": -6, "elbow_r": 88, "hip_l": -4, "knee_l": 30, "ankle_l": 8, "shoulder_l": 8, "elbow_l": 88, "pin": "hip", "x": 0}},
+      {"t": 0.665, "pose": {"trunk": 7, "head": -5, "hip_r": 36, "knee_r": 22, "ankle_r": 4, "shoulder_r": -22, "elbow_r": 88, "hip_l": -16, "knee_l": 18, "ankle_l": -22, "shoulder_l": 26, "elbow_l": 80, "pin": "hip", "x": 0}},
+      {"t": 0.76, "pose": {"trunk": 7, "head": -5, "hip_r": 25, "knee_r": 12, "ankle_r": 0, "shoulder_r": -28, "elbow_r": 88, "hip_l": -4, "knee_l": 72, "ankle_l": -12, "shoulder_l": 34, "elbow_l": 80, "pin": "hip", "x": 0}, "label": "near foot lands"}
+    ]
+  }
+}

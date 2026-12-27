@@ -1,0 +1,277 @@
+{
+  "id": "test_chair",
+  "name": "Chair stand",
+  "library_id": null,
+  "equipment": [
+    "chair"
+  ],
+  "cues": [
+    "Keep the feet flat and the chair steady.",
+    "Lean at the hips and stand tall, then lower with control."
+  ],
+  "animation": {
+    "view": "side",
+    "camera": {
+      "az": 28,
+      "el": 6
+    },
+    "props": [
+      {
+        "kind": "bench",
+        "x": -0.333,
+        "y": 0.225,
+        "w": 0.24,
+        "h": 0.028,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.333,
+        "y": 0.23,
+        "w": 0.02,
+        "h": 0.275,
+        "d": 0.23
+      },
+      {
+        "kind": "bench",
+        "x": -0.313,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": -0.313,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      },
+      {
+        "kind": "bench",
+        "x": -0.133,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": -0.085
+      },
+      {
+        "kind": "bench",
+        "x": -0.133,
+        "y": 0,
+        "w": 0.021,
+        "h": 0.229,
+        "d": 0.024,
+        "z": 0.085
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "Settle",
+        "pose": {
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 86,
+          "knee_l": 98,
+          "ankle_l": 12,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 86,
+          "knee_r": 98,
+          "ankle_r": 12,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        }
+      },
+      {
+        "t": 0.65,
+        "label": "Tip forward",
+        "pose": {
+          "trunk": 32,
+          "head": -16,
+          "hip_l": 118,
+          "knee_l": 98,
+          "ankle_l": 12,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 118,
+          "knee_r": 98,
+          "ankle_r": 12,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        },
+        "via": true
+      },
+      {
+        "t": 1,
+        "label": "Rise",
+        "pose": {
+          "trunk": 28,
+          "head": -14,
+          "hip_l": 83,
+          "knee_l": 72,
+          "ankle_l": 17,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 83,
+          "knee_r": 72,
+          "ankle_r": 17,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        },
+        "via": true
+      },
+      {
+        "t": 1.7,
+        "label": "Tall",
+        "pose": {
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 0,
+          "knee_l": 0,
+          "ankle_l": 0,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 0,
+          "knee_r": 0,
+          "ankle_r": 0,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        }
+      },
+      {
+        "t": 2.15,
+        "label": "Pause",
+        "pose": {
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 0,
+          "knee_l": 0,
+          "ankle_l": 0,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 0,
+          "knee_r": 0,
+          "ankle_r": 0,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        }
+      },
+      {
+        "t": 2.9,
+        "label": "Lower",
+        "pose": {
+          "trunk": 28,
+          "head": -14,
+          "hip_l": 83,
+          "knee_l": 72,
+          "ankle_l": 17,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 83,
+          "knee_r": 72,
+          "ankle_r": 17,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        },
+        "via": true
+      },
+      {
+        "t": 3.35,
+        "label": "Touch down",
+        "pose": {
+          "trunk": 32,
+          "head": -16,
+          "hip_l": 118,
+          "knee_l": 98,
+          "ankle_l": 12,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 118,
+          "knee_r": 98,
+          "ankle_r": 12,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        },
+        "via": true
+      },
+      {
+        "t": 4,
+        "label": "Seated",
+        "pose": {
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 86,
+          "knee_l": 98,
+          "ankle_l": 12,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 86,
+          "knee_r": 98,
+          "ankle_r": 12,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        }
+      },
+      {
+        "t": 4.5,
+        "label": "Rest",
+        "pose": {
+          "trunk": 0,
+          "head": 0,
+          "hip_l": 86,
+          "knee_l": 98,
+          "ankle_l": 12,
+          "shoulder_l": 28,
+          "elbow_l": 148,
+          "shoulder_rot_l": -49,
+          "shoulder_abd_l": -10,
+          "hip_r": 86,
+          "knee_r": 98,
+          "ankle_r": 12,
+          "shoulder_r": 28,
+          "elbow_r": 148,
+          "shoulder_rot_r": -49,
+          "shoulder_abd_r": -10
+        }
+      }
+    ]
+  }
+}

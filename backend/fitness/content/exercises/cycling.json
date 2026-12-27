@@ -1,0 +1,29 @@
+{
+  "id": "cycling",
+  "name": "Cycling (indoor bike)",
+  "library_id": "Bicycling_Stationary",
+  "equipment": ["bike"],
+  "cues": ["Saddle high enough that the knee is still slightly bent at the bottom of the stroke", "Spin a light gear at 80-95 revolutions a minute", "Hips still on the saddle; no rocking side to side", "Relaxed grip, soft elbows, shoulders away from the ears", "Steer by heart rate or breathing, not by watts or speed"],
+  "faults": ["Saddle too low, so the knee stays bent and the front of the knee takes the load", "Grinding a heavy gear at low cadence, which pushes heart rate and legs past Zone 2", "Letting the effort creep up in the second half because it feels easy"],
+  "easier": "Sit more upright with hands on the top of the bars, or use a recumbent bike",
+  "harder": "Same heart rate for longer; once a month, note the power you hold at a fixed heart rate to see fitness change",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "bike", "x": -0.25, "y": 0, "w": 0.95, "h": 0.04}, {"kind": "bike", "x": 0.045, "y": 0.04, "w": 0.03, "h": 0.5}, {"kind": "bike", "x": -0.03, "y": 0.54, "w": 0.15, "h": 0.03}, {"kind": "bike", "x": 0.48, "y": 0.04, "w": 0.03, "h": 0.6}, {"kind": "bike", "x": 0.51, "y": 0.62, "w": 0.08, "h": 0.03}],
+    "keyframes": [
+      {"t": 0.0, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 118.2, "knee_r": 107.2, "ankle_r": 25.1, "hip_l": 75.4, "knee_l": 31.4, "ankle_l": -14.0}, "label": "near pedal at the top"},
+      {"t": 0.06, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 122.0, "knee_r": 99.3, "ankle_r": 12.9, "hip_l": 76.1, "knee_l": 44.3, "ankle_l": -1.4}},
+      {"t": 0.12, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 117.8, "knee_r": 84.5, "ankle_r": 1.2, "hip_l": 80.6, "knee_l": 62.4, "ankle_l": 13.3}},
+      {"t": 0.18, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 107.8, "knee_r": 66.3, "ankle_r": -8.4, "hip_l": 87.4, "knee_l": 80.6, "ankle_l": 26.2}},
+      {"t": 0.24, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 94.7, "knee_r": 47.6, "ankle_r": -15.6, "hip_l": 96.7, "knee_l": 96.1, "ankle_l": 33.9}},
+      {"t": 0.3, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 82.0, "knee_r": 32.9, "ankle_r": -18.7, "hip_l": 108.1, "knee_l": 106.0, "ankle_l": 33.5}},
+      {"t": 0.36, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 75.4, "knee_r": 31.4, "ankle_r": -14.0, "hip_l": 118.2, "knee_l": 107.2, "ankle_l": 25.1}, "label": "near pedal at the bottom"},
+      {"t": 0.42, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 76.1, "knee_r": 44.3, "ankle_r": -1.4, "hip_l": 122.0, "knee_l": 99.3, "ankle_l": 12.9}},
+      {"t": 0.48, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 80.6, "knee_r": 62.4, "ankle_r": 13.3, "hip_l": 117.8, "knee_l": 84.5, "ankle_l": 1.2}},
+      {"t": 0.54, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 87.4, "knee_r": 80.6, "ankle_r": 26.2, "hip_l": 107.8, "knee_l": 66.3, "ankle_l": -8.4}},
+      {"t": 0.6, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 96.7, "knee_r": 96.1, "ankle_r": 33.9, "hip_l": 94.7, "knee_l": 47.6, "ankle_l": -15.6}},
+      {"t": 0.66, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 108.1, "knee_r": 106.0, "ankle_r": 33.5, "hip_l": 82.0, "knee_l": 32.9, "ankle_l": -18.7}},
+      {"t": 0.72, "pose": {"trunk": 50, "head": -25, "shoulder_l": 83.0, "shoulder_r": 83.0, "elbow_l": 57.3, "elbow_r": 57.3, "pin": "hip", "x": 0.046, "hip_y": 0.609, "hip_r": 118.2, "knee_r": 107.2, "ankle_r": 25.1, "hip_l": 75.4, "knee_l": 31.4, "ankle_l": -14.0}}
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "segment": "strength_a",
+  "title": "Squat, bench, row",
+  "intent": "The week's heavy leg day, so the squat comes first while you are fresh, then bench and row as a pair. Five sets of 6 to 10 reps on each lift, stopping 2 to 3 reps short of failure. Hard, but every rep clean.",
+  "items": [
+    {
+      "exercise": "back_squat",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 180,
+      "load": "2 to 3 reps in reserve (RPE 7 to 8)",
+      "tempo": "2 s down, drive up",
+      "notes": "Warm up with the empty bar x 8, then about 50% x 5, 70% x 3 and 85% x 1 of today's load. All five work sets at one load. First time, pick a load you could lift about 10 times and stop at 8. When every set reaches 10 reps, add 2.5 kg next time and go back to 6. Set the rack safeties just below the bottom of your squat: you train alone."
+    },
+    {
+      "exercise": "bench_press",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 90,
+      "load": "2 reps in reserve (RPE 8)",
+      "tempo": "2 s down, touch, press",
+      "notes": "Pair with the row: bench set, 90 s, row set, 90 s. Each lift still gets about 3 minutes between its own sets and the block runs about 15 minutes shorter. Warm up with the empty bar x 10, then about 60% x 5 and 80% x 2. Set the safety arms just below your chest; with no spotter, end the set with 2 reps left and never grind one out. When every set reaches 10 reps, add 2.5 kg next time and go back to 6."
+    },
+    {
+      "exercise": "barbell_row",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 90,
+      "load": "2 to 3 reps in reserve (RPE 7 to 8)",
+      "tempo": "pull, 1 s at the ribs, 2 s down",
+      "notes": "Paired with the bench. One warm-up set at about 60% x 6; the squat has already warmed your back. Strict reps: if the trunk rises to move the bar, the load is too heavy. If your lower back is tired from the squat, do the chest-supported dumbbell row instead and log it here. When every set reaches 10 reps, add 2.5 kg next time and go back to 6."
+    }
+  ],
+  "sources": [
+    "Momma H, Kawakami R, Honda T, Sawada SS. British Journal of Sports Medicine, 2022: meta-analysis of cohorts; muscle-strengthening activity linked to 10 to 17% lower all-cause, cardiovascular and cancer mortality, largest at 30 to 60 minutes a week.",
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: meta-analysis; muscle growth is similar across loads, strength gains are larger with heavier loads, so 6 to 10 reps serves both.",
+    "Schoenfeld BJ, Pope ZK, Benik FM, et al. Journal of Strength and Conditioning Research, 2016: 3 minutes' rest between sets gave more strength and muscle than 1 minute in trained men.",
+    "Helms ER, Cronin J, Storey A, Zourdos MC. Strength and Conditioning Journal, 2016: reps in reserve as a practical way to set and adjust load.",
+    "Robbins DW, Young WB, Behm DG, Payne WR. Journal of Strength and Conditioning Research, 2010: review; pairing opposing lifts (press with row) keeps volume and load in less time."
+  ]
+}

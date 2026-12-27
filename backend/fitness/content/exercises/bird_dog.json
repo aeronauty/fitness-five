@@ -1,0 +1,29 @@
+{
+  "id": "bird_dog",
+  "name": "Bird dog",
+  "library_id": null,
+  "equipment": ["mat"],
+  "cues": [
+    "Hands under shoulders, knees under hips, back flat",
+    "Brace lightly, as if someone might poke your stomach",
+    "Reach one arm forward and the opposite leg back until both are level with the trunk",
+    "Hold 8 to 10 s, breathing; nothing else moves",
+    "Return under control and switch sides"
+  ],
+  "faults": ["Hips rotating up on the side of the lifted leg", "Lifting the leg above the trunk, so the low back arches", "Head dropping or craning up", "Rushing the holds"],
+  "easier": "Arm only, then leg only, before both together",
+  "harder": "Sweep the elbow to the opposite knee under the body between holds, or hold for longer",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "mat", "x": -0.5, "y": 0, "w": 1.1, "h": 0.015}],
+    "keyframes": [
+      {"t": 0, "label": "all fours", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": 72, "hip_r": 72, "knee_l": 100, "knee_r": 100, "ankle_l": -50, "ankle_r": -50, "shoulder_l": 72, "shoulder_r": 72}},
+      {"t": 1.2, "label": "near arm, far leg", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": -15, "hip_r": 72, "knee_l": 0, "knee_r": 100, "ankle_l": 0, "ankle_r": -50, "shoulder_l": 72, "shoulder_r": 160}},
+      {"t": 3.2, "label": "hold", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": -15, "hip_r": 72, "knee_l": 0, "knee_r": 100, "ankle_l": 0, "ankle_r": -50, "shoulder_l": 72, "shoulder_r": 160}},
+      {"t": 4.4, "label": "all fours", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": 72, "hip_r": 72, "knee_l": 100, "knee_r": 100, "ankle_l": -50, "ankle_r": -50, "shoulder_l": 72, "shoulder_r": 72}},
+      {"t": 5.6, "label": "far arm, near leg", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": 72, "hip_r": -15, "knee_l": 100, "knee_r": 0, "ankle_l": -50, "ankle_r": 0, "shoulder_l": 160, "shoulder_r": 72}},
+      {"t": 7.6, "label": "hold", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": 72, "hip_r": -15, "knee_l": 100, "knee_r": 0, "ankle_l": -50, "ankle_r": 0, "shoulder_l": 160, "shoulder_r": 72}},
+      {"t": 8.8, "label": "all fours", "pose": {"pin": "hip", "trunk": 72, "head": 10, "hip_l": 72, "hip_r": 72, "knee_l": 100, "knee_r": 100, "ankle_l": -50, "ankle_r": -50, "shoulder_l": 72, "shoulder_r": 72}}
+    ]
+  }
+}

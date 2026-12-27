@@ -1,0 +1,40 @@
+{
+  "id": "test_push_ups",
+  "name": "Push-up test",
+  "library_id": "Pushups",
+  "equipment": ["metronome (a phone app will do)"],
+  "protocol": [
+    "Set a metronome to 80 beats a minute: down on one beat, up on the next, so 40 push-ups a minute.",
+    "Start at the top: hands under your shoulders, arms straight, one line from head to heels.",
+    "Lower until your upper arms are level with the floor, then press back to straight arms, in time with the beat.",
+    "Count only full push-ups.",
+    "Stop at 80, when you have missed three beats, or at once if you feel dizzy or have chest pain. Record the count."
+  ],
+  "cues": ["Hands under shoulders", "One line from head to heels: squeeze your glutes", "Elbows back at about 45 degrees", "Down on a beat, up on the next"],
+  "faults": ["Hips sagging or piking up", "Half reps: not reaching depth or not straightening the arms", "Dipping the head to fake depth", "Racing the beat"],
+  "easier": "For practice, hands on a bench or box.",
+  "harder": "For training, feet on a bench, or a slower tempo.",
+  "standards": [
+    {"min": 41, "means": "Over 40: 96% fewer cardiovascular events over 10 years than those who managed 10 or fewer."},
+    {"min": 31, "means": "31 to 40: one of the study's middle bands."},
+    {"min": 21, "means": "21 to 30: one of the study's middle bands."},
+    {"min": 11, "means": "11 to 20: one of the study's middle bands."},
+    {"min": 0, "means": "10 or fewer: the reference band, with the most events."}
+  ],
+  "sources": [
+    "Yang et al., JAMA Netw Open, 2019: 1,104 male firefighters, metronome at 80 beats a minute, stopped at 80, three missed beats or symptoms; over 40 push-ups went with 96% fewer cardiovascular events than 10 or fewer over 10 years (37 events)"
+  ],
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "top: one beat", "pose": {"pin": "hands", "x": 0.5, "trunk": 71.8, "shoulder_l": 69.9, "shoulder_r": 69.9, "ankle_l": 1.8, "ankle_r": 1.8}},
+      {"t": 0.188, "via": true, "pose": {"pin": "hands", "x": 0.5, "trunk": 72.8, "ankle_l": 2.2, "ankle_r": 2.2, "shoulder_l": 54.8, "shoulder_r": 54.8, "elbow_l": 30.1, "elbow_r": 30.1}},
+      {"t": 0.375, "via": true, "pose": {"pin": "hands", "x": 0.5, "trunk": 75.7, "ankle_l": 3.7, "ankle_r": 3.7, "shoulder_l": 39.7, "shoulder_r": 39.7, "elbow_l": 60.0, "elbow_r": 60.0}},
+      {"t": 0.75, "label": "bottom: next beat", "pose": {"pin": "hands", "x": 0.5, "trunk": 86.2, "shoulder_l": 9.5, "shoulder_r": 9.5, "elbow_l": 120, "elbow_r": 120, "ankle_l": 16.2, "ankle_r": 16.2}},
+      {"t": 1.125, "via": true, "pose": {"pin": "hands", "x": 0.5, "trunk": 75.7, "ankle_l": 3.9, "ankle_r": 3.9, "shoulder_l": 39.7, "shoulder_r": 39.7, "elbow_l": 60.0, "elbow_r": 60.0}},
+      {"t": 1.312, "via": true, "pose": {"pin": "hands", "x": 0.5, "trunk": 72.8, "ankle_l": 2.4, "ankle_r": 2.4, "shoulder_l": 54.8, "shoulder_r": 54.8, "elbow_l": 30.1, "elbow_r": 30.1}},
+      {"t": 1.5, "label": "top: one beat", "pose": {"pin": "hands", "x": 0.5, "trunk": 71.8, "shoulder_l": 69.9, "shoulder_r": 69.9, "ankle_l": 1.8, "ankle_r": 1.8}}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "medball_slam",
+  "name": "Medicine-ball slam",
+  "library_id": "Overhead_Slam",
+  "equipment": ["slam ball or dead-bounce medicine ball (4 to 8 kg)", "mat or rubber floor"],
+  "cues": ["Reach tall: ball overhead, up on your toes", "Brace, then throw the ball through the floor just in front of your feet", "Hips go back and arms follow through; the trunk does the work", "Squat to pick it up with a flat back", "Each slam is one rep: reset fully, then go"],
+  "faults": ["Bending the back to reach the ball instead of squatting to it", "Slamming a bouncy ball, which comes back at your face", "Arms only, with no crunch through the trunk"],
+  "easier": "Lighter ball, or slam from the chest rather than overhead",
+  "harder": "Heavier ball, or a rotational slam to each side",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "medball", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "label": "reach", "pose": {"x": 0.023, "trunk": -10, "head": -10, "hip_l": -10, "hip_r": -10, "ankle_l": -20, "ankle_r": -20, "shoulder_l": 178, "shoulder_r": 178, "elbow_l": 5, "elbow_r": 5}},
+      {"t": 0.46, "label": "slam", "pose": {"trunk": 72, "hip_l": 120, "hip_r": 120, "knee_l": 92, "knee_r": 92, "ankle_l": 44, "ankle_r": 44, "shoulder_l": 75, "shoulder_r": 75, "head": -20}},
+      {"t": 0.9, "label": "pick up", "pose": {"trunk": 62, "hip_l": 125, "hip_r": 125, "knee_l": 107, "knee_r": 107, "ankle_l": 44, "ankle_r": 44, "shoulder_l": 70, "shoulder_r": 70, "head": -25}},
+      {"t": 1.5, "label": "stand", "pose": {"shoulder_l": 10, "shoulder_r": 10, "elbow_l": 120, "elbow_r": 120}},
+      {"t": 2.0, "label": "reach", "pose": {"x": 0.023, "trunk": -10, "head": -10, "hip_l": -10, "hip_r": -10, "ankle_l": -20, "ankle_r": -20, "shoulder_l": 178, "shoulder_r": 178, "elbow_l": 5, "elbow_r": 5}}
+    ]
+  }
+}

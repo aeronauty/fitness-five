@@ -1,0 +1,85 @@
+{
+  "id": "dumbbell_romanian_deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "library_id": "Stiff-Legged_Dumbbell_Deadlift",
+  "equipment": [
+    "two dumbbells"
+  ],
+  "cues": [
+    "Stand tall, dumbbells in front of the thighs",
+    "Soft knees, then push the hips back as far as they go",
+    "Dumbbells slide down close to the legs",
+    "Stop when the hamstrings are tight or the back starts to round",
+    "Drive the hips forward to stand"
+  ],
+  "faults": [
+    "Squatting it down",
+    "Rounding the back to reach lower",
+    "Dumbbells swinging away from the legs"
+  ],
+  "easier": "To the knee only",
+  "harder": "Single-leg Romanian deadlift",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "dumbbell",
+        "at": "hand_l"
+      },
+      {
+        "kind": "dumbbell",
+        "at": "hand_r"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "top",
+        "pose": {
+          "knee_l": 5,
+          "knee_r": 5,
+          "ankle_l": 5,
+          "ankle_r": 5
+        }
+      },
+      {
+        "t": 2.5,
+        "label": "bottom",
+        "pose": {
+          "trunk": 62,
+          "hip_l": 92,
+          "hip_r": 92,
+          "knee_l": 30,
+          "knee_r": 30,
+          "shoulder_l": 50,
+          "shoulder_r": 50,
+          "head": -10
+        }
+      },
+      {
+        "t": 3.0,
+        "label": "bottom",
+        "pose": {
+          "trunk": 62,
+          "hip_l": 92,
+          "hip_r": 92,
+          "knee_l": 30,
+          "knee_r": 30,
+          "shoulder_l": 50,
+          "shoulder_r": 50,
+          "head": -10
+        }
+      },
+      {
+        "t": 4.0,
+        "label": "top",
+        "pose": {
+          "knee_l": 5,
+          "knee_r": 5,
+          "ankle_l": 5,
+          "ankle_r": 5
+        }
+      }
+    ]
+  }
+}

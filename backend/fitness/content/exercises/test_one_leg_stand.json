@@ -1,0 +1,36 @@
+{
+  "id": "test_one_leg_stand",
+  "name": "One-leg stand test",
+  "library_id": null,
+  "equipment": [],
+  "protocol": [
+    "Barefoot or in the same flat shoes each time, on a hard floor, with a wall or chair within reach in case you need it.",
+    "Stand on one leg and rest the front of your free foot against the back of your standing calf.",
+    "Arms by your sides. Fix your eyes on a point straight ahead at eye level, about 2 m away.",
+    "Start the clock once the foot is in place. Stop it when the free foot leaves the calf or touches down, your arms move off your sides, the standing foot shifts, or you reach 60 s.",
+    "Up to three attempts on each leg. Record the better attempt of your worse leg."
+  ],
+  "cues": ["Front of the free foot on the back of the calf", "Arms still by your sides", "Eyes on one fixed point", "Spread your toes and grip the floor"],
+  "faults": ["Free foot hooked round the standing ankle or resting on the knee", "Arms flying out to catch your balance", "Hopping or swivelling the standing foot"],
+  "easier": "For practice, rest a fingertip on a wall or chair back.",
+  "harder": "For practice, close your eyes or stand on a folded towel.",
+  "standards": [
+    {"min": 10, "means": "Passes the study's test. Of those who could not hold 10 s, 84% more died over the next seven years, after age, sex and health conditions."},
+    {"min": 0, "means": "Under 10 s: the group with the higher death rate in the study."}
+  ],
+  "sources": [
+    "Araujo et al., Br J Sports Med, 2022: 1,702 adults aged 51 to 75; failing to hold 10 s went with 84% higher all-cause mortality over a median of seven years"
+  ],
+  "animation": {
+    "view": "side",
+    "props": [],
+    "keyframes": [
+      {"t": 0, "label": "stand tall", "pose": {"pin": "foot_l"}},
+      {"t": 0.4, "via": true, "pose": {"pin": "foot_l", "hip_r": 30, "knee_r": 70, "ankle_r": 40}},
+      {"t": 0.8, "label": "foot to the calf", "pose": {"pin": "foot_l", "hip_r": 40, "knee_r": 100, "ankle_r": -50}},
+      {"t": 4.2, "label": "eyes ahead, arms still", "pose": {"pin": "foot_l", "hip_r": 40, "knee_r": 100, "ankle_r": -50}},
+      {"t": 4.6, "via": true, "pose": {"pin": "foot_l", "hip_r": 30, "knee_r": 70, "ankle_r": 40}},
+      {"t": 5, "label": "stand tall", "pose": {"pin": "foot_l"}}
+    ]
+  }
+}

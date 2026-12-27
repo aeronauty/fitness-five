@@ -1,0 +1,61 @@
+{
+  "segment": "core_travel",
+  "title": "Core circuit, away",
+  "intent": "Ten minutes of trunk endurance before the intervals: resisting arching, side bending and twisting rather than crunching. Two rounds of the five, about a minute at each, moving straight on. Work at RPE 6 to 7 with good form to spare; this primes the trunk for the intervals, it should not tire you for it.",
+  "items": [
+    {
+      "exercise": "dead_bug",
+      "sets": 2,
+      "reps": "6 each side",
+      "minutes": 2,
+      "rest_s": 10,
+      "tempo": "3 s out, 1 s pause, 2 s back",
+      "load": "bodyweight",
+      "notes": "Low back stays on the floor throughout; shorten the reach before you let it arch."
+    },
+    {
+      "exercise": "bird_dog",
+      "sets": 2,
+      "reps": "3 each side",
+      "minutes": 2,
+      "rest_s": 10,
+      "load": "bodyweight; 8 to 10 s holds",
+      "notes": "Several short holds beat one long one: the back muscles stay fresh enough to hold position (McGill)."
+    },
+    {
+      "exercise": "side_plank",
+      "sets": 2,
+      "reps": "2 holds of 10 s each side",
+      "minutes": 2,
+      "rest_s": 10,
+      "load": "bodyweight",
+      "notes": "From the knees if the hips sag before 10 s. Lower briefly between holds."
+    },
+    {
+      "exercise": "plank_shoulder_tap",
+      "sets": 2,
+      "reps": "5 each side",
+      "minutes": 2,
+      "rest_s": 10,
+      "tempo": "slow taps, hips still",
+      "load": "bodyweight",
+      "notes": "Stands in for the Pallof press: the same job of resisting a twist, with nothing to anchor a band to."
+    },
+    {
+      "exercise": "suitcase_carry",
+      "sets": 2,
+      "reps": "25 s each hand",
+      "minutes": 2,
+      "rest_s": 10,
+      "load": "a dumbbell, or your packed suitcase: something you could carry for about a minute each hand",
+      "notes": "Up and down the corridor or the gym floor. Stay level; if you lean, it is too heavy."
+    }
+  ],
+  "sources": [
+    "McGill SM, Strength and Conditioning Journal, 2010: core training for health and performance should build trunk stiffness and endurance with spine-sparing holds (curl-up, side bridge, bird dog) rather than repeated flexion",
+    "McGill SM, Childs A, Liebenson C, Archives of Physical Medicine and Rehabilitation, 1999: normal endurance times for the side bridge, trunk flexors and extensors; balance between them, not one alone, is the target",
+    "Callaghan JP, Gunning JL, McGill SM, Physical Therapy, 1998: opposite arm and leg raise from all fours works the back extensors with low lumbar compression",
+    "Ekstrom RA, Donatelli RA, Carp KC, Journal of Orthopaedic and Sports Physical Therapy, 2007: the side bridge gave among the highest oblique and gluteus medius activation of nine common exercises",
+    "McGill SM, Marshall L, Andersen J, Ergonomics, 2013: carrying a load in one hand makes the opposite side of the trunk (obliques, quadratus lumborum) work hard to keep the spine upright"
+  ]
+}

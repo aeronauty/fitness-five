@@ -1,0 +1,24 @@
+{
+  "id": "incline_bench_press",
+  "name": "Incline bench press",
+  "library_id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "equipment": ["barbell", "plates", "rack with safety arms", "adjustable bench"],
+  "cues": ["Bench at 30°, the first or second notch; steeper turns it into a shoulder press", "Shoulder blades pinched back and down, feet flat, bum on the seat", "Grip a little wider than shoulders, wrists stacked over elbows", "Lower in 2 s to just below the collarbones; touch, don't bounce", "Press up and slightly back so the bar finishes over your shoulders"],
+  "faults": ["Bouncing the bar off the chest", "Elbows flared straight out to the sides", "Hips lifting off the seat to finish a rep", "Bar landing on the mid-chest, which pulls the shoulders forward", "Wrists bent back under the bar", "Grinding a last rep alone with the safeties set too low"],
+  "easier": "Dumbbell incline press on the same bench, which needs no spotter, or an incline push-up with hands on the bench",
+  "harder": "A 2 s pause on the chest every rep, at the same load",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "barbell", "at": "hands"}, {"kind": "bench", "x": -0.16, "y": 0, "w": 0.2, "h": 0.28}, {"kind": "bench", "x": -0.25, "y": 0, "w": 0.09, "h": 0.37}, {"kind": "bench", "x": -0.34, "y": 0, "w": 0.09, "h": 0.42}, {"kind": "bench", "x": -0.43, "y": 0, "w": 0.09, "h": 0.47}],
+    "breaks": {"bar": "lying on a bench: the bar stays over the shoulders, and the bench takes the load"},
+    "keyframes": [
+      {"t": 0, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": 120, "shoulder_r": 120}, "label": "arms locked"},
+      {"t": 1.0, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": 50, "shoulder_r": 50, "elbow_l": 112, "elbow_r": 112}},
+      {"t": 2.0, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": -25, "shoulder_r": -25, "elbow_l": 149, "elbow_r": 149}, "label": "bar touches upper chest"},
+      {"t": 2.3, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": -25, "shoulder_r": -25, "elbow_l": 149, "elbow_r": 149}},
+      {"t": 2.8, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": 50, "shoulder_r": 50, "elbow_l": 112, "elbow_r": 112}},
+      {"t": 3.3, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": 120, "shoulder_r": 120}, "label": "arms locked"},
+      {"t": 3.8, "pose": {"trunk": -60, "hip_l": 25, "hip_r": 25, "knee_l": 100, "knee_r": 100, "ankle_l": 15, "ankle_r": 15, "x": 0.15, "shoulder_l": 120, "shoulder_r": 120}}
+    ]
+  }
+}

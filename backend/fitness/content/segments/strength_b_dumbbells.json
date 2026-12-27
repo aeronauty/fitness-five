@@ -1,0 +1,40 @@
+{
+  "segment": "strength_b_dumbbells",
+  "title": "Dumbbell press, pullover, single-leg hinge",
+  "intent": "The B day with dumbbells: a vertical press, a lat pull without a bar, and a light hinge. Away from the home kit: the same block, same sets, so the week's quota still counts. Progression is tracked for these lifts on their own.",
+  "items": [
+    {
+      "exercise": "dumbbell_shoulder_press",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 90,
+      "load": "RPE 7 to 8",
+      "tempo": "press in 1 s, lower in 2 s",
+      "notes": "Standing or seated against an upright bench. One warm-up set of 8."
+    },
+    {
+      "exercise": "dumbbell_pullover",
+      "sets": 5,
+      "reps": "6 to 10",
+      "rest_s": 90,
+      "load": "RPE 7",
+      "tempo": "3 s back, 1 s pause in the stretch, 2 s up",
+      "notes": "Stands in for the pull-up when there is no bar: lats and chest share the work. Keep the elbows fixed."
+    },
+    {
+      "exercise": "single_leg_rdl",
+      "sets": 5,
+      "reps": "6 to 10 each leg",
+      "rest_s": 60,
+      "load": "RPE 6: light, as at home",
+      "tempo": "3 s down, 1 s up",
+      "notes": "Light means light: balance and a hamstring stretch, not a grind. Each leg in turn is one set."
+    }
+  ],
+  "sources": [
+    "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Journal of Strength and Conditioning Research, 2017: muscle growth is similar across loads taken close to failure, so lighter dumbbells done for more reps still build muscle while you are away.",
+    "Saeterbakken AH, van den Tillaar R, Fimland MS. Journal of Sports Sciences, 2011: dumbbell and barbell bench press gave similar chest activation at matched effort; the dumbbell press loads less but asks more of the stabilisers.",
+    "Helms ER, Cronin J, Storey A, Zourdos MC. Strength and Conditioning Journal, 2016: reps in reserve as a practical way to set and adjust load.",
+    "Marchetti PH, Uchida MC. Journal of Applied Biomechanics, 2011: EMG of the pullover; both pectoralis major and latissimus dorsi work through its long range, the chest more than the lats."
+  ]
+}

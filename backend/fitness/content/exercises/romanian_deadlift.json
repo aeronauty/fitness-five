@@ -1,0 +1,20 @@
+{
+  "id": "romanian_deadlift",
+  "name": "Romanian deadlift",
+  "library_id": "Romanian_Deadlift",
+  "equipment": ["barbell", "plates", "rack"],
+  "cues": ["Start standing with the bar from the rack, hands just outside the thighs", "Soft knees, then push the hips back as far as they go", "Bar slides down the thighs, close to the legs, over the middle of the foot", "Stop when the hamstrings are tight or the back starts to round, usually just below the knee", "Drive the hips forward to stand; squeeze the glutes at the top"],
+  "faults": ["Squatting it down: knees travel forward and the hips drop", "Rounding the back to reach lower", "Bar drifting away from the legs"],
+  "easier": "Dumbbell or kettlebell Romanian deadlift, to the knee only",
+  "harder": "Single-leg Romanian deadlift with a dumbbell",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "barbell", "at": "hands"}],
+    "keyframes": [
+      {"t": 0, "label": "top", "pose": {"knee_l": 5, "knee_r": 5, "ankle_l": 5, "ankle_r": 5}},
+      {"t": 2.5, "label": "bottom", "pose": {"trunk": 62, "hip_l": 92, "hip_r": 92, "knee_l": 30, "knee_r": 30, "shoulder_l": 50, "shoulder_r": 50, "head": -10}},
+      {"t": 3.0, "label": "bottom", "pose": {"trunk": 62, "hip_l": 92, "hip_r": 92, "knee_l": 30, "knee_r": 30, "shoulder_l": 50, "shoulder_r": 50, "head": -10}},
+      {"t": 4.0, "label": "top", "pose": {"knee_l": 5, "knee_r": 5, "ankle_l": 5, "ankle_r": 5}}
+    ]
+  }
+}

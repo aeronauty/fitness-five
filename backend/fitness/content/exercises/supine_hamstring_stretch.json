@@ -1,0 +1,104 @@
+{
+  "id": "supine_hamstring_stretch",
+  "name": "Lying hamstring stretch with a band",
+  "library_id": null,
+  "equipment": [
+    "resistance band or towel",
+    "mat"
+  ],
+  "cues": [
+    "On your back, band round the ball of one foot, other leg long on the floor",
+    "Raise the banded leg with the knee straight but not locked",
+    "Draw it towards you until the back of the thigh pulls, then hold there",
+    "Keep the hips square and the opposite thigh down"
+  ],
+  "faults": [
+    "Lifting the hips or the other leg off the floor",
+    "Bending the knee to get the leg higher",
+    "Yanking the band"
+  ],
+  "easier": "Bend the other knee with that foot flat",
+  "harder": "Pull the toes back towards you to add the calf",
+  "animation": {
+    "view": "side",
+    "props": [
+      {
+        "kind": "mat",
+        "x": -0.65,
+        "y": 0,
+        "w": 1.15,
+        "h": 0.015
+      },
+      {
+        "kind": "band",
+        "at": "hands"
+      }
+    ],
+    "keyframes": [
+      {
+        "t": 0,
+        "label": "ease in",
+        "pose": {
+          "pin": "hip",
+          "x": -0.1,
+          "trunk": -90,
+          "hip_r": 62,
+          "ankle_r": 5,
+          "ankle_l": 0,
+          "shoulder_l": 28,
+          "elbow_l": 23,
+          "shoulder_r": 28,
+          "elbow_r": 23
+        }
+      },
+      {
+        "t": 3,
+        "label": "hold",
+        "pose": {
+          "pin": "hip",
+          "x": -0.1,
+          "trunk": -90,
+          "hip_r": 82,
+          "ankle_r": 5,
+          "ankle_l": 0,
+          "shoulder_l": 42,
+          "elbow_l": 23,
+          "shoulder_r": 42,
+          "elbow_r": 23
+        }
+      },
+      {
+        "t": 6.5,
+        "label": "hold",
+        "pose": {
+          "pin": "hip",
+          "x": -0.1,
+          "trunk": -90,
+          "hip_r": 82,
+          "ankle_r": 5,
+          "ankle_l": 0,
+          "shoulder_l": 42,
+          "elbow_l": 23,
+          "shoulder_r": 42,
+          "elbow_r": 23
+        }
+      },
+      {
+        "t": 8,
+        "label": "ease in",
+        "pose": {
+          "pin": "hip",
+          "x": -0.1,
+          "trunk": -90,
+          "hip_r": 62,
+          "ankle_r": 5,
+          "ankle_l": 0,
+          "shoulder_l": 28,
+          "elbow_l": 23,
+          "shoulder_r": 28,
+          "elbow_r": 23
+        }
+      }
+    ]
+  }
+}

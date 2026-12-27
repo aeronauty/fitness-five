@@ -1,0 +1,34 @@
+{
+  "id": "cardio_interval",
+  "name": "Interval: row, ride or run",
+  "library_id": "Rowing_Stationary",
+  "equipment": ["rower", "bike"],
+  "cues": [
+    "Hard is RPE 8 to 9 out of 10: a word or two, not a sentence; even pace, not a sprint",
+    "Heart rate lags: ignore it for the first minute; by the end of each rep it should be about 90% of your maximum",
+    "Rower: damper 4 to 5, 26 to 30 strokes a minute; legs, then swing back, then arms; return arms, body, then slide",
+    "Bike: 85 to 100 rpm at about 105 to 120% of your FTP. Run: about your 3 to 5 km race pace, on the flat",
+    "Easy minutes are easy: RPE 2 to 3, keep moving, rate or cadence down, breathe it back"
+  ],
+  "faults": [
+    "Sprinting the first rep and fading by the third",
+    "Easy minutes too hard, so the hard ones suffer",
+    "Rowing with the arms first, or the damper on 10",
+    "Chasing heart rate in the first minute of a rep",
+    "Pushing on through chest pain, dizziness or breathlessness out of proportion: stop and get it checked"
+  ],
+  "easier": "Four reps instead of five, or 2 min hard with 3 min easy; the bike is the gentlest on the joints",
+  "harder": "Once all five feel like RPE 8 and the fifth is your best, raise the target watts or pace by 2 to 3% next time",
+  "animation": {
+    "view": "side",
+    "props": [{"kind": "rower", "x": -0.75, "y": 0, "w": 1.3, "h": 0.09}],
+    "keyframes": [
+      {"t": 0, "label": "catch", "pose": {"trunk": 22, "hip_l": 150, "hip_r": 150, "knee_l": 102, "knee_r": 102, "ankle_l": 9, "ankle_r": 9, "shoulder_l": 98, "shoulder_r": 98, "elbow_l": 0, "elbow_r": 0, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}},
+      {"t": 0.35, "label": "legs drive", "pose": {"trunk": 18, "hip_l": 124, "hip_r": 124, "knee_l": 50, "knee_r": 50, "ankle_l": -21, "ankle_r": -21, "shoulder_l": 93, "shoulder_r": 93, "elbow_l": 0, "elbow_r": 0, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}},
+      {"t": 0.7, "label": "finish", "pose": {"trunk": -22, "hip_l": 60, "hip_r": 60, "knee_l": 0, "knee_r": 0, "ankle_l": -47, "ankle_r": -47, "shoulder_l": 18, "shoulder_r": 18, "elbow_l": 66, "elbow_r": 66, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}},
+      {"t": 1.0, "label": "arms away", "pose": {"trunk": -20, "hip_l": 62, "hip_r": 62, "knee_l": 0, "knee_r": 0, "ankle_l": -47, "ankle_r": -47, "shoulder_l": 56, "shoulder_r": 56, "elbow_l": 0, "elbow_r": 0, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}},
+      {"t": 1.3, "label": "body over", "pose": {"trunk": 26, "hip_l": 117, "hip_r": 117, "knee_l": 18, "knee_r": 18, "ankle_l": -38, "ankle_r": -38, "shoulder_l": 104, "shoulder_r": 104, "elbow_l": 0, "elbow_r": 0, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}},
+      {"t": 2.2, "label": "slide to the catch", "pose": {"trunk": 22, "hip_l": 150, "hip_r": 150, "knee_l": 102, "knee_r": 102, "ankle_l": 9, "ankle_r": 9, "shoulder_l": 98, "shoulder_r": 98, "elbow_l": 0, "elbow_r": 0, "pin": "foot_r", "x": 0.25, "hip_y": 0.17}}
+    ]
+  }
+}
